@@ -57,3 +57,4 @@ Namespace: https\://bingads.microsoft.com/AdInsight/v13
 
 ## Used By
 [GetAudienceFullEstimation](getaudiencefullestimation.md)  
+[RangeResultByTypeOfdouble](rangeresultbytypeofdouble.md)  

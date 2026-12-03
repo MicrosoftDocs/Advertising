@@ -62,4 +62,5 @@ Service: [AdInsightService.svc v13](https://adinsight.api.bingads.microsoft.com/
 Namespace: https\://bingads.microsoft.com/AdInsight/v13  
 
 ## Used By
+[DecimalRoundedRangeResultByType](decimalroundedrangeresultbytype.md)  
 [GetAudienceFullEstimation](getaudiencefullestimation.md)  

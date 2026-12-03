@@ -24,19 +24,35 @@ Defines the range result by type of double data object.
       </GenericType>
     </xs:appinfo>
   </xs:annotation>
-  <xs:sequence />
+  <xs:sequence>
+    <xs:element minOccurs="0" name="AdType" nillable="true" type="xs:int" />
+    <xs:element minOccurs="0" name="RangeResult" nillable="true" type="tns:RangeResultOfdouble" />
+  </xs:sequence>
 </xs:complexType>
 ```
 
 # [JSON](#tab/json)
 
 ```json
-{}
+{
+  "AdType": IntValueHere,
+  "RangeResult": {
+    "High": DoubleValueHere,
+    "Low": DoubleValueHere
+  }
+}
 ```
 
 -----
 
 ## <a name="elements"></a>Elements
+
+The [RangeResultByTypeOfdouble](rangeresultbytypeofdouble.md) object has the following elements: [AdType](#adtype), [RangeResult](#rangeresult).
+
+|Element|Description|Data Type|
+|-----------|---------------|-------------|
+|<a name="adtype"></a>AdType|Reserved.|**int**|
+|<a name="rangeresult"></a>RangeResult|Reserved.|[RangeResultOfdouble](rangeresultofdouble.md)|
 
 ## Requirements
 Service: [AdInsightService.svc v13](https://adinsight.api.bingads.microsoft.com/Api/Advertiser/AdInsight/v13/AdInsightService.svc)  
