@@ -794,6 +794,9 @@
     - name: Ad Group Age Criterion
       href: ../bulk-service/ad-group-age-criterion.md
       displayName: BulkAdGroupAgeCriterion
+    - name: Ad Group AI Prompt Association
+      href: ../bulk-service/ad-group-ai-prompt-association.md
+      displayName: BulkAdGroupAIPromptAssociation
     - name: Ad Group App Ad Extension
       href: ../bulk-service/ad-group-app-ad-extension.md
       displayName: BulkAdGroupAppAdExtension
@@ -968,6 +971,9 @@
     - name: Ad Group Video Ad Extension
       href: ../bulk-service/ad-group-video-ad-extension.md
       displayName: BulkAdGroupVideoAdExtension
+    - name: AI Prompt Audience
+      href: ../bulk-service/ai-prompt-audience.md
+      displayName: BulkAIPromptAudience
     - name: App Ad Extension
       href: ../bulk-service/app-ad-extension.md
       displayName: BulkAppAdExtension
@@ -1016,6 +1022,9 @@
     - name: Campaign Age Criterion
       href: ../bulk-service/campaign-age-criterion.md
       displayName: BulkCampaignAgeCriterion
+    - name: Campaign AI Prompt Association
+      href: ../bulk-service/campaign-ai-prompt-association.md
+      displayName: BulkCampaignAIPromptAssociation
     - name: Campaign App Ad Extension
       href: ../bulk-service/campaign-app-ad-extension.md
       displayName: BulkCampaignAppAdExtension
@@ -1094,6 +1103,9 @@
     - name: Campaign Negative Age Criterion
       href: ../bulk-service/campaign-negative-age-criterion.md
       displayName: BulkCampaignNegativeAgeCriterion
+    - name: Campaign Negative AI Prompt Association
+      href: ../bulk-service/campaign-negative-ai-prompt-association.md
+      displayName: BulkCampaignNegativeAIPromptAssociation
     - name: Campaign Negative Combined List Association
       href: ../bulk-service/campaign-negative-combined-list-association.md
       displayName: BulkCampaignNegativeCombinedListAssociation

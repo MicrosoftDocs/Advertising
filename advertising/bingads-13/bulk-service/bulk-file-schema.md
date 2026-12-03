@@ -5,7 +5,7 @@ ms.subservice: bulk-api
 ms.topic: "article"
 author: jonmeyers
 ms.author: jonmeyers
-ms.date: 10/10/2026
+ms.date: 12/03/2026
 description: Describes the schema for records in a Bulk file.
 ---
 # Bulk File Schema
@@ -66,6 +66,7 @@ Record Type  |Supported Campaign Types
 [Action Ad Extension](action-ad-extension.md)|Performance Max<br/>Search  
 [Ad Group](ad-group.md)|All  
 [Ad Group Age Criterion](ad-group-age-criterion.md)|All  
+[Ad Group AI Prompt Association](ad-group-ai-prompt-association.md)|Audience  
 [Ad Group Action Ad Extension](ad-group-action-ad-extension.md)|Search  
 [Ad Group App Ad Extension](ad-group-app-ad-extension.md)|Search  
 [Ad Group Callout Ad Extension](ad-group-callout-ad-extension.md)|Search  
@@ -120,6 +121,7 @@ Record Type  |Supported Campaign Types
 [Ad Group Structured Snippet Ad Extension](ad-group-structured-snippet-ad-extension.md)|Search  
 [Ad Group Topic Criterion](ad-group-topic-criterion.md)|Audience  
 [Ad Group Video Ad Extension](ad-group-video-ad-extension.md)|Search  
+[AI Prompt Audience](ai-prompt-audience.md)<br/><br/>Only download and delete are supported. You cannot add or update an AI prompt audience using the API.|Audience<br/>ObjectiveBased  
 [App Ad Extension](app-ad-extension.md)|Performance Max<br/>Search  
 [App Install Ad](app-install-ad.md)|Search  
 [App Install Ad Label](app-install-ad-label.md)|Search  
@@ -134,6 +136,7 @@ Record Type  |Supported Campaign Types
 [Callout Ad Extension](callout-ad-extension.md)|Performance Max<br/>Search  
 [Campaign](campaign.md)|All  
 [Campaign Age Criterion](campaign-age-criterion.md)|All  
+[Campaign AI Prompt Association](campaign-ai-prompt-association.md)|ObjectiveBased  
 [Campaign Action Ad Extension](campaign-action-ad-extension.md)|Performance Max<br/>Search  
 [Campaign App Ad Extension](campaign-app-ad-extension.md)|Performance Max<br/>Search  
 [Campaign Brand List Association](campaign-brand-list-association.md)|Performance Max<br/>Search
@@ -157,6 +160,7 @@ Record Type  |Supported Campaign Types
 [Campaign Label](campaign-label.md)|All  
 [Campaign Location Ad Extension](campaign-location-ad-extension.md)|Performance Max<br/>Search  
 [Campaign Negative Age Criterion](campaign-negative-age-criterion.md)|Performance Max  
+[Campaign Negative AI Prompt Association](campaign-negative-ai-prompt-association.md)|ObjectiveBased  
 [Campaign Negative Device Criterion](campaign-negative-device-criterion.md)|Performance Max  
 [Campaign Location Criterion](campaign-location-criterion.md)|All  
 [Campaign Location Intent Criterion](campaign-location-intent-criterion.md)|All  

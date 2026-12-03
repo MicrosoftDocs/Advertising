@@ -5,7 +5,7 @@ ms.subservice: guides-api
 ms.topic: article
 author: jonmeyers
 ms.author: jonmeyers
-ms.date: 3/11/2026
+ms.date: 12/03/2026
 description: Universal event tracking is a prerequisite for conversion tracking and remarketing in paid search.
 ---
 # Universal Event Tracking
@@ -176,6 +176,7 @@ Microsoft Advertising will automatically generate similar audiences for remarket
 ### <a name="audience-bulk"></a>Audience Bulk APIs
 With the Bulk service you can use the following record types to download and upload audiences:
 
+- [AI Prompt Audience](../bulk-service/ai-prompt-audience.md) (download and delete only)
 - [Combined List](../bulk-service/combined-list.md)
 - [Custom Audience](../bulk-service/custom-audience.md)
 - [Customer List](../bulk-service/customer-list.md)
@@ -193,6 +194,7 @@ With the Bulk service you can use the following record types to download and upl
 
 With the Bulk service you can use the following record types to download and upload audience associations:
 
+- [Ad Group AI Prompt Association](../bulk-service/ad-group-ai-prompt-association.md)
 - [Ad Group Combined List Association](../bulk-service/ad-group-combined-list-association.md)
 - [Ad Group Custom Audience Association](../bulk-service/ad-group-custom-audience-association.md)
 - [Ad Group Customer List Association](../bulk-service/ad-group-customer-list-association.md)
@@ -207,10 +209,12 @@ With the Bulk service you can use the following record types to download and upl
 - [Ad Group Product Audience Association](../bulk-service/ad-group-product-audience-association.md)
 - [Ad Group Remarketing List Association](../bulk-service/ad-group-remarketing-list-association.md)
 - [Ad Group Similar Remarketing List Association](../bulk-service/ad-group-similar-remarketing-list-association.md)
+- [Campaign AI Prompt Association](../bulk-service/campaign-ai-prompt-association.md)
 - [Campaign Combined List Association](../bulk-service/campaign-combined-list-association.md)
 - [Campaign Custom Audience Association](../bulk-service/campaign-custom-audience-association.md)
 - [Campaign Customer List Association](../bulk-service/campaign-customer-list-association.md)
 - [Campaign In Market Audience Association](../bulk-service/campaign-in-market-audience-association.md)
+- [Campaign Negative AI Prompt Association](../bulk-service/campaign-negative-ai-prompt-association.md)
 - [Campaign Negative Combined List Association](../bulk-service/campaign-negative-combined-list-association.md)
 - [Campaign Negative Custom Audience Association](../bulk-service/campaign-negative-custom-audience-association.md)
 - [Campaign Negative Customer List Association](../bulk-service/campaign-negative-customer-list-association.md)
@@ -222,10 +226,12 @@ With the Bulk service you can use the following record types to download and upl
 - [Campaign Remarketing List Association](../bulk-service/campaign-remarketing-list-association.md)
 - [Campaign Similar Remarketing List Association](../bulk-service/campaign-similar-remarketing-list-association.md)
 
+AI prompt audience associations are supported at ad group level for *Audience* campaigns and at campaign level for *ObjectiveBased* campaigns. AI prompt audience exclusions are supported only at campaign level. AI prompt audiences cannot be added or updated through the API.
+
 > [!NOTE]
 > Audience targets cannot be set both campaign and ad group level. If you set any biddable campaign level audience criteria, then you cannot set any biddable ad group level audience criteria. Audience exclusions can be set at both campaign and ad group level. Microsoft Advertising applies a union of both campaign and ad group level exclusions.
 
-By default ads in a campaign and ad group can show to everyone, but the bid adjustment will apply to people included in the audience. If you only want the ads to show to people included in the audience, you'll want to set the "target and bid" target setting. You can use the *Target Setting* field in the [Campaign](../bulk-service/campaign.md#targetsetting) or [Ad Group](../bulk-service/ad-group.md#targetsetting) record to determine the target setting that is applicable for all audiences (i.e., combined lists, custom audiences, in-market audiences, product audiences, remarketing lists, and similar audiences for remarketing lists) that are associated with the campaign or ad group. Each audience can be associated with multiple campaigns and ad groups, and each target setting is applied independently for delivery. 
+By default ads in a campaign and ad group can show to everyone, but the bid adjustment will apply to people included in the audience. If you only want the ads to show to people included in the audience, you'll want to set the "target and bid" target setting. You can use the *Target Setting* field in the [Campaign](../bulk-service/campaign.md#targetsetting) or [Ad Group](../bulk-service/ad-group.md#targetsetting) record to determine the target setting that is applicable for all audiences (i.e., combined lists, custom audiences, in-market audiences, product audiences, remarketing lists, and similar audiences for remarketing lists) that are associated with the campaign or ad group. Each audience can be associated with multiple campaigns and ad groups, and each target setting is applied independently for delivery.
 
 ### <a name="audience-campaign"></a>Audience Campaign Management APIs
 The [CombinedList](../campaign-management-service/combinedlist.md), [CustomAudience](../campaign-management-service/customaudience.md), [InMarketAudience](../campaign-management-service/inmarketaudience.md), [ProductAudience](../campaign-management-service/productaudience.md), [RemarketingList](../campaign-management-service/remarketinglist.md), and [SimilarRemarketingList](../campaign-management-service/similarremarketinglist.md) objects all derive from the [Audience](../campaign-management-service/audience.md) base class. If you are using the Campaign Management service you can add, get, update, or delete the audience with the respective [AddAudiences](../campaign-management-service/addaudiences.md), [GetAudiencesByIds](../campaign-management-service/getaudiencesbyids.md), [UpdateAudiences](../campaign-management-service/updateaudiences.md), and [DeleteAudiences](../campaign-management-service/deleteaudiences.md) operations.
