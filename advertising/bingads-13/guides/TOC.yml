@@ -95,6 +95,9 @@
   - name: Multi-factor authentication requirement
     href: ./authentication-oauth-mfa.md
     displayName: authentication oauth access refresh token scope client_id client id client_secret client secret bingads.manage ads.manage msads.manage tfa mfa multi-factor
+  - name: Require MFA for Work Accounts
+    href: ./require-mfa-work-accounts.md
+    displayName: multifactor authentication mfa work school accounts entra conditional access security defaults editor refresh token
 - name: Sandbox
   href: ./sandbox.md
   displayName: test get started
