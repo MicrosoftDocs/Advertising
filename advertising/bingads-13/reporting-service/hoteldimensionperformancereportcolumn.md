@@ -85,8 +85,8 @@ To see how far back hourly, daily, weekly, monthly, yearly and summary aggregate
     <xs:enumeration value="UserCountry" />
     <xs:enumeration value="ClickShare" />
     <xs:enumeration value="MissedImpressionsInsufficientBid" />
-    <xs:enumeration value="TopImpressionSharePercent" />
     <xs:enumeration value="AbsoluteTopImpressionSharePercent" />
+    <xs:enumeration value="TopImpressionSharePercent" />
   </xs:restriction>
 </xs:simpleType>
 ```
