@@ -5,7 +5,7 @@ ms.subservice: guides-api
 ms.topic: article
 author: jonmeyers
 ms.author: jonmeyers
-ms.date: 10/20/2026
+ms.date: 12/03/2026
 description: Use natural language with the Microsoft Advertising MCP Server to analyze performance, review creative assets, and explore account change history.
 ---
 # Microsoft Advertising MCP Server Use Cases
@@ -16,14 +16,17 @@ The Microsoft Advertising MCP Server enables AI assistants and applications to a
 
 The MCP Server supports:
 
-- Reporting and campaign insights
+- Reporting and campaign insights, including performance totals, entity rankings, and time-series trend analysis
 - Campaign, ad group, asset group, ad, keyword, and audience analysis
 - Entity discovery and lookup
-- Assets: headlines, descriptions, images, and videos
+- Asset inventory and reported performance for headlines, descriptions, images, and videos
 - Exportable reporting outputs
-- Anomaly and threshold detection
+- Anomaly and threshold detection, delivery diagnostics, and investigation of spend and conversion changes
 - Change history
-- Cross-platform comparison between Microsoft Advertising and Google Ads
+- Cross-platform comparison between Microsoft Advertising and Google Ads, with integrations for both platforms
+- Audience associations and targeting configuration, including configured languages
+- Conversion goals, recorded conversions and revenue, Universal Event Tracking (UET) tag tracking statuses, and available tag activity
+- Current editorial review statuses and policy reasons for ads and keywords
 
 ---
 
@@ -360,6 +363,84 @@ Compare audiences across platforms.
 Which audiences exist in Google Ads but not Microsoft Advertising?
 
 Show audience associations for the Retargeting campaign.
+```
+
+---
+
+## Delivery and performance diagnostics
+
+Identify spend changes, flag campaigns with falling conversions, and investigate impression trends using performance data.
+
+### Example prompts
+
+```text
+Did this account's spend change significantly yesterday compared with the day before?
+
+Show daily spend for this account over the last 30 completed days and highlight unusual spikes or drops.
+
+Find the campaign with the largest conversion drop between September 14-20 and September 21-27, 2026, then show which of its ad groups contributed most to the drop.
+```
+
+---
+
+## Performance reporting and trend analysis
+
+Retrieve performance totals, rank entities, and show performance over time. Period totals come from entity tools; time series come from the performance-trend tool.
+
+### Example prompts
+
+```text
+Which five campaigns spent the most during September 21-27, 2026?
+
+Show clicks, CTR, and conversions for each ad group in "Summer Sale" during September 21-27, 2026.
+
+Show the top 10 keywords by spend in "Back to School" for September 2026.
+```
+
+---
+
+## Audience and targeting configuration
+
+Review configured targeting and audience associations. This read-only scenario shows configured settings and associations, not audience performance or reach forecasts, and doesn't change targeting.
+
+### Example prompts
+
+```text
+Show the campaign-level audience associations for my "Holiday Promotion" campaign.
+
+Which languages are configured for "Brand Search"?
+```
+
+---
+
+## Conversion entities and tracking diagnostics
+
+Inspect supported goals, recorded conversions, and UET tags. Goal performance is scoped to the account; UET tags are scoped to the customer. Tag activity is retrieved separately for a fixed 180-day window.
+
+### Example prompts
+
+```text
+How many conversions and how much revenue were recorded for my "Purchases" goal in this account during September 21-27, 2026?
+
+List this customer's UET tags and their tracking statuses.
+
+For my "Form submissions" goal with no conversions recorded last week, show its goal settings and check whether its linked UET tag received events during the available 180-day window.
+```
+
+---
+
+## Editorial and policy review entities
+
+Review current statuses and policy reasons for a specified entity type. This read-only scenario doesn't provide review history, submit appeals, or edit creative content.
+
+### Example prompts
+
+```text
+Which ads in "Winter Sale" are still pending review?
+
+Which keywords in "Winter Sale" are disapproved?
+
+For disapproved ads in "Winter Sale", show the affected ad text or URL alongside the reported policy reason.
 ```
 
 ---
