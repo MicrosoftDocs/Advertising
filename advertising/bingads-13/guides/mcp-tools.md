@@ -37,6 +37,7 @@ The tools never modify account data. They only return information from Microsoft
 | GetAssets | Retrieve reusable creative assets and usage context |
 | GetPolicyReviews | Retrieve current policy review status and violation details for entities |
 | GetAudienceAssociations | Retrieve audience targeting associations |
+| GetTargetingCriteria | Retrieve targeting settings applied to campaigns and ad groups |
 | GetUetTags | Retrieve UET tags |
 | GetConversionGoals | Retrieve conversion goals |
 | GetChangeHistory | Retrieve account change history |
