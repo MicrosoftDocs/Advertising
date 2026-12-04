@@ -5,7 +5,7 @@ ms.subservice: guides-api
 ms.topic: article
 author: jonmeyers
 ms.author: jonmeyers
-ms.date: 8/4/2026
+ms.date: 12/04/2026
 description: Learn how to implement Microsoft Advertising's Conversions API (CAPI) for server-side conversion tracking, attribution, audience creation, and dynamic remarketing.
 ---
 
@@ -63,7 +63,9 @@ Advertisers can send data to CAPI through different implementation paths dependi
 | Partner | Documentation |
 | --- | --- |
 | Adobe Real-Time CDP | Coming soon |
+| Amplitude | [Bing Ads (Event Stream)](https://amplitude.com/docs/data/destination-catalog/bing-ads-event-stream) |
 | Commanders Act | [Microsoft Conversions API](https://doc.commandersact.com/features/destinations/destinations-catalog/microsoft/microsoft-conversions-api) |
+| Eulerian | [How can I optimize my Microsoft Advertising campaigns using Eulerian's Conversions API (CAPI) connector?](https://doc.eulerian.com/p/sRfX3r-FZo3_b-/How-can-I-optimize-my-Microsoft-Advertising-campaigns-using-Eulerian-s-Conversions-API-CAPI-connector) |
 | Freshpaint | [Microsoft Ads Conversions API (Early Access)](https://documentation.freshpaint.io/integrations/destinations/direct-response-ads/miscrosoft-ads-co…) |
 | HubSpot | [Create and sync ad conversion events for your Microsoft Advertising account](https://knowledge.hubspot.com/create-and-sync-ad-conversion-events-for-your-microsoft-advertising-account) |
 | Invoca | [Invoca integration with Microsoft Advertising](https://www.invoca.com/integrations/microsoft-advertising) |
@@ -72,6 +74,8 @@ Advertisers can send data to CAPI through different implementation paths dependi
 | Stape.io | [Guide to Microsoft Conversions API integration](https://stape.io/blog/guide-microsoft-conversion-api-integration) |
 | Switch Growth | Coming soon |
 | Tealium | [Microsoft Advertising Conversion API Connector Setup Guide](https://docs.tealium.com/server-side-connectors/microsoft-advertising-conversion-api-connector/) |
+| Triple Whale | [Sonar Optimize: Data enrichment for Microsoft Ads](https://kb.triplewhale.com/en/articles/18333839-sonar-optimize-data-enrichment-for-microsoft-ads) |
+| Zeotap | [Microsoft CAPI](https://docs.zeotap.com/articles/integrate-customer/microsoft-capi) |
 
 ## Technical implementation
 
