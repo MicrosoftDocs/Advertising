@@ -38,7 +38,7 @@ Applies the specified ordering to the selected user lists.
 
 Specify the *orderBy* parameter in the form, "columnName orderDirection" where:
 
-- *columnName* is one of the [supported columns](#supported-user list-columns).
+- *columnName* is one of the [supported columns](#supported-user-list-columns).
 - *orderDirection* is the order to sort the results in. Set to ASC to order the results in ascending order or DESC to order the results in descending order. The default is ASC.
 
 For example, the following call returns results in ascending order by the user list's name.
@@ -63,12 +63,12 @@ Applies filter criteria to the user lists.
 
 Specify the *condition* parameter in the form, "columnName operator value" where: 
 
-- *columnName* is one of the [supported columns](#supported-user list-columns). 
+- *columnName* is one of the [supported columns](#supported-user-list-columns).
 - *operator* is one of the supported [operators](#operators).
 
 [!INCLUDE[operators](../includes/operators.md)]
 
-<a name="supported-user list-columns"></a>
+<a name="supported-user-list-columns"></a>
 Supported columns for user list filtering. The column names are case sensitive.
 
 |Column|Type|Example
