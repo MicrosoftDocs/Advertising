@@ -1,46 +1,47 @@
-﻿---
-title: What gets imported from Pinterest ads
-ms.service: msa-help
-ms.subservice: msa-bulk-import
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Most of the information in your campaigns is included when you import it from Pinterest Ads. Here's a list of what gets imported, as well as some exceptions.
+---
+title: "What gets imported from Pinterest Ads"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-bulk-import"
+source_topic: "hlp_BA_CONC_Import_PI_WhatInfo"
+description: "Most of the information in your campaigns is included when you import it from Pinterest Ads. Here's a list of what gets imported, as well as some exceptions."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # What gets imported from Pinterest Ads
 
 > [!NOTE]
-> - During the Import process, you may be asked to confirm whether any of them are intended for political advertising.
-> - > [!NOTE]
->   > The list below is not a comprehensive list of imported items. Microsoft Advertising imports all the data needed to manage your campaigns and aims to provide the best experience for you.
+> During the Import process, you may be asked to confirm whether any of them are intended for political advertising.
+>
+> Please note that the list below is not a comprehensive list of imported items. Microsoft Advertising imports all the data needed to manage your campaigns and aims to provide the best experience for you.
 
-After you've imported your campaigns from Pinterest Ads, you can check the status of your import, review error logs, and edit, pause, or delete your import schedule. To learn more, see [Edit your scheduled imports and review import history and results](hlp_BA_CONC_ImportScheduleHistory.md)
+After you've imported your campaigns from Pinterest Ads, you can check the status of your import, review error logs, and edit, pause, or delete your import schedule. To learn more, see [Edit your scheduled imports and review import history and results](<hlp_BA_CONC_ImportScheduleHistory.md>)
 
-Not all information will be imported from Pinterest Ads, but that doesn't mean it's not supported within Microsoft Advertising. You should make sure the campaigns were imported as expected, and then make updates as necessary. Some specific situations require special attention during import. Before proceeding to [Import campaigns directly from Pinterest Ads](hlp_BA_PROC_Import_PI_Campaign.md), be sure to review the details below.
+Not all information will be imported from Pinterest Ads, but that doesn't mean it's not supported within Microsoft Advertising. You should make sure the campaigns were imported as expected, and then make updates as necessary. Some specific situations require special attention during import. Before proceeding to [Import campaigns directly from Pinterest Ads](<hlp_BA_PROC_Import_PI_Campaign.md>), be sure to review the details below.
 
 ## Campaigns
 
 > [!NOTE]
-> While Pinterest Ads import is available globally, we'll only import Audience campaigns where they're available. [Learn more](hlp_BA_PROC_CreateAudienceCampaign.md)
+> While Pinterest Ads import is available globally, we'll only import Audience campaigns where they're available. [Learn more](<hlp_BA_PROC_CreateAudienceCampaign.md>)
 
 Pinterest Ads campaigns will be imported to Microsoft Advertising as Audience campaigns.
 
 We'll import Active, Paused, and Archived Pinterest Ads campaigns.
 
-### Campaign name
+**Campaign name**
 
-Each Pinterest Ads campaign name will be imported as â€œ{Pinterest Ads campaign name} + delimiter (hyphen) + PI + {Pinterest Ads campaign ID}â€.
+Each Pinterest Ads campaign name will be imported as “{Pinterest Ads campaign name} + delimiter (hyphen) + PI + {Pinterest Ads campaign ID}”.
 
-For example, if the original campaign name is â€œSubscribe and Save. Buy X, Get Y at 20% discountâ€ and the campaign ID is 2345678910, then Microsoft Advertising would import the campaign name as â€œSubscribe and Save. Buy X, Get Y - PI2345678910â€.
+For example, if the original campaign name is “Subscribe and Save. Buy X, Get Y at 20% discount” and the campaign ID is 2345678910, then Microsoft Advertising would import the campaign name as “Subscribe and Save. Buy X, Get Y - PI2345678910”.
 
 ## Ad group name
 
-We'll modify your Pinterest Ads ad group name to â€œ{Pinterest Ads ad group name} + delimiter (hyphen) + PI + {Pinterest Ads ad group ID}â€.
+We'll modify your Pinterest Ads ad group name to “{Pinterest Ads ad group name} + delimiter (hyphen) + PI + {Pinterest Ads ad group ID}”.
 
-For example, if the original ad group name is â€œSubscribe and Save. Buy X, Get Y at 20% discountâ€ and ad group ID is 2345678910, then the imported ad group name would be saved in Microsoft Advertising as â€œSubscribe and Save. Buy X, Get Y - PI2345678910â€.
+For example, if the original ad group name is “Subscribe and Save. Buy X, Get Y at 20% discount” and ad group ID is 2345678910, then the imported ad group name would be saved in Microsoft Advertising as “Subscribe and Save. Buy X, Get Y - PI2345678910”.
 
 ## Ads
 
@@ -54,10 +55,10 @@ We'll import Pinterest Ads audience types and map to the Microsoft Advertising e
 
 | Pinterest Ads audience type | Microsoft Advertising audience type |
 | --- | --- |
-| **Actalike customers** | Similar audiences <br> *Note:* UET is required. |
-| **Demographics<br>Device<br>Location** | Demographic targeting<br>Device targeting<br>Location targeting |
-| **Detailed targeting** | In-market audiences |
-| **Site visitors** | Remarketing list. <br> *Note:* UET is required. |
+| Actalike customers | Similar audiences <p><strong>Note:</strong> UET is required.</p> |
+| Demographics <br />Device <br />Location | Demographic targeting <br />Device targeting <br />Location targeting |
+| Detailed targeting | In-market audiences |
+| Site visitors | Remarketing list <p><strong>Note:</strong> UET is required.</p> |
 
 ## Budgets
 
@@ -85,14 +86,14 @@ Import will use the Pinterest Ads age range and map to the Microsoft Advertising
 
 | Pinterest Ads age groups | Microsoft Advertising age groups |
 | --- | --- |
-| **18-24** | 18-24 |
-| **25-34** | 25-34 |
-| **35-44** | 35-49 |
-| **45-49** | 35-49 |
-| **50-54** | 50-64 |
-| **55-64** | 50-64 |
-| **65+** | 65+ |
-| **21+ (21-24)** | 18-24 |
+| 18-24 | 18-24 |
+| 25-34 | 25-34 |
+| 35-44 | 35-49 |
+| 45-49 | 35-49 |
+| 50-54 | 50-64 |
+| 55-64 | 50-64 |
+| 65+ | 65+ |
+| 21+ (21-24) | 18-24 |
 
 ## Gender targeting
 

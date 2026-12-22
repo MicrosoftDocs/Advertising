@@ -1,0 +1,221 @@
+items:
+  - name: "Additional help"
+    href: index.md
+  - name: "Other topics"
+    items:
+    - name: "A note about how we verify our advertisers"
+      href: ../hlp_BA_CONC_AdvertiserIdentityVerificationCustomer.md
+    - name: "About China Advertiser identity verification"
+      href: ../hlp_BA_CONC_AdvertiserIdentityVerificationChina.md
+    - name: "About Lift measurement"
+      href: ../hlp_BA_CONC_LiftMeasurement.md
+    - name: "About Microsoft Advertising Editor"
+      href: ../hlp_BA_CONC_AboutDesktop.md
+    - name: "About Microsoft Store Ads"
+      href: ../hlp_BA_CONC_StoreAds_Intro.md
+    - name: "About objective-based campaign creation"
+      href: ../hlp_BA_CONC_ObjectiveBasedCampaignCreation.md
+    - name: "About UK Financial services verification"
+      href: ../hlp_BA_CONC_UKFinancialServicesVerification.md
+    - name: "Account status and financial status"
+      href: ../hlp_BA_CONC_AboutAcctStatus.md
+    - name: "Ad extension - Definition"
+      href: ../hlp_BA_DEFN_AdExtensions.md
+    - name: "Ad relevance - Definition"
+      href: ../hlp_BA_DEFN_LandingPageRelevance.md
+    - name: "Ads not showing: What can I do?"
+      href: ../hlp_BA_CONC_AdsNotShowing.md
+    - name: "Advertiser identity verification"
+      href: ../hlp_BA_CONC_AdvertiserIdentityVerification.md
+    - name: "Advertiser identity verification appeals"
+      href: ../hlp_BA_CONC_AIVAppeals.md
+    - name: "All about Smart campaigns"
+      href: ../hlp_BA_CONC_SmartCamps_Intro.md
+    - name: "Bid adjustment - Definition"
+      href: ../hlp_BA_DEFN_IncBid.md
+    - name: "Billing Summary in depth (enhanced)"
+      href: ../hlp_BA_CONC_BillingTabEnhanced.md
+    - name: "Billing threshold - Definition"
+      href: ../hlp_BA_DEFN_BillingThreshold.md
+    - name: "Budget - Definition"
+      href: ../hlp_BA_DEFN_Budget.md
+    - name: "Budget paused - Definition"
+      href: ../hlp_BA_DEFN_BudgetPaused.md
+    - name: "Conversion tracking - Definition"
+      href: ../hlp_BA_DEFN_Conversions.md
+    - name: "Credit Card ads' dynamic data feeds"
+      href: ../hlp_BA_CONC_FeedsAttributes_CreditCards.md
+    - name: "Cruise ads' dynamic data feeds"
+      href: ../hlp_BA_CONC_FeedsAttributes_Cruises.md
+    - name: "Destination URL - Definition"
+      href: ../hlp_BA_DEFN_DestinationURL.md
+    - name: "Display URL - Definition"
+      href: ../hlp_BA_DEFN_DisplayURL.md
+    - name: "Dynamic text - Definition"
+      href: ../hlp_BA_DEFN_DynamicText.md
+    - name: "End date - Definition"
+      href: ../hlp_BA_DEFN_EndDate.md
+    - name: "Events feeds"
+      href: ../hlp_BA_CONC_Feeds_Events.md
+    - name: "Example custom events for e-commerce customers"
+      href: ../hlp_BA_PROC_UET_ExampleEventsEcommerce.md
+    - name: "FAQ: Remarketing"
+      href: ../hlp_BA_CONC_Remarketing_FAQ.md
+    - name: "Get to know your Microsoft Advertising account modes"
+      href: ../hlp_BA_CONC_SmartVsExpert.md
+    - name: "Guided Tour Images"
+      href: ../hlp_BA_GUIDEDTOUR_Images.md
+    - name: "Hidden Copilot reference topic"
+      href: ../hlp_BA_CONC_CopilotHiddenTopic.md
+    - name: "hlp_BA_CONC_GetStarted2017"
+      href: ../hlp_BA_CONC_GetStarted2017.md
+    - name: "hlp_BA_CONC_Home"
+      href: ../hlp_BA_CONC_Home.md
+    - name: "hlp_BA_CONC_Home2020"
+      href: ../hlp_BA_CONC_Home2020.md
+    - name: "hlp_BA_CONC_VidDirectory"
+      href: ../hlp_BA_CONC_VidDirectory.md
+    - name: "hlp_ERR_NoTopicsFound"
+      href: ../hlp_ERR_NoTopicsFound.md
+    - name: "How can I automate my campaigns with Microsoft Advertising scripts?"
+      href: ../hlp_BA_CONC_AboutScripts.md
+    - name: "How do I create and submit local product feeds?"
+      href: ../hlp_BA_PROC_LocalInventoryAds_CreateLocalProductFeed.md
+    - name: "How do I create and submit local product inventory update feeds?"
+      href: ../hlp_BA_PROC_LocalInventoryAds_CreateLocalProdInvenUpdateFeed.md
+    - name: "How do I create local product inventory feeds?"
+      href: ../hlp_BA_PROC_LocalInventoryAds_CreateLocalProdInvenFeed.md
+    - name: "How do I enable Local inventory ads?"
+      href: ../hlp_BA_PROC_LocalInventoryAds_EnableLIA.md
+    - name: "How do I setup conversion tracking?"
+      href: ../hlp_BA_CONC_UETv3SetUpConversionTracking.md
+    - name: "Identity verification status"
+      href: ../hlp_BA_CONC_AIVStatus.md
+    - name: "Imposto sobre Serviços"
+      href: ../hlp_BA_CONC_ISS.md
+    - name: "Insertion order - Definition"
+      href: ../hlp_BA_DEFN_InsertionOrder.md
+    - name: "Landing page - Definition"
+      href: ../hlp_BA_DEFN_LandingPage.md
+    - name: "Malaysia Sales and Service Tax"
+      href: ../hlp_BA_CONC_MYSToDS.md
+    - name: "Manage your Microsoft Store Ads campaigns"
+      href: ../hlp_BA_CONC_StoreAds_Manage.md
+    - name: "Managing your India tax ID"
+      href: ../hlp_BA_CONC_IndiaPANFAQ.md
+    - name: "Microsoft Advertising Agreement"
+      href: ../hlp_BA_CONC_TermsandConditions.md
+    - name: "Microsoft Advertising click measurement: Description of methodology (DOM)"
+      href: ../hlp_BA_CONC_DOM2.md
+    - name: "Microsoft Advertising promotional offer - Definition"
+      href: ../hlp_BA_DEFN_Coupon.md
+    - name: "Microsoft Advertising third-party partners"
+      href: ../hlp_BA_CONC_ThirdPartyPartners.md
+    - name: "Negative keyword - Definition"
+      href: ../hlp_BA_DEFN_NegKeyword.md
+    - name: "New Zealand Goods and Services Tax"
+      href: ../hlp_BA_CONC_NZGST.md
+    - name: "Professional Services ads' dynamic data feeds"
+      href: ../hlp_BA_CONC_FeedsAttributes_ProfessionalServices.md
+    - name: "Quality Score - Definition"
+      href: ../hlp_BA_DEFN_QualityScore.md
+    - name: "Rebill - Definition"
+      href: ../hlp_BA_DEFN_Rebill.md
+    - name: "Set up UET tags using Adobe Dynamic Tag Management"
+      href: ../hlp_BA_PROC_UET_TMS_AdobeDTM.md
+    - name: "Set up UET tags using Adobe Experience Platform"
+      href: ../hlp_BA_PROC_UET_TMS_AdobeLaunch.md
+    - name: "Set up UET tags using BigCommerce"
+      href: ../hlp_BA_PROC_UET_WebPlatform_BigCommerce.md
+    - name: "Set up UET tags using Ensighten"
+      href: ../hlp_BA_PROC_UET_TMS_Ensighten.md
+    - name: "Set up UET tags using Google Tag Manager"
+      href: ../hlp_BA_PROC_UET_TMS_GTM.md
+    - name: "Set up UET tags using Qubit Opentag"
+      href: ../hlp_BA_PROC_UET_TMS_Qubit.md
+    - name: "Set up UET tags using Shopify"
+      href: ../hlp_BA_PROC_UET_WebPlatform_Shopify.md
+    - name: "Set up UET tags using Signal"
+      href: ../hlp_BA_PROC_UET_TMS_Signal.md
+    - name: "Set up UET tags using Squarespace"
+      href: ../hlp_BA_PROC_UET_WebPlatform_SquareSpace.md
+    - name: "Set up UET tags using Tealium"
+      href: ../hlp_BA_PROC_UET_TMS_Tealium.md
+    - name: "Set up UET tags using Wix"
+      href: ../hlp_BA_PROC_UET_WebPlatform_Wix.md
+    - name: "Set up UET tags using WordPress.com"
+      href: ../hlp_BA_PROC_UET_WebPlatform_WordPress.md
+    - name: "Set up UET with Google Tag Manager using direct integration"
+      href: ../hlp_BA_PROC_UET_TMS_GTM_DI.md
+    - name: "Signing in with a work account"
+      href: ../hlp_BA_CONC_AAD.md
+    - name: "Similar keywords - Definition"
+      href: ../hlp_BA_DEFN_SimilarKWs.md
+    - name: "Simplified conversion goal setup"
+      href: ../hlp_BA_CONC_UET_AutoConversions.md
+    - name: "Singapore Goods and Services Tax"
+      href: ../hlp_BA_CONC_SGGST.md
+    - name: "Smart campaigns: Add the tracking tag to your website"
+      href: ../hlp_BA_CONC_SmartCT_AddTag.md
+    - name: "Smart campaigns: Add tracking tags using BigCommerce"
+      href: ../hlp_BA_CONC_SmartCT_WebPlat_BigComm.md
+    - name: "Smart campaigns: Budgets and what you pay for"
+      href: ../hlp_BA_CONC_SmartCamps_Budget.md
+    - name: "Smart campaigns: Code-free conversion goals"
+      href: ../hlp_BA_CONC_SmartCamps_CodeFree.md
+    - name: "Smart campaigns: Creating effective ads"
+      href: ../hlp_BA_CONC_SmartCamps_EffectiveAds.md
+    - name: "Smart campaigns: Define special pages of your website"
+      href: ../hlp_BA_CONC_SmartCT_SpecialPages.md
+    - name: "Smart campaigns: How your settings for locations, products, and services affect who sees your ads"
+      href: ../hlp_BA_CONC_SmartCamps_Targeting.md
+    - name: "Smart campaigns: Monitor your campaign's performance"
+      href: ../hlp_BA_CONC_SmartCamps_Monitor.md
+    - name: "Smart campaigns: Set up tracking tags using Shopify"
+      href: ../hlp_BA_CONC_SmartCT_WebPlat_Shopify.md
+    - name: "Smart campaigns: Set up tracking tags using Wix"
+      href: ../hlp_BA_CONC_SmartCT_WebPlat_Wix.md
+    - name: "Smart campaigns: Set up tracking tags using WordPress.com"
+      href: ../hlp_BA_CONC_SmartCT_WebPlat_WordPress.md
+    - name: "Smart campaigns: Track what customers do after they click your ad"
+      href: ../hlp_BA_CONC_SmartCT_Intro.md
+    - name: "Smart campaigns: Where and when will my ads appear?"
+      href: ../hlp_BA_CONC_SmartCamps_AdNetwork.md
+    - name: "Smart goals"
+      href: ../hlp_BA_CONC_SmartGoals.md
+    - name: "Start date - Definition"
+      href: ../hlp_BA_DEFN_StartDate.md
+    - name: "Status - Definition"
+      href: ../hlp_BA_DEFN_Status.md
+    - name: "Tours and Activities ads' dynamic data feeds"
+      href: ../hlp_BA_CONC_FeedsAttributes_ToursActivities.md
+    - name: "Transferring accounts to a new owner"
+      href: ../hlp_BA_CONC_Accounts_Reparenting.md
+    - name: "Troubleshoot UET tag"
+      href: ../hlp_BA_PROC_UETv2TBTag.md
+    - name: "Truncation of Expanded Text Ads"
+      href: ../hlp_BA_CONC_EXTA_Truncation.md
+    - name: "UET Parameters Table"
+      href: ../hlp_BA_CONC_UET_Parameters_Table.md
+    - name: "Understanding performance estimates and keyword suggestions"
+      href: ../hlp_BA_CONC_UnderstandingPerfEsts.md
+    - name: "Universal Event Tracking (UET) using an IMG tag"
+      href: ../hlp_BA_CONC_UET_IMG_Tag.md
+    - name: "Use inline recommendations to update keyword and bids"
+      href: ../hlp_BA_PROC_UseSuggestionsOpportunities.md
+    - name: "Using the product conversion goal"
+      href: ../hlp_BA_CONC_UETv2ProductGoal.md
+    - name: "Welcome to the redesigned Microsoft Advertising"
+      href: ../hlp_BA_CONC_NewVersion.md
+    - name: "What does “Other Payment Methods” mean?"
+      href: ../hlp_BA_CONC_OtherPaymentMethods.md
+    - name: "What gets imported from Google Ads for Smart campaigns"
+      href: ../hlp_BA_CONC_ImportWhatInfoSC.md
+    - name: "Where are my Campaign Analytics goals?"
+      href: ../hlp_BA_CONC_UETDepCA.md
+    - name: "Where can I find information about the Bing Ads API?"
+      href: ../hlp_BA_CONC_AboutTheAPI.md
+    - name: "Where do I find the UET tag tracking code in Microsoft Advertising?"
+      href: ../hlp_BA_PROC_UETv2FindTag.md
+  - name: Glossary
+    href: glossary.md

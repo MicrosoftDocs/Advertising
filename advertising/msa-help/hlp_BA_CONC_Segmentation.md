@@ -1,12 +1,13 @@
-﻿---
-title: Segment your performance data
-ms.service: msa-help
-ms.subservice: msa-reporting-analytics
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Find out how to use segmentation to split your performance data into rows based on Time, Network, Device, and Top vs. Other on the Account Summary or Campaigns page.
+---
+title: "Segment your performance data"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-reporting-analytics"
+source_topic: "hlp_BA_CONC_Segmentation"
+description: "Find out how to use segmentation to split your performance data into rows based on Time, Network, Device, and Top vs. Other on the Account Summary or Campaigns page."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -15,12 +16,15 @@ ROBOTS: NOINDEX, NOFOLLOW
 Segmentation allows you to split your Account summary or Campaign page performance data into rows based on Time, Audience Conversions, Device Type, Network, Top vs. Other, and Vertical Ad Type. For example, you can segment your impression, click, and CTR data by device to see what devices your audience is seeing your ad on. This gives you greater insights into how your campaigns are doing and you no longer have to go to the Reports page to get this level of detail.
 
 > [!IMPORTANT]
-> *GoalId* will show as *GoalName* for some goals that aren't found under the current account, and in some rare scenarios where that goal has been migrated.
+> **GoalId** will show as **GoalName** for some goals that aren't found under the current account, and in some rare scenarios where that goal has been migrated.
 
 ## Add segments to the table
 
-1. From the navigation menu on the left, select **Tools** > **All accounts** > **Accounts summary**. Or, from the collapsible menu on the left, select **All campaigns** > **Campaigns** > **Campaigns**.
-1. Select the **Segment** icon on the table toolbar and then select the one you want to apply. <br>
+1. From the navigation menu on the left, select **Tools** \> **All accounts** \> **Accounts summary**.
+
+   Or, from the collapsible menu on the left, select **All campaigns** \> **Campaigns** \> **Campaigns**.
+
+2. Select the **Segment** icon on the table toolbar and then select the one you want to apply.
 
    | Segment | What it shows |
    | --- | --- |
@@ -31,16 +35,20 @@ Segmentation allows you to split your Account summary or Campaign page performan
    | **Network** | The combined Search advertising marketplace of the Microsoft Advertising Network. |
    | **Top vs. Other** | The position (mainline vs. bottom or sidebar) of your ad on the Microsoft Advertising Network search results page. |
    | **Vertical Ad Type** | View your data by different vertical ad types in your Search campaigns (e.g. Automotive inventory ads and Credit Card ads). |
-1. Review your data split out by segment.
+
+3. Review your data split out by segment.
 
 ## Download segmented data in a report
 
-Once you have your data the way you want it, you can [download it into a CSV or Excel report](hlp_BA_CONC_DownloadTableAsReport.md) to conveniently share the information with your clients or use for further analysis.
+Once you have your data the way you want it, you can [download it into a CSV or Excel report](<hlp_BA_CONC_DownloadTableAsReport.md>) to conveniently share the information with your clients or use for further analysis.
 
 ## Remove segments from the table
 
-1. From the navigation menu on the left, select **Tools** > **All accounts** > **Accounts summary**. Or, from the collapsible menu on the left, select **All campaigns** > **Campaigns** > **Campaigns**.
-1. On the table toolbar, select **Segment** > **None**.
+1. From the navigation menu on the left, select **Tools** \> **All accounts** \> **Accounts summary**.
+
+   Or, from the collapsible menu on the left, select **All campaigns** \> **Campaigns** \> **Campaigns**.
+
+2. On the table toolbar, select **Segment** \> **None**.
 
 ## Segmentation data
 

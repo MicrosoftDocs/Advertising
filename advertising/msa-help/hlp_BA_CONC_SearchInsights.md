@@ -1,12 +1,13 @@
-﻿---
-title: About search insights
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Search insights help you understand the search interest that is relevant to your campaigns at the account level.
+---
+title: "About search insights"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_SearchInsights"
+description: "Search insights help you understand the search interest that is relevant to your campaigns at the account level."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -25,6 +26,7 @@ Search insights help you understand the search interest that is relevant to your
 There are two types of search insights:
 
 - **Account optimization**: Top trends related to your existing keywords.
+
 - **New opportunities**: Top trends that present new opportunities of growth for your business.
 
 When viewing search insights, you can compare trends in the **Week over week**, **Month over month**, or **Year over year** time periods. You can also select a specific location you want to see search insights for or see the trends for **All locations** (default).
@@ -34,7 +36,9 @@ When viewing search insights, you can compare trends in the **Week over week**, 
 The search insights graph displays your changes in search interest and performance over your selected time period for your keywords. These changes are shown by location (or all locations). There are three performance metrics you can choose from:
 
 - **Clicks**: The change in both percentage and number of ad clicks.
+
 - **Impressions**: The change in both percentage and number of ad impressions.
+
 - **Spend**: The change in both percentage and amount in dollars of your spend.
 
 > [!NOTE]
@@ -45,7 +49,8 @@ The search insights graph displays your changes in search interest and performan
 On the right side of the search insights page, you can see the top searches related to your keywords.
 
 1. Select **View details** to see the top recommendations for your keywords.
-1. Select **View** next to a specific recommendation to review that recommendation and apply it if desired.
+
+2. Select **View** next to a specific recommendation to review that recommendation and apply it if desired.
 
 You can also see the trending search terms related to your keywords.
 

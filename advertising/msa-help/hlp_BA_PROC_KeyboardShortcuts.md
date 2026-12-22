@@ -1,15 +1,13 @@
-﻿---
-title: Using Keyboard Shortcuts
-description: Complete simple tasks and navigate Microsoft Advertising with keyboard shortcuts
-ms.date: 5/30/2026
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-ms.custom:
-  - microsoft-advertising-basics
-  - explore-microsoft-advertising
-author: jonmeyers
-ms.author: jonmeyers
+---
+title: "Using keyboard shortcuts"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_PROC_KeyboardShortcuts"
+description: "Complete simple tasks and navigate Microsoft Advertising with keyboard shortcuts"
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -20,6 +18,7 @@ With the tap of a key or two, you can complete simple tasks, filter tables, and 
 ## Keep in mind
 
 - Keyboard shortcuts are only available at the account level, not at the manager account level.
+
 - For shortcuts that use two keys, you will need to hold down the first key while pressing the second key. For example, to show or hide the main menu, you would press and hold **Shift**, press **H**, and then release both keys.
 
 The following tables contain available shortcuts by category: simple tasks, filtering table data, and navigating Microsoft Advertising.

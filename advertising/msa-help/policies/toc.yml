@@ -1,0 +1,171 @@
+items:
+  - name: "Policies and agreements"
+    href: index.md
+  - name: "Additional policies and agreements"
+    items:
+    - name: "Microsoft publisher preferences"
+      href: ../hlp_BA_CONC_PublisherPreferences.md
+    - name: "Arbitration Agreement and Class Action Waiver (united States)"
+      href: hlp_BA_CONC_Policy_Agreement_Arbitration.md
+    - name: "Traffic Quality Center"
+      href: hlp_BA_CONC_Policy_TrafficQuality.md
+    - name: "Disapproved Healthcare Products and Supplements"
+      href: hlp_BA_CONC_Policy_DisapprovedHealthcareProdSupp.md
+    - name: "Microsoft Monetize Advertising Agreement"
+      href: hlp_BA_CONC_Policy_MonetizePDF.md
+    - name: "Microsoft Standard Terms for Media Buyers"
+      href: hlp_BA_CONC_Policy_InvestPDF.md
+    - name: "Microsoft Curate Advertising Agreement"
+      href: hlp_BA_CONC_Policy_CuratePDF.md
+    - name: "Microsoft Advertising Click Measurement: Description of Methodology"
+      href: hlp_BA_CONC_Policy_ClickMeasurement.md
+    - name: "Microsoft Advertising Policies Change Log"
+      href: hlp_BA_CONC_Policy_ChangeLog.md
+    - name: "Microsoft Advertising Agreement"
+      href: hlp_BA_CONC_Policy_AgreementPDF.md
+    - name: "Microsoft Advertising Policies"
+      href: hlp_BA_CONC_Policy_LanguageTOC.md
+    - name: "Microsoft Advertising Agreement Change Log"
+      href: hlp_BA_CONC_Policy_Agreement_ChangeLog.md
+    - name: "Microsoft Curate Advertising Agreement Change Log"
+      href: hlp_BA_CONC_Policy_Agreement_CurateChangeLog.md
+    - name: "Microsoft Monetize Advertising Agreement Change Log"
+      href: hlp_BA_CONC_Policy_Agreement_MonetizeChangeLog.md
+    - name: "Nielsen Customer Terms and Conditions"
+      href: hlp_BA_CONC_Policy_NielsenCustomer.md
+    - name: "Pilot Programs Policies"
+      href: hlp_BA_CONC_Policy_PilotPrograms.md
+    - name: "The Microsoft Standard Terms for Media Buyers Change Log"
+      href: hlp_BA_CONC_Policy_Agreement_InvestChangeLog.md
+    - name: "Why is This URL in My Search Advertising Dashboard?"
+      href: hlp_BA_CONC_Policy_SearchDashboard.md
+  - name: "Other topics"
+    items:
+    - name: "About Australia Financial Services verification"
+      href: hlp_BA_CONC_Policy_RestrictedFinanceAU.md
+    - name: "Adult Content"
+      href: hlp_BA_CONC_Policy_RestrictedAdult.md
+    - name: "Alcohol"
+      href: hlp_BA_CONC_Policy_RestrictedAlcohol.md
+    - name: "Animals and Wildlife"
+      href: hlp_BA_CONC_Policy_DisallowedEndangered.md
+    - name: "Areas of Questionable Legality"
+      href: hlp_BA_CONC_Policy_DisallowedAreas.md
+    - name: "Beauty and Cosmetics"
+      href: hlp_BA_CONC_Policy_RestrictedBeauty.md
+    - name: "Critical Events"
+      href: hlp_BA_CONC_Policy_DisallowedSensitive.md
+    - name: "Dating and companionship"
+      href: hlp_BA_CONC_Policy_RestrictedDating.md
+    - name: "Deceptive Products and Services"
+      href: hlp_BA_CONC_Policy_DisallowedDeceptive.md
+    - name: "Drugs and Related Paraphernalia"
+      href: hlp_BA_CONC_Policy_DisallowedDrugs.md
+    - name: "Financial Services"
+      href: hlp_BA_CONC_Policy_RestrictedFinance.md
+    - name: "Fireworks and Dangerous Materials"
+      href: hlp_BA_CONC_Policy_DisallowedFireworks.md
+    - name: "Food Products"
+      href: hlp_BA_CONC_Policy_RestrictedFood.md
+    - name: "Gambling and games"
+      href: hlp_BA_CONC_Policy_RestrictedGambling.md
+    - name: "Government Services and Products"
+      href: hlp_BA_CONC_Policy_RestrictedGov.md
+    - name: "Healthcare and Pharmaceutical"
+      href: hlp_BA_CONC_Policy_RestrictedPharma.md
+    - name: "Inaccessible site"
+      href: hlp_BA_CONC_policy_disallowedInaccessible.md
+    - name: "Information Integrity and Misleading Content"
+      href: hlp_BA_CONC_Policy_DisallowedInformation.md
+    - name: "Legal Services"
+      href: hlp_BA_CONC_Policy_RestrictedLegal.md
+    - name: "Malware, Malicious and Unwanted Software, and Phishing"
+      href: hlp_BA_CONC_Policy_DisallowedMalware.md
+    - name: "Microsoft Advertising Agreement"
+      href: hlp_BA_CONC_Policy_Agreement_MicrosoftAdvertising.md
+    - name: "Microsoft Advertising Contract Cut-over FAQ"
+      href: hlp_BA_CONC_Policy_InvestImpactOverview.md
+    - name: "Non-Indexed Sites"
+      href: hlp_BA_CONC_Policy_DisallowedNonIndexed.md
+    - name: "Nudity and Suggestive Content"
+      href: hlp_BA_CONC_Policy_RestrictedNudityandSuggestive.md
+    - name: "Offensive, Harmful, or Violent Content"
+      href: hlp_BA_CONC_Policy_DisallowedOffensive.md
+    - name: "Online Gaming"
+      href: hlp_BA_CONC_Policy_RestrictedOnline.md
+    - name: "Other Market Restricted Products and Services"
+      href: hlp_BA_CONC_Policy_RestrictedOther.md
+    - name: "People Finder and Research Sites"
+      href: hlp_BA_CONC_Policy_RestrictedPeople.md
+    - name: "Piracy"
+      href: hlp_BA_CONC_Policy_DisallowedPiracy.md
+    - name: "Political content"
+      href: hlp_BA_CONC_Policy_RestrictedPolitical.md
+    - name: "Pricing"
+      href: hlp_BA_CONC_Policy_RestrictedPricing.md
+    - name: "Promotion of third-party products and services"
+      href: hlp_BA_CONC_Policy_RestrictedThirdParty.md
+    - name: "Psychics, Tarot Reading, and Mediums"
+      href: hlp_BA_CONC_Policy_RestrictedPsychics.md
+    - name: "Public Service Announcements (psa) and Awareness Campaigns"
+      href: hlp_BA_CONC_Policy_RestrictedPublic.md
+    - name: "Religious Content"
+      href: hlp_BA_CONC_Policy_RestrictedReligious.md
+    - name: "Smart campaigns: Microsoft Advertising policies"
+      href: ../hlp_BA_CONC_SmartCamps_Policies.md
+    - name: "Software Download Products and Services, Freeware, and Shareware"
+      href: hlp_BA_CONC_Policy_RestrictedSoft.md
+    - name: "Solicitation of Funds and Fund-Raising"
+      href: hlp_BA_CONC_Policy_RestrictedSolicit.md
+    - name: "Surveillance Products and Services"
+      href: hlp_BA_CONC_Policy_RestrictedSurveillanceProducts.md
+    - name: "Tattoos and Body Piercings"
+      href: hlp_BA_CONC_Policy_RestrictedTattoo.md
+    - name: "Text Guidelines"
+      href: hlp_BA_CONC_Policy_TextGuidelines.md
+    - name: "Ticket Reselling"
+      href: hlp_BA_CONC_Policy_RestrictedTicket.md
+    - name: "Tobacco and Vaping Products"
+      href: hlp_BA_CONC_Policy_DisallowedTobacco.md
+    - name: "Tolled Numbers"
+      href: hlp_BA_CONC_Policy_RestrictedTolled.md
+    - name: "Trafficking or Exploitation"
+      href: hlp_BA_CONC_Policy_DisallowedTrafficking.md
+    - name: "Travel"
+      href: hlp_BA_CONC_Policy_RestrictedTravel.md
+    - name: "Understanding Egregious Violation Suspensions"
+      href: hlp_BA_CONC_Policy_UnderstandingViolation.md
+    - name: "Understanding Strike Violations"
+      href: hlp_BA_CONC_Policy_StrikeViolations.md
+    - name: "Unmoderated User-Generated Content"
+      href: hlp_BA_CONC_Policy_DisallowedUnregulated.md
+    - name: "Weapons, Firearms, and Ammunition"
+      href: hlp_BA_CONC_Policy_RestrictedWeapons.md
+  - name: "Policies and guidelines"
+    items:
+    - name: "Creative Specs"
+      href: hlp_BA_CONC_Policy_CreativeSpecs.md
+    - name: "Intellectual Property Policies"
+      href: hlp_BA_CONC_Policy_IntellectualPolicies.md
+    - name: "Product Ads Policies"
+      href: hlp_BA_CONC_Policy_ProductAdPolicies.md
+    - name: "Ad Extensions Policies"
+      href: hlp_BA_CONC_Policy_AdExtensionPolicies.md
+    - name: "Restricted Content"
+      href: hlp_BA_CONC_Policy_RestrictedContent.md
+    - name: "Disallowed Content"
+      href: hlp_BA_CONC_Policy_DisallowedContent.md
+    - name: "Ad Relevance and Landing Page Quality"
+      href: hlp_BA_CONC_Policy_RelevanceAndQuality.md
+    - name: "Duplicate Ads in Search"
+      href: hlp_BA_CONC_Policy_DuplicateAds.md
+    - name: "General Ad Requirements"
+      href: hlp_BA_CONC_Policy_GeneralAdRequirements.md
+    - name: "What Happens When an Ad Policy is Violated"
+      href: hlp_BA_CONC_Policy_ImpactToYourMicrosoftAdsAccount.md
+    - name: "Privacy and Personalization"
+      href: hlp_BA_CONC_Policy_LegalPrivacyPersonalization.md
+    - name: "Introduction to Microsoft Advertising Network Policies"
+      href: hlp_BA_CONC_Policy_Introduction.md
+    - name: "Invalid Traffic — Monetize Policy & Claim Submission Process"
+      href: hlp_BA_CONC_Policy_MonetizeIVT.md

@@ -1,21 +1,22 @@
-﻿---
-title: Make updates across accounts with bulk upload
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: You can make updates to campaign data across accounts with bulk upload.
+---
+title: "Make updates across accounts with bulk upload"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_AboutBulk"
+description: "You can make updates to campaign data across accounts with bulk upload."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Make updates across accounts with bulk upload
 
 > [!IMPORTANT]
-> Not everyone has this feature. Why not? Bulk upload is a powerful tool that allows you to manage multiple accounts. You need to have a Microsoft Advertising account manager to use it. If you have an account manager and you donâ€™t see this feature in Microsoft Advertising, then contact your account manager.
+> Not everyone has this feature. Why not? Bulk upload is a powerful tool that allows you to manage multiple accounts. You need to have a Microsoft Advertising account manager to use it. If you have an account manager and you don’t see this feature in Microsoft Advertising, then contact your account manager.
 
-If you manage multiple Microsoft Advertising accounts â€” each of which could themselves have multiple accounts, you can make updates across any and all of their campaigns at the same time, in bulk.
+If you manage multiple Microsoft Advertising accounts — each of which could themselves have multiple accounts, you can make updates across any and all of their campaigns at the same time, in bulk.
 
 ## What bulk upload gives you
 
@@ -27,6 +28,8 @@ Or maybe you've discovered a trend in keyword popularity and you want to raise a
 
 The process is as simple as 1, 2, 3:
 
-- Set filters to query all of your campaign data, and then download the resulting campaign spreadsheet. For more information, see [Download a spreadsheet for bulk upload](hlp_BA_CONC_BulkDownload.md).
-- Make your changes in the downloaded spreadsheet. For more information, see [How do I edit my downloaded spreadsheet for bulk upload?](hlp_BA_CONC_BulkEditing.md)
-- Upload the updated spreadsheet. For more information, see [Upload an edited spreadsheet](hlp_BA_CONC_BulkUpload.md).
+1. Set filters to query all of your campaign data, and then download the resulting campaign spreadsheet. For more information, see [Download a spreadsheet for bulk upload](<hlp_BA_CONC_BulkDownload.md>).
+
+2. Make your changes in the downloaded spreadsheet. For more information, see [How do I edit my downloaded spreadsheet for bulk upload?](<hlp_BA_CONC_BulkEditing.md>)
+
+3. Upload the updated spreadsheet. For more information, see [Upload an edited spreadsheet](<hlp_BA_CONC_BulkUpload.md>).

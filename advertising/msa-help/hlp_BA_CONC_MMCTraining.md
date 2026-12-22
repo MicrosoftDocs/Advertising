@@ -1,19 +1,22 @@
-﻿---
-title: Microsoft merchant center training
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Microsoft Merchant Center training courses to maximize your Shopping campaigns.
+---
+title: "Microsoft Merchant Center Training"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_MMCTraining"
+description: "Microsoft Merchant Center training courses to maximize your Shopping campaigns."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# Microsoft merchant center training
+# Microsoft Merchant Center Training
 
-> [!TIP]
-> [New to Microsoft Shopping campaigns? Learn how to get started in this training course.](https://go.microsoft.com/fwlink/?linkid=2130007)
+<div class="trainingContainer">
+<div class="training"><a href="https://go.microsoft.com/fwlink/?LinkId=2130007">New to Microsoft Shopping campaigns? Learn how to get started in this training course.</a> </div>
+</div>
 
-> [!TIP]
-> [Learn how to set up your feed file in this training course.](https://go.microsoft.com/fwlink/?linkid=2129851)
+<div class="trainingContainer">
+<div class="training"><a href="https://go.microsoft.com/fwlink/?LinkId=2129851">Learn how to set up your feed file in this training course.</a> </div>
+</div>

@@ -1,28 +1,31 @@
-﻿---
-title: Smart campaigns - Define special pages of your website
-ms.service: msa-help
-ms.subservice: msa-ads-extensions
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Tell us which pages are most important to your business, and we can give you specific data on customer actions on those pages.
+---
+title: "Smart campaigns: Define special pages of your website"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-ads-extensions"
+source_topic: "hlp_BA_CONC_SmartCT_SpecialPages"
+description: "Tell us which pages are most important to your business, and we can give you specific data on customer actions on those pages."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# Smart campaigns - define special pages of your website
+# Smart campaigns: Define special pages of your website
 
 > [!NOTE]
-> Not everyone has this feature yet. If you don't, don't worryâ€”it's coming soon!
+> Not everyone has this feature yet. If you don't, don't worry—it's coming soon!
 
-Some pages on your website are more important than others, depending on your business goal. You can define these as **Special pages** when you [set up customer action tracking](hlp_BA_CONC_SmartCT_Intro.md). Microsoft Advertising can then give you more detailed information on how customers interact with these pages. This is the insight you need to ensure you're getting the return on investment (ROI) you want from your ad campaign.
+Some pages on your website are more important than others, depending on your business goal. You can define these as **Special pages** when you [set up customer action tracking](<hlp_BA_CONC_SmartCT_Intro.md>). Microsoft Advertising can then give you more detailed information on how customers interact with these pages. This is the insight you need to ensure you're getting the return on investment (ROI) you want from your ad campaign.
 
 ## What are my special pages?
 
 Well, what's your business goal?
 
 - If you're trying to **sell products**, then your special pages might be pages like product descriptions and order confirmations.
+
 - If you're trying to **generate leads**, then your special pages might be sign-up pages.
+
 - If you're trying to **raise brand awareness**, then your special pages might be blog posts about your brand.
 
 > [!NOTE]
@@ -53,6 +56,6 @@ When you add a special page, the qualifier (Contains, Equals, or Begins with) gi
 | Qualifier | Example | Why you might use it |
 | --- | --- | --- |
 | **Contains** | Contoso5000 | You want every page about a specific brand to be counted as this special page. |
-| **thankyou** | You want every product confirmation page to be counted as this special page. |  |
+|  | thankyou | You want every product confirmation page to be counted as this special page. |
 | **Equals** | www.contoso.com/us/menswear/Contoso5000/xy/sizing | You only want one, specific page to be counted as this special page. |
 | **Begins with** | www.contoso.com/promotional-offers | You want all pages in a subdomain to be counted as this special page. |

@@ -1,12 +1,13 @@
-﻿---
-title: Did I bid high enough?
-ms.service: msa-help
-ms.subservice: msa-campaigns-bidding
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: How Microsoft Advertising can help you decide how much to bid.
+---
+title: "Did I bid high enough?"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-campaigns-bidding"
+source_topic: "hlp_BA_CONC_BiddingStrategy"
+description: "How Microsoft Advertising can help you decide how much to bid."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -18,5 +19,6 @@ When creating your keywords, Microsoft Advertising provides you suggested bids f
 
 The bid amount is deducted from your campaign budget each time your ad is clicked. The actual cost for each keyword or placement varies depending on the following:
 
-- **Your bid on a keyword or placement.** Your keyword or placement bid is the maximum amount you can be charged when your ad is clicked. Learn more about bidding in [Set your campaign budget and bid amounts](hlp_BA_CONC_NewAd_SetCampaignBudgetAndBidAmounts.md).
-- **Incremental bids to target customers by time of day, gender, or other targeting criteria.** When one or more of your target criteria is met and your ad is clicked, you also pay the amount of your corresponding incremental bids. Thus incremental bids can increase the cost of your default and custom bids. Learn about targeting and incremental bids in [How to target my customers by adjusting my bids](hlp_BA_CONC_AboutAdvancedBidding.md).
+- **Your bid on a keyword or placement.** Your keyword or placement bid is the maximum amount you can be charged when your ad is clicked. Learn more about bidding in [Set your campaign budget and bid amounts](<hlp_BA_CONC_NewAd_SetCampaignBudgetAndBidAmounts.md>).
+
+- **Incremental bids to target customers by time of day, gender, or other targeting criteria.** When one or more of your target criteria is met and your ad is clicked, you also pay the amount of your corresponding incremental bids. Thus incremental bids can increase the cost of your default and custom bids. Learn about targeting and incremental bids in [How to target my customers by adjusting my bids](<hlp_BA_CONC_AboutAdvancedBidding.md>).

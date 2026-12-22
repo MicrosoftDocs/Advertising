@@ -1,0 +1,2 @@
+> [!IMPORTANT]
+> Ensure proper consent transmission for users visiting from the European Economic Area (EEA), the United Kingdom, and Switzerland by implementing [Consent Mode](<../hlp_BA_CONC_UET_Consent.md>) or the [Transparency and Consent Framework (TCF)](<../hlp_BA_CONC_UET_TCF.md>) with your UET tags to avoid any negative impact on conversion attribution and remarketing segments. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR). [Learn more](<../hlp_BA_CONC_UET_ConsentFAQ.md>)

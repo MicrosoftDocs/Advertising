@@ -1,119 +1,133 @@
-﻿---
-title: In-market audiences - Reach people who are ready to buy
-ms.service: msa-help
-ms.subservice: msa-audience-display-video
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn how to use in-market audiences to increase conversions and improve bids and targeting.
+---
+title: "In-market audiences: Reach people who are ready to buy"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-audience-display-video"
+source_topic: "hlp_BA_CONC_Audiences_InMarketAudience"
+description: "Learn how to use in-market audiences to increase conversions and improve bids and targeting."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# In-market audiences - Reach people who are ready to buy
+# In-market audiences: Reach people who are ready to buy
 
 > [!NOTE]
-> Learn more about where [in-market audiences are available](hlp_BA_CONC_Countries.md).
+> Learn more about where [in-market audiences are available](<hlp_BA_CONC_Countries.md>).
 
 In-market audiences are curated lists of customers who have shown purchase intent signals within a particular category, including searches and clicks on Bing and page views on Microsoft services. Microsoft Advertising supplies the curated list of potential customers, unlike remarketing in a paid search where the advertiser creates the list. You can target and modify bids for these audiences by associating in-market audience lists to ad groups or campaigns, similar to what you do with remarketing lists.
 
 ## Why use in-market audiences?
 
-- **Increase conversions**: Reach curated audiences that are more likely to convert in your category.
+**Increase conversions**. Reach curated audiences that are more likely to convert in your category.
 
-- **Improve bids and targeting**: Set up your ad group or campaign to be exclusive to an audience with an in-market audience or available to everyone, but with a bid adjustment for your targeted audience.
+**Improve bids and targeting**. Set up your ad group or campaign to be exclusive to an audience with an in-market audience or available to everyone, but with a bid adjustment for your targeted audience.
 
-- **Simple set-up**: In-market audiences are simple to set up and donâ€™t require UET tags.
+**Simple set-up**. In-market audiences are simple to set up and don’t require UET tags.
 
 ## Using in-market audiences
 
-- **How do I select in-market audiences?**
+<div class="msa-expandos" data-multiple="true">
 
-  1. From the navigation menu on the left, hover over **Campaigns** and select **Audiences**.
-  1. Select **Create association**.
-  1. Under **Ad group targeting** or **Campaign targeting**, select **In-market audiences**.
-  1. Select the in-market audience you want to associate with the ad group or campaign.
+<details>
+<summary>How do I select in-market audiences?</summary>
 
-     > [!NOTE]
-     > Under the list size column, you can view the estimated number of customers included in each audience as well as a breakdown by supported network and market.
-  1. Select your targeting settings.
-  1. Select **Save**.
+1. From the navigation menu on the left, hover over **Campaigns** and select **Audiences**.
 
-- **How do I manage existing in-market audiences?**
+2. Select **Create association**.
 
-  1. From the navigation menu on the left, select **Tools** > **Audiences**.
-  1. Select the existing audience associations you want to edit from the table.
-  1. Select **Edit** to Pause, Delete, Exclude, or Change the bid adjustment.
+3. Under **Ad group targeting** or **Campaign targeting**, select **In-market audiences**.
 
-- **How do I set up bulk associations of in-market audiences?**
+4. Select the in-market audience you want to associate with the ad group or campaign. Note: Under the list size column, you can view the estimated number of customers included in each audience as well as a breakdown by supported network and market.
 
-  1. From the navigation menu on the left, hover over **Campaigns** and select **Ad groups** > **Ad groups**.
-  1. Select the ad groups or campaigns you want to associate with audiences from the table.
-  1. Select **Edit** > **Associate with audiences**.
-  1. Update the **Ad group targeting**/**Campaign targeting** and **Ad group exclusions**/**Campaign exclusions** details for the selected ad groups or campaigns.
-  1. Select **Save**.
+5. Select your targeting settings.
 
-- **What in-market audience categories are available?**
+6. Select **Save**.
 
-  Take a look at this [up-to-date list of all the available in-market audiences](https://go.microsoft.com/fwlink/?linkid=872520).
+</details>
 
-- **FAQs**
+<details>
+<summary>How do I manage existing in-market audiences?</summary>
 
-  - **Who should use in-market audiences?**
+1. From the navigation menu on the left, select **Tools** \> **Audiences**.
 
-    Businesses large and small can benefit from using in-market audiences. If you have customers who are represented in one of the in-market audiences, you should use this feature to reach more potential customers. For example, an auto business should associate ad groups or campaigns to the "Vehicles/Motor Vehicles/Cars & Trucks" in-market audience.
+2. Select the existing audience associations you want to edit from the table.
 
-  - **Who shouldn't use in-market audiences?**
+3. Select **Edit** to Pause, Delete, Exclude, or Change the bid adjustment.
 
-    If you donâ€™t have customers in one of the available in-market audience categories listed, you shouldnâ€™t use this feature, as youâ€™d be extending your reach to the wrong audience.
+</details>
 
-  - **Are additional in-market audiences going to be released?**
+<details>
+<summary>How do I set up bulk associations of in-market audiences?</summary>
 
-    Yes. Additional in-market audiences will be released soon and Microsoft Advertising will continue to evaluate additional in-market audiences.
+1. From the navigation menu on the left, hover over **Campaigns** and select **Ad groups** \> **Ad groups**.
 
-  - **What campaign and ad types do in-market audiences work with?**
+2. Select the ad groups or campaigns you want to associate with audiences from the table.
 
-    In-market audiences work with all campaign and ad types, including Dynamic Search ads and Microsoft Shopping campaigns. (While in-market audiences are not specifically optimized for Microsoft Shopping campaigns, you can associate in-market audiences to Shopping campaigns and monitor their performance.)
+3. Select **Edit** \> **Associate with audiences**.
 
-  - **Can I use in-market audiences in my campaigns that run across all device types?**
+4. Update the **Ad group targeting**/**Campaign targeting** and **Ad group exclusions**/**Campaign exclusions** details for the selected ad groups or campaigns.
 
-    Yes. In-market audiences can be associated to ad groups or campaigns for computer, tablet, and mobile devices.
+5. Select **Save**.
 
-  - **Can I use in-market audiences in my campaigns that run across the entire Microsoft Search Network, including syndicated partners?**
+</details>
 
-    No, in-market audiences are only supported on sites owned and operated by Bing, AOL, and Yahoo.
+<details>
+<summary>What in-market audience categories are available?</summary>
 
-  - **Are exclusions allowed for in-market audiences?**
+Use [Audience planner](<hlp_BA_CONC_Audiences_NetworkPlanner.md>) in Microsoft Advertising to view the availability of in-market audience lists across markets.
 
-    Yes. Exclusions can be used for in-market audiences and all audience targeting offerings.
+</details>
 
-  - **How do I edit the targeting setting for an association?**
+<details>
+<summary>FAQs</summary>
 
-    The targeting setting can be edited one ad group or campaign at a time from the **Audiences** page by selecting **Create association** and then selecting the relevant ad group or campaign. The updated targeting setting is applied to all the associations of that ad group or campaign. If you want to do this in bulk for multiple ad groups or campaigns, please use [Microsoft Advertising Editor](hlp_BA_CONC_AboutDesktop.md). [Learn more about editing the targeting setting for an association](hlp_BA_CONC_Audiences_TargetSettings.md).
+**Who should use in-market audiences?** \
+Businesses large and small can benefit from using in-market audiences. If you have customers who are represented in one of the in-market audiences, you should use this feature to reach more potential customers. For example, an auto business should associate ad groups or campaigns to the "Vehicles/Motor Vehicles/Cars & Trucks" in-market audience.
 
-  - **Can I use a "Target and bid" setting for one audience list and a "Bid only" setting for another audience list in the same ad group or campaign?**
+**Who shouldn't use in-market audiences?** \
+If you don’t have customers in one of the available in-market audience categories listed, you shouldn’t use this feature, as you’d be extending your reach to the wrong audience.
 
-    No, you can only select one targeting setting per ad group or campaign that will apply to all your audience lists in that ad group or campaign (either "Target and bid" or "Bid only"). It isn't possible to use different targeting settings in the same ad group or campaign for remarketing lists, in-market audiences, and custom audiences. Whichever setting you've selected most recently ("Target and bid" or "Bid only") overrides any previous settings.
+**Are additional in-market audiences going to be released?** \
+Yes. Additional in-market audiences will be released soon and Microsoft Advertising will continue to evaluate additional in-market audiences.
 
-  - **Does enhanced CPC (auto-bidding) work with in-market audiences?**
+**What campaign and ad types do in-market audiences work with?** \
+In-market audiences work with all campaign and ad types, including Dynamic Search ads and Microsoft Shopping campaigns. (While in-market audiences are not specifically optimized for Microsoft Shopping campaigns, you can associate in-market audiences to Shopping campaigns and monitor their performance.)
 
-    Yes. Enhanced CPC works with in-market audiences.
+**Can I use in-market audiences in my campaigns that run across all device types?** \
+Yes. In-market audiences can be associated to ad groups or campaigns for computer, tablet, and mobile devices.
 
-  - **How should I use in-market audiences with remarketing?**
+**Can I use in-market audiences in my campaigns that run across the entire Microsoft Search Network, including syndicated partners?** \
+No, in-market audiences are only supported on sites owned and operated by Bing, AOL, and Yahoo.
 
-    Use in-market audiences with remarketing to reach even more potential customers. Remarketing focuses on customers who have previously interacted with your website, while in-market audiences helps to acquire new customers and grow your remarketing lists.
+**Are exclusions allowed for in-market audiences?** \
+Yes. Exclusions can be used for in-market audiences and all audience targeting offerings.
 
-  - **How should I evaluate in-market audience performance?**
+**How do I edit the targeting setting for an association?** \
+The targeting setting can be edited one ad group or campaign at a time from the **Audiences** page by selecting **Create association** and then selecting the relevant ad group or campaign. The updated targeting setting is applied to all the associations of that ad group or campaign. If you want to do this in bulk for multiple ad groups or campaigns, please use [Microsoft Advertising Editor](<hlp_BA_CONC_AboutDesktop.md>). [Learn more about editing the targeting setting for an association](<hlp_BA_CONC_Audiences_TargetSettings.md>).
 
-    We recommend you run one campaign with no audience targeting and run the same campaign with in-market audiences associated. This will help you understand how audience targeting can help to optimize your campaign performance.
+**Can I use a "Target and bid" setting for one audience list and a "Bid only" setting for another audience list in the same ad group or campaign?** \
+No, you can only select one targeting setting per ad group or campaign that will apply to all your audience lists in that ad group or campaign (either "Target and bid" or "Bid only"). It isn't possible to use different targeting settings in the same ad group or campaign for remarketing lists, in-market audiences, and custom audiences. Whichever setting you've selected most recently ("Target and bid" or "Bid only") overrides any previous settings.
 
-  - **How many in-market audience associations can I have?**
+**Does enhanced CPC (auto-bidding) work with in-market audiences?** \
+Yes. Enhanced CPC works with in-market audiences.
 
-    Take a look at the table in [What are my options for audiences?](hlp_BA_CONC_Audiences_Options.md)
+**How should I use in-market audiences with remarketing?** \
+Use in-market audiences with remarketing to reach even more potential customers. Remarketing focuses on customers who have previously interacted with your website, while in-market audiences helps to acquire new customers and grow your remarketing lists.
 
-  - **What is the ad delivery behavior when multiple audiences are associated with the same ad group or campaign?**
+**How should I evaluate in-market audience performance?** \
+We recommend you run one campaign with no audience targeting and run the same campaign with in-market audiences associated. This will help you understand how audience targeting can help to optimize your campaign performance.
 
-    If multiple audiences (for example, remarketing list and in-market audience) are associated with the same ad group or campaign and a user qualifies to be part of those multiple audiences, the audience with the highest bid will be applied.
+**How many in-market audience associations can I have?** \
+Take a look at the table in [What are my options for audiences?](<hlp_BA_CONC_Audiences_Options.md>)
+
+**What is the ad delivery behavior when multiple audiences are associated with the same ad group or campaign?** \
+If multiple audiences (for example, remarketing list and in-market audience) are associated with the same ad group or campaign and a user qualifies to be part of those multiple audiences, the audience with the highest bid will be applied.
+
+</details>
+
+</div>
 
 > [!NOTE]
-> In-market audiences are just one of our [audience targeting options](hlp_BA_CONC_Audiences_Options.md).
+> In-market audiences are just one of our [audience targeting options](<hlp_BA_CONC_Audiences_Options.md>).

@@ -1,16 +1,17 @@
-﻿---
-title: Microsoft Advertising contract cut-over FAQ
-ms.service: msa-help
-ms.subservice: msa-billing-payments-tax
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: If you were previously a Xandr customer who has recently signed a new agreement with Microsoft Advertising, please note the following.
+---
+title: "Microsoft Advertising Contract Cut-over FAQ"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-billing-payments-tax"
+source_topic: "hlp_BA_CONC_Billing_InvestFAQ"
+description: ""
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# Microsoft Advertising contract cut-over FAQ
+# Microsoft Advertising Contract Cut-over FAQ
 
 ## Invest impact overview
 
@@ -22,7 +23,7 @@ You will be receiving the final Xandr invoice for Invest service **up to the eff
 
 **2. Invoice/Payment Impact After Microsoft contract effective date**
 
-For Invest services **after the effective date** of the new Microsoft Advertising contract, you will be receiving a **new Microsoft Advertising invoice** which *may have* different net terms and invoice currency than what you have previously had under the prior contract. Additionally, you will notice that Microsoft Advertising invoices have a different bank account under the payment instruction section.
+For Invest services **after the effective date** of the new Microsoft Advertising contract, you will be receiving a **new Microsoft Advertising invoice** which **may have** different net terms and invoice currency than what you have previously had under the prior contract. Additionally, you will notice that Microsoft Advertising invoices have a different bank account under the payment instruction section.
 
 You may need to add Microsoft Advertising as a new supplier with the new bank account details as it appears on the Microsoft Advertising invoice in your account payable system/tool.
 

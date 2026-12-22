@@ -1,0 +1,1 @@
+Choose the appropriate goal for this campaign and we'll suggest the most helpful features for your campaign. You'll still have access to all Microsoft Advertising features regardless of the goal you choose.

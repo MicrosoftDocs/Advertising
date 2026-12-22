@@ -1,17 +1,16 @@
-## Payment information
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
 
-To process your payment, include your **8-digit Microsoft Advertising account number** and the word "Prepay" (if funding a prepay account) in your bank transfer's payment details. If we do not receive your account number, **your payment will be returned**.
+- Your 8-digit Microsoft Advertising account number
+
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
 
 **Bank transfer information:**
-| Field | Value |
+
+| Column 1 | Column 2 |
 | --- | --- |
-| Bank name | Citibank London |
-| Bank address | Citigroup Centre, 33 Canada Square, Canary Wharf, London E14 5LB, United Kingdom |
-| Account name | Microsoft Online, Inc. |
-| Account number | 18203911 |
-| IBAN number | GB54 CITI 1850 0818 2039 11 |
-| Swift code | CITIGB2L |
-| Sort code | 18-50-08 |
-| Corresponding bank | Citibank NA London |
-| Corr. bank swift code | CITIGB2L |
-| What to expect | Up to 5 business days after transfer completes |
+| **Bank name** | Citibank London |
+| **Bank address** | Citigroup Centre<br />33 Canada Square, Canary Wharf<br />London E14 5LB, United Kingdom |
+| **Bank transfers** | Account name: Microsoft Online, Inc.<br />Account number: 18203911<br />IBAN number: GB54 CITI 1850 0818 2039 11 <br />Swift code: CITIGB2L<br />Sort code: 18-50-08<br />Corresponding bank: Citibank NA London<br />Corr. bank swift code: CITIGB2L |
+| What to expect | It can take up to 5 business days after the wire transfer is complete for the funds to appear in your Microsoft Advertising account. |

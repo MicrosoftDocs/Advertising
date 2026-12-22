@@ -1,12 +1,13 @@
-﻿---
-title: Make your store Universal Commerce Protocol (UCP) ready
-ms.service: msa-help
-ms.subservice: msa-shopping-merchant-center
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn how to configure your store for UCP readiness.
+---
+title: "Make your store Universal Commerce Protocol (UCP) ready"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-shopping-merchant-center"
+source_topic: "hlp_BA_CONC_BMC_UCP"
+description: "Learn how to configure your store for UCP readiness."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -18,24 +19,25 @@ This article explains store settings and product attributes in Microsoft Merchan
 
 Your return policy explains how customers can return items purchased from your store. To configure this setting, you must include a return policy URL, a return window (number of days, lifetime, or no returns), and any applicable restocking fee.
 
-If some products follow different return terms, such as clearance or final-sale items, you can create one exception policy. Assign it an exception label, and then update your product feed with the matching "return_policy_label" so the exception applies only to those products.
+If some products follow different return terms, such as clearance or final-sale items, you can create one exception policy. Assign it an exception label, and then update your product feed with the matching "return\_policy\_label" so the exception applies only to those products.
 
-- **Where to set it**
+**Where to set it**
 
-  Go to **Store settings** > **UCP settings** > **Return policy**, then enable the policy.
+Go to **Store settings** \> **UCP settings** \> **Return policy**, then enable the policy.
 
-- **Required information**
+**Required information**
 
-  - Return policy URL
-  - Return window (no returns, number of days, or lifetime)
-  - Restocking fee (no fee, fixed amount or percentage)
+- Return policy URL
 
-- **Optional: Exception policy**
+- Return window (no returns, number of days, or lifetime)
 
-  If some products follow different return rules, you can define one exception policy. Update the attribute in your product feed with this exception labelâ€”return_policy_labelsâ€”so the different return policy applies to those products.
+- Restocking fee (no fee, fixed amount or percentage)
 
-  > [!NOTE]
-  > There is a maximum of 50 characters per string.
+**Optional: Exception policy**
+
+If some products follow different return rules, you can define one exception policy. Update the attribute in your product feed with this exception label—return\_policy\_labels—so the different return policy applies to those products.
+
+**Note:** There is a maximum of 50 characters per string.
 
 ## Customer support
 
@@ -43,21 +45,25 @@ Provide customer support information so customers know who to contact about orde
 
 You can also optionally add a support email address, phone number, and indicate whether live chat or chatbot support is available.
 
-- **Where to set it**
+**Where to set it**
 
-  Go to **Store settings** > **UCP settings** > **Customer support**, then enable it.
+Go to **Store settings** \> **UCP settings** \> **Customer support**, then enable it.
 
-- **Required**
+**Required**
 
-  Customer service URL (for example, a contact form or help center)
+Customer service URL (for example, a contact form or help center)
 
-- **Optional**
+**Optional**
 
-  - Support email address
-  - Phone number
-  - Live chat availability
-  - Chatbot availability
-  - Preferred method of contact
+- Support email address
+
+- Phone number
+
+- Live chat availability
+
+- Chatbot availability
+
+- Preferred method of contact
 
 ## Product warnings
 
@@ -69,5 +75,5 @@ Add the following fields to your product feed:
 
 | Field | Purpose | Requirements |
 | --- | --- | --- |
-| **consumer_message_type** | Category of warning (for example, safety, legal, health, or environmental) | Enum (e.g., legal_disclaimer, safety_warning, prop_65) |
-| **consumer_message_content** | Warning text shown to customers | - Max of 1,000 characters per string<br>- Accepted HTML tags: `<b>,<br>, <i>, and <a href>` |
+| consumer\_notice\_type | Category of warning (for example, safety, legal, health, or environmental) | Enum (e.g., legal\_disclaimer, safety\_warning, prop\_65) |
+| consumer\_notice\_message | Warning text shown to customers | <ul><li>Max of 1,000 characters per string</li><li>Accepted HTML tags: &lt;b&gt;, &lt;br&gt;, &lt;i&gt;, and &lt;a href&gt;</li></ul> |

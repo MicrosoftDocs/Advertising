@@ -1,61 +1,135 @@
-﻿---
-title: UET and Clarity integration
-ms.service: msa-help
-ms.subservice: msa-conversions-uet
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: You can enable UET tags for Clarity. Use one UET tag for conversion tracking, remarketing, and visual analytics.
+---
+title: "UET and Clarity integration"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-conversions-uet"
+source_topic: "hlp_BA_CONC_UET_Clarity"
+description: "Integrate UET with Microsoft Clarity to use one tag for analytics, conversion tracking, automated bidding, and audience targeting."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # UET and Clarity integration
 
-[Clarity](https://go.microsoft.com/fwlink/?linkid=2167826) is Microsoftâ€™s free behavioral analysis tool that helps you understand how customers interact with your website. By integrating Universal Event Tracking (UET) with Clarity, you can use a single UET tag for behavioral insights such as heatmaps and session playbacks, conversion tracking, automated bidding, and audience targeting. Once enabled, your UET tag sends data, or signals, from your website to Clarity.
+> [!NOTE]
+> Not everyone has this feature yet. If you don't, don't worry—it's coming soon!
 
-## Enable or disable Clarity for an existing active or inactive UET tag
+Microsoft Clarity is a free behavioral analytics tool that shows how people interact with your website. [Learn more about Microsoft Clarity](<https://go.microsoft.com/fwlink/?LinkId=2167826>).
 
-1. From the navigation menu on the left, hover over **Conversions** and select **UET tag**.
-1. In the table, hover over **Tag name** for the tag you want to enable or disable Clarity for.
-1. Select the **Pencil icon** to the right of the **Tag name**.
-1. Select or clear the checkbox for **Enable Microsoft Clarity**.
-1. Select **Save**.
+When you integrate Universal Event Tracking (UET) with Clarity, you can use a single UET tag for behavioral insights (heatmaps and session recordings), conversion tracking, automated bidding, and audience targeting. After you enable integration, your UET tag sends site data (signals) to Clarity.
 
-## Enable or disable Clarity for an existing unverified UET tag
+## Set up a UET tag using Microsoft Clarity
 
-1. From the navigation menu on the left, hover over **Conversions** and select **UET tag**.
-1. In the table, select the **Tag name** for the tag you want to enable Clarity for.
-1. Select **Continue tag setup**.
-1. Select or clear the checkbox for **Enable Microsoft Clarity**.
-1. Select **Save**.
+If your website already has a Microsoft Clarity tag installed, you may be able to set up your UET tag without adding additional code. During UET tag setup, select **Install via Microsoft Clarity** to connect your UET tag to an existing Clarity project for the same website.
+
+**Before you begin**
+
+- You need access to the Clarity project for your website.
+
+- If you don't have access, ask a project admin or use another setup method.
+
+**Set up your tag**
+
+1. In Microsoft Advertising, start creating a conversion goal.
+
+2. Enter or select the website.
+
+3. Under **Install via Microsoft Clarity**, select **Set up now**.
+
+4. Sign in to Clarity if prompted.
+
+5. Select the matching Clarity project.
+
+6. Review the details, then select **Confirm**.
+
+7. Close the Clarity window and return to Microsoft Advertising.
+
+8. Continue tag testing and complete conversion setup.
+
+**If you don't see Install via Microsoft Clarity**
+
+- Look under **Other methods**.
+
+- If it isn't available, choose a different setup method.
+
+**If setup doesn't work**
+
+If setup fails, check your permissions and try again.
+
+- Confirm you are signed in to the correct Clarity account.
+
+- Check project access permissions.
+
+- Use another setup method if needed.
+
+> [!IMPORTANT]
+> By linking UET with Clarity, you allow Microsoft Advertising to manage the connection and access analytics on your behalf.
+>
+> You are responsible for maintaining a compliant privacy policy and meeting consent requirements for your site.
+
+## Enable or disable Clarity for an existing UET tag
+
+**For active or inactive tags**
+
+1. From the navigation menu on the left, select **Conversions**, then select **UET**.
+
+2. Select the tag.
+
+3. Select **Edit**.
+
+4. Select or clear **Enable Microsoft Clarity**.
+
+5. Select **Save**.
+
+**For unverified tags**
+
+1. From the navigation menu on the left, select **Conversions**, then select **UET**.
+
+2. Select the tag.
+
+3. Select **Continue tag setup**.
+
+4. Select or clear **Enable Microsoft Clarity**.
+
+5. Select **Save**.
 
 > [!NOTE]
-> - New UET tags don't capture Clarity data by default. [Learn more about creating a UET tag](hlp_BA_PROC_UETv2CreateTag.md).
-> - You can enable Clarity signals either during or after UET tag creation.
-> - To learn more about Clarity, its features, and what data it captures, visit the [Clarity documentation](https://go.microsoft.com/fwlink/?linkid=2167826).
+> New UET tags don't capture Clarity data by default. Enable Clarity during or after setup.
 
 ## Access your Clarity account in Microsoft Advertising
 
-1. From the navigation menu on the left, hover over **Conversions** and select **UET tag**.
-1. Find your UET tag in the table and under the **Action** column, select **View tag**.
+1. From the navigation menu on the left, select **Conversions**, then select **UET**.
 
-   > [!NOTE]
-   > If you don't have a UET tag, [learn how to create one](hlp_BA_CONC_UET_Setup_Master.md).
-1. From the **View UET tag tracking code** window, select **Microsoft Clarity account**.
+2. Select **View tag**.
 
-## Clarity filters
+3. In the tracking code window, select **Microsoft Clarity account**.
 
-Clarity offers a wide range of powerful filters to help you sort and customize Recordings, Heatmaps, and Dashboard. By choosing the right filter for your needs, you can find interesting patterns in your data and make better-informed decisions.
+If you don't have a UET tag, [create one first](<hlp_BA_CONC_UET_Setup_Master.md>).
 
-Use filters to drill deep into user behavior at page or a session-level. For example, you can use page filters to focus on data related only to a specific page on your site. You can also use session filters to understand how diverse types of users interact with your site. [Learn more about Clarity filters](https://go.microsoft.com/fwlink/?linkid=2279200).
+## Use Clarity insights
 
-## Clarity Heatmaps
+After connecting your UET tag, explore Clarity data to understand user behavior.
 
-A Heatmap (or Heat map) is a visualization tool that makes it easy to analyze aggregated information about how users interact with the website.
+**Filters**
 
-Clarity tracks all visitor clicks and scrolls on mobile, desktop, and tablet and automatically generates a heat map. This data helps you identify the most engaged areas and figure out gaps. [Learn more about Clarity Heatmaps](https://go.microsoft.com/fwlink/?linkid=2279300).
+Filters help you analyze activity at the page or session level.
+
+- Use page filters to focus on a specific URL.
+
+- Use session filters to compare user groups.
+
+[Learn more about Clarity filters](<https://go.microsoft.com/fwlink/?LinkId=2279200>).
+
+**Heatmaps**
+
+Heatmaps show clicks and scroll behavior across devices.
+
+Use them to identify high-engagement areas, and find friction points and missed opportunities.
+
+[Learn more about Clarity heatmaps](<https://go.microsoft.com/fwlink/?LinkId=2279300>).
 
 ## Related videos
 
-- [Watch the video](https://www.youtube.com/watch?v=xGcQl4jTIXQ)
+> [!VIDEO https://www.youtube.com/embed/xGcQl4jTIXQ?si=jIo90wefAdny_oQl]

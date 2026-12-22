@@ -1,24 +1,24 @@
-﻿---
-title: Set your campaign budget and bid amounts
-ms.service: msa-help
-ms.subservice: msa-accounts-setup
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn about your campaign budget type (Daily - Standard or Shared - Standard) and your keyword bids.
+---
+title: "Set your campaign budget and bid amounts"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-accounts-setup"
+source_topic: "hlp_BA_CONC_NewAd_SetCampaignBudgetAndBidAmounts"
+description: "Learn about your campaign budget type (Daily - Standard or Shared - Standard) and your keyword bids."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Set your campaign budget and bid amounts
 
 > [!NOTE]
-> If you're advertising in connection with any financial, insurance, education, career and employment, and/or housing services, you **cannot** use individuals' demographicsâ€”such as age, gender, location, etc.â€”for the purpose of personalizing advertising, segmenting, or profiling customers.
+> If you're advertising in connection with any financial, insurance, education, career and employment, and/or housing services, you **cannot** use individuals' demographics—such as age, gender, location, etc.—for the purpose of personalizing advertising, segmenting, or profiling customers.
 
-Before your ads can run, you need to set your campaignâ€™s budget and bids. Your budget tells Microsoft Advertising how much you want to spend on your campaign. You can set a daily budget, lifetime budget, or shared budget. Keep your advertising costs under control by keeping track of your budget.
+Before your ads can run, you need to set your campaign’s budget and bids. Your budget tells Microsoft Advertising how much you want to spend on your campaign. You can set a daily budget, lifetime budget, or shared budget. Keep your advertising costs under control by keeping track of your budget.
 
-> [!NOTE]
-> Budgets can only be set at the campaign level, not at the ad group or product group level.
+Please note that budgets can only be set at the campaign level, not at the ad group or product group level.
 
 ## About campaign budgets
 
@@ -28,7 +28,8 @@ Microsoft Advertising has three different budget types you can choose from:
 
   **What it is**: Microsoft Advertising will help you spend for optimized performance based on the products or services targeted by your campaign and availability of corresponding user searches during the day.
 
-  **Why use it:** This is a great option if you have a limited budget and want your ads to show evenly throughout the day. This way, your ads wonâ€™t show all at once in the morning, using up your limited budget early in the day. You will also be able to monitor your budget on a daily basis, making adjustments as necessary to maximize your budget.
+  **Why use it:** This is a great option if you have a limited budget and want your ads to show evenly throughout the day. This way, your ads won’t show all at once in the morning, using up your limited budget early in the day. You will also be able to monitor your budget on a daily basis, making adjustments as necessary to maximize your budget.
+
 - **Shared - Standard**
 
   **What it is:** Same as the Daily - Standard budget, but it is shared among two or more campaigns in the **Shared budgets** page.
@@ -37,7 +38,8 @@ Microsoft Advertising has three different budget types you can choose from:
 
   Your daily budget setting is only a target, so your actual spend might be higher or lower. This is because Microsoft Advertising always calculates a monthly budget and then the actual budget limit is calculated for an entire month. Daily budget types simply help you make sure that your budget is spread out over an entire month and not used up in the first day.
 
-  To learn more about shared budgets, see [Share a budget across multiple campaigns](hlp_BA_CONC_SharedBudgets.md)
+  To learn more about shared budgets, see [Share a budget across multiple campaigns](<hlp_BA_CONC_SharedBudgets.md>)
+
 - **Lifetime**
 
   **What it is:** When you set a lifetime budget, you tell us the amount you want to spend on your entire campaign. The option to set a lifetime budget is only available for Audience campaigns.
@@ -47,14 +49,26 @@ Microsoft Advertising has three different budget types you can choose from:
 ## Change your budget amount
 
 1. From the navigation menu on the left, select **Campaigns**.
-1. In the table, select the name of the campaign you want to edit.
-1. From the page menu, select **Settings**.
-1. Under **Campaign budget**, enter a new budget amount.
-1. Select **Save**.
+
+2. In the table, select the name of the campaign you want to edit.
+
+3. From the page menu, select **Settings**.
+
+4. Under **Campaign budget**, enter a new budget amount.
+
+5. Select **Save**.
+
+## Budget recommendations
+
+Use recommendations to improve your campaigns. Budget recommendations help you identify when increasing your budget may unlock additional traffic and improve performance.
+
+## Seasonal budget recommendations
+
+For eligible campaigns during seasonal peaks, Microsoft Advertising may suggest a seasonal budget recommendation based on historical seasonality and expected increases in demand. These recommendations can help you capture additional opportunities during high-demand periods.
 
 ## About your bid
 
-In general, higher bids help get your ad to display in more desirable locations. To learn more about bid strategies available in Microsoft Advertising, see [Let Microsoft Advertising manage your bids with bid strategies](hlp_BA_CONC_BidStrategy.md).
+In general, higher bids help get your ad to display in more desirable locations. To learn more about bid strategies available in Microsoft Advertising, see [Let Microsoft Advertising manage your bids with bid strategies](<hlp_BA_CONC_BidStrategy.md>).
 
 ## Bidding options for Search campaigns
 
@@ -64,21 +78,27 @@ Custom bids for keywords override the ad group default bid for those specific ke
 
 ## How to set a custom bid
 
-1. From the navigation menu on the left, hover over **Campaigns** and select **Keywords** > **Keywords**.
-1. Select the checkbox next to one or more keywords and then select **Edit** > **Change current bids**. You can then set the bid(s) to a specific value, increase or decrease the bid(s) by a percentage, or increase them to either the estimated top of page bid or estimated first page bid.
-1. Select **Save**.
+1. From the navigation menu on the left, hover over **Campaigns** and select **Keywords** \> **Keywords**.
+
+2. Select the checkbox next to one or more keywords and then select **Edit** \> **Change current bids**. You can then set the bid(s) to a specific value, increase or decrease the bid(s) by a percentage, or increase them to either the estimated top of page bid or estimated first page bid.
+
+3. Select **Save**.
 
 ## How to set your default bid
 
-1. From the navigation menu on the left, hover over **Campaigns** and select **Ad groups** > **Ad groups**.
-1. In the table, select the name of the ad group you want to edit.
-1. From the page menu, select **Settings**.
-1. Under **Set bids**, enter a new bid value.
-1. Select **Save**.
+1. From the navigation menu on the left, hover over **Campaigns** and select **Ad groups** \> **Ad groups**.
+
+2. In the table, select the name of the ad group you want to edit.
+
+3. From the page menu, select **Settings**.
+
+4. Under **Set bids**, enter a new bid value.
+
+5. Select **Save**.
 
 ## Bid adjustments
 
-You have even more control over when and where your ads can appear by setting bid adjustments. A bid adjustment increases or decreases your bid, depending on what (or who) you want to target. You can make bid adjustments for specific days, time of day, etc., targeting the customers who are most important to you. Doing so can lead to higher conversion rates and a better overall return on investment (ROI) for your campaign. For more information on how to set your bid adjustment, see [How to target my customers by adjusting my bids](hlp_BA_CONC_ABoutAdvancedBidding.md).
+You have even more control over when and where your ads can appear by setting bid adjustments. A bid adjustment increases or decreases your bid, depending on what (or who) you want to target. You can make bid adjustments for specific days, time of day, etc., targeting the customers who are most important to you. Doing so can lead to higher conversion rates and a better overall return on investment (ROI) for your campaign. For more information on how to set your bid adjustment, see [How to target my customers by adjusting my bids](<hlp_BA_CONC_AboutAdvancedBidding.md>).
 
 ## Automatic budget adjustment
 

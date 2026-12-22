@@ -1,19 +1,20 @@
-﻿---
-title: About Account map
-ms.service: msa-help
-ms.subservice: msa-accounts-setup
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn how to work with Account map.
+---
+title: "About Account map"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-accounts-setup"
+source_topic: "hlp_BA_CONC_AccountMap"
+description: "Learn how to work with Account map."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # About Account map
 
 > [!NOTE]
-> We've temporarily placed a limit on the number of accounts you can link. If you encounter any issues, please [contact Support](https://go.microsoft.com/fwlink/?linkid=398371) or your account representative for assistance.
+> We've temporarily placed a limit on the number of accounts you can link. If you encounter any issues, please [contact Support](<https://go.microsoft.com/fwlink/?LinkId=398371>) or your account representative for assistance.
 
 Account map gives you a full view of how your accounts are organized on the Microsoft Advertising platform. It allows you to view a multi-level hierarchy structure for your accounts, rather than a simple, flat list. It helps you to better understand the true relationships between different entities at all levels and makes account management easier for you.
 
@@ -22,16 +23,22 @@ Account map gives you a full view of how your accounts are organized on the Micr
 Account map helps you to:
 
 - Understand the relationships between entities at all levels.
+
 - Get a full view of how your accounts are organized.
-- Find a particular account or a manager accountâ€™s place in the hierarchy.
+
+- Find a particular account or a manager account’s place in the hierarchy.
+
 - Identify how owned and linked accounts are grouped and organized.
+
 - View direct connections around entities.
+
 - Navigate up or down through the hierarchy.
+
 - Identify ways to optimize account management.
 
 ## Open your Account map
 
-From the navigation menu on the left, select **Tools** > **Account map**.
+From the navigation menu on the left, select **Tools** \> **Account map**.
 
 ## Working with hierarchies
 
@@ -41,7 +48,7 @@ Use the search field to find accounts or manager accounts by the account name or
 
 Use the legend at the top of your view to understand what's being shown to you on the account cards. Although, what is displayed and how it's displayed is dynamic, the following will help you understand the items that may appear on the cards.
 
-### The account card information may include:
+**The account card information may include:**
 
 | Item | Description |
 | --- | --- |

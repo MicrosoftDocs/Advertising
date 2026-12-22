@@ -1,12 +1,13 @@
-﻿---
-title: How does the account time zone impact data?
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn about your account, campaign and reports time zone and how they impact data.
+---
+title: "How does the account time zone impact data?"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_TimeZone"
+description: "Learn about your account, campaign and reports time zone and how they impact data."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -21,7 +22,7 @@ When you create your Microsoft Advertising account, you set your account time zo
 
 After you've created a Microsoft Advertising account, you can find your time zone on the Account settings page.
 
-:::image type="content" source="media/BA_ScreenCap_AccountTimeZone.png" alt-text="Account settings with time zone highlighted.":::
+![Account settings with time zone highlighted](<media/BA_ScreenCap_AccountTimeZone.PNG>)
 
 When you create your Microsoft Advertising account, you set your account time zone. Most people select the time zone of their business location. We encourage you to pick your time zone carefully so that your campaign and reporting data always remain consistent.
 
@@ -29,24 +30,26 @@ When you create your Microsoft Advertising account, you set your account time zo
 
 The account time zone affects the Campaigns page date range and the default time zone for your reports.
 
-- **Date range**
+**Date range**
 
-  The date range you select in the upper-right corner of the Campaigns page is based on the account time zone.
+The date range you select in the upper-right corner of the Campaigns page is based on the account time zone.
 
-  :::image type="content" source="media/BA_ScreenCap_DateRange.png" alt-text="Campaigns page with date range highlighted.":::
+![Campaigns page with date range highlighted](<media/BA_ScreenCap_DateRange.PNG>)
 
-- **Reports**
+**Reports**
 
-  The account time zone is also the time zone selected when you create a report. You can change the report time zone if you want to scope your data differently and the change only applies to that report.
+The account time zone is also the time zone selected when you create a report. You can change the report time zone if you want to scope your data differently and the change only applies to that report.
 
-  :::image type="content" source="media/BA_ScreenCap_ReportTimeZone.png" alt-text="Reports page showing time zone.":::
+![Reports page showing time zone](<media/BA_ScreenCap_ReportTimeZone.PNG>)
 
 ## Changing your account time zone
 
-It is possible to switch to a different time zone, but you should understand the impacts when you make that update. See [Changing your account time zone](hlp_BA_CONC_ChangeTimeZone.md) for more details.
+It is possible to switch to a different time zone, but you should understand the impacts when you make that update. See [Changing your account time zone](<hlp_BA_CONC_ChangeTimeZone.md>) for more details.
 
 > [!NOTE]
-> Time zones only impact data and don't affect the locations where your ad may show. To learn more, see [How can I get my ads in front of my customers?](hlp_BA_CONC_Targeting.md)
+> Time zones only impact data and don't affect the locations where your ad may show. To learn more, see [How can I get my ads in front of my customers?](<hlp_BA_CONC_Targeting.md>)
+
+<!-- -->
 
 > [!NOTE]
 > Microsoft Advertising retains campaign performance data for up to 36 months.

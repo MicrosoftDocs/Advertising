@@ -1,0 +1,223 @@
+items:
+  - name: "Measure results"
+    href: index.md
+  - name: "Additional performance insights"
+    items:
+    - name: "See how you compete with the auction insights report"
+      href: ../hlp_BA_CONC_AuctionInsighs.md
+    - name: "Understanding and setting performance targets"
+      href: ../hlp_BA_CONC_PerformanceTargets.md
+    - name: "Understanding reach and frequency metrics"
+      href: ../hlp_BA_CONC_ReachFrequencyMetrics.md
+    - name: "Understanding conversion delay"
+      href: ../hlp_BA_CONC_ConversionDelay.md
+    - name: "About the Competition tab"
+      href: ../hlp_BA_CONC_CompetitionTab.md
+    - name: "Monitoring clicks: Telling the good from the bad"
+      href: ../hlp_BA_CONC_AboutPreventingInvalidClicks.md
+    - name: "Quality score and quality impact in depth"
+      href: ../hlp_BA_CONC_AboutQualityScore.md
+  - name: "Advanced conversion tracking"
+    items:
+    - name: "Using the JavaScript UET tag tracking code"
+      href: ../hlp_BA_CONC_UETv2NonJS.md
+    - name: "Overriding UET tag tracking code"
+      href: ../hlp_BA_CONC_UETv2OverrideUetTag.md
+    - name: "Reasons for creating more than one UET tag"
+      href: ../hlp_BA_CONC_UETv2MutliTags.md
+    - name: "How to report variable revenue with UET"
+      href: ../hlp_BA_CONC_UETv2RevenueVariables.md
+    - name: "Use Microsoft UET tag with Content Security Policy"
+      href: ../hlp_BA_CONC_UETv2CSP.md
+    - name: "Why track variable revenue"
+      href: ../hlp_BA_PROC_UETv2TrackRev.md
+    - name: "UET Dashboard"
+      href: ../hlp_BA_CONC_UET_Dashboard.md
+    - name: "Enhanced conversions"
+      href: ../hlp_BA_CONC_UET_EnhancedConversions.md
+    - name: "How to use regular expressions when building destination URLs or custom event type goals"
+      href: ../hlp_BA_PROC_UETv2RegExpression.md
+    - name: "How to track custom events with UET"
+      href: ../hlp_BA_CONC_UETv2CustomEvent.md
+    - name: "Why track custom events"
+      href: ../hlp_BA_PROC_UETv2TrackCustomEvent.md
+    - name: "Track mobile app installs as conversions"
+      href: ../hlp_BA_PROC_UETv2MobileApp.md
+    - name: "Tracking offline conversions"
+      href: ../hlp_BA_CONC_UETv2OfflineConversion.md
+    - name: "UET technical safeguards for sensitive data"
+      href: ../hlp_BA_CONC_UETTechnicalSafeguards.md
+    - name: "What are campaign level conversions?"
+      href: ../hlp_BA_CONC_CampaignLevelConv.md
+    - name: "What are view-through conversions?"
+      href: ../hlp_BA_CONC_ViewThroughConv.md
+    - name: "Where can I find information about the Conversions API (CAPI)?"
+      href: ../hlp_BA_CONC_AboutCAPI.md
+  - name: "Analyze the numbers"
+    items:
+    - name: "What changes were made to my campaigns and can I undo them?"
+      href: ../hlp_BA_CONC_ChangeHistoryGraph.md
+    - name: "Changing your account time zone"
+      href: ../hlp_BA_CONC_ChangeTimeZone.md
+    - name: "How does the account time zone impact data?"
+      href: ../hlp_BA_CONC_TimeZone.md
+    - name: "Is my data updated in real time?"
+      href: ../hlp_BA_CONC_DataFreshness.md
+    - name: "Review your campaign data by a specific pivot or dimension"
+      href: ../hlp_BA_CONC_AboutDimensionsTab.md
+    - name: "More ways to track and improve campaign performance"
+      href: ../hlp_BA_CONC_ReportsWhatsNext.md
+    - name: "What the numbers mean in performance reports"
+      href: ../hlp_BA_CONC_ReportsWhatResultsMean.md
+  - name: "Basics of conversion tracking"
+    items:
+    - name: "How does conversion tracking work?"
+      href: ../hlp_BA_CONC_UETv2HowCTWorks.md
+    - name: "Use goal categories to segment your conversion goals"
+      href: ../hlp_BA_CONC_UET_GoalCategory.md
+    - name: "How do I create a conversion goal?"
+      href: ../hlp_BA_PROC_UETv2CreateGoal.md
+    - name: "What are conversion goals and goal types?"
+      href: ../hlp_BA_CONC_UETv2CTGoalType.md
+    - name: "What is conversion tracking?"
+      href: ../hlp_BA_CONC_UETv2WhatIsCT.md
+  - name: "Create reports"
+    items:
+    - name: "Monitor and optimize your bid strategies"
+      href: ../hlp_BA_CONC_BidStrategyReport.md
+    - name: "What do the report columns mean?"
+      href: ../hlp_BA_CONC_ReportFields.md
+    - name: "See where ad traffic comes from with the Geographic report"
+      href: ../hlp_BA_CONC_GeoLocationReport.md
+    - name: "Run a search term report"
+      href: ../hlp_BA_CONC_AboutSearchQueryReport.md
+    - name: "Search terms insights"
+      href: ../hlp_BA_CONC_AboutSearchTermsInsights.md
+    - name: "Understanding the Ad extension report"
+      href: ../hlp_BA_CONC_UnderstandingTheAdExtensionsReport.md
+    - name: "About asset reporting"
+      href: ../hlp_BA_CONC_AssetReport.md
+    - name: "The share of voice report shows how well you're competing"
+      href: ../hlp_BA_CONC_ImprShareReports.md
+    - name: "Instant reports: Download your Campaigns performance data"
+      href: ../hlp_BA_CONC_DownloadTableAsReport.md
+    - name: "Understanding the Report Builder"
+      href: ../hlp_BA_PROC_CreateReport.md
+    - name: "About reporting data retention"
+      href: ../hlp_BA_PROC_DataRetention.md
+  - name: "Improve ad and keyword performance"
+    items:
+    - name: "How to get my ads on the first page using estimated bids?"
+      href: ../hlp_BA_PROC_Location_Opportunity.md
+    - name: "How do I improve my ad campaign performance?"
+      href: ../hlp_BA_CONC_AboutImprovingCampaignPerformance.md
+    - name: "About your optimization score"
+      href: ../hlp_BA_CONC_OptScore.md
+    - name: "About upgrading Dynamic Search ads to Performance Max"
+      href: ../hlp_BA_CONC_DSA_PMAX_Upgrade.md
+    - name: "Ad recommendations can help boost performance"
+      href: ../hlp_BA_CONC_AdsByBing.md
+    - name: "Auto-apply recommendation settings"
+      href: ../hlp_BA_CONC_AutoApplyRec.md
+    - name: "New campaign recommendations"
+      href: ../hlp_BA_CONC_NewCampaignRec.md
+    - name: "Use recommendations to enhance your campaigns"
+      href: ../hlp_BA_CONC_Recommendations.md
+  - name: "Managing conversion tracking"
+    items:
+    - name: "How do I delete a conversion goal?"
+      href: ../hlp_BA_PROC_UETv2DeleteConversionGoal.md
+    - name: "How do I delete a UET tag?"
+      href: ../hlp_BA_PROC_UETv2DeleteTag.md
+    - name: "How do I add a UET tag to my website?"
+      href: ../hlp_BA_PROC_UETv2AddTag.md
+    - name: "How do I create a UET tag?"
+      href: ../hlp_BA_PROC_UETv2CreateTag.md
+    - name: "Why do I see a discrepancy between Microsoft Advertising conversion counts and those from Google Analytics and Google Ads (or my own logs)?"
+      href: ../hlp_BA_CONC_UET_BAAWDiscrepancy.md
+    - name: "Performance Max UET and conversion issues"
+      href: ../hlp_BA_CONC_PMax_UET_Conversion_Issues.md
+    - name: "Conversion goals: \"Conversions\" versus \"All conversions\""
+      href: ../hlp_BA_CONC_ConvsVsAllConvs.md
+    - name: "Where do I view conversion goal metric data?"
+      href: ../hlp_BA_CONC_UETv2HowCTWhereViewData.md
+    - name: "Change how you count conversions"
+      href: ../hlp_BA_CONC_UETv2Count.md
+    - name: "How do I manage my conversion goals?"
+      href: ../hlp_BA_PROC_UETv2ViewGoals.md
+    - name: "Why am I not recording conversions or tracked revenue?"
+      href: ../hlp_BA_CONC_UET_TroubleshootCT.md
+  - name: "Organize data"
+    items:
+    - name: "Use graphs to see data for every level of your campaign"
+      href: ../hlp_BA_CONC_CampaignPageGraphs.md
+    - name: "Segment your performance data"
+      href: ../hlp_BA_CONC_Segmentation.md
+    - name: "Create custom columns to show data you want"
+      href: ../hlp_BA_CONC_CustomColumns.md
+    - name: "What can I do with labels?"
+      href: ../hlp_BA_CONC_Labels.md
+    - name: "How can I compare performance by date ranges?"
+      href: ../hlp_BA_CONC_POP.md
+    - name: "Customize what data shows in the table"
+      href: ../hlp_BA_CONC_CustomizeData.md
+  - name: "Requirements for conversion tracking"
+    items:
+    - name: "FAQ: Universal Event Tracking"
+      href: ../hlp_BA_CONC_UET_FAQ.md
+    - name: "Update your UET tags to the new syntax"
+      href: ../hlp_BA_CONC_UETv2SyntaxUpdate.md
+    - name: "Test conversion goals and audiences with UET Tag Helper"
+      href: ../hlp_BA_CONC_UET_TagHelper.md
+    - name: "Is my UET tag working?"
+      href: ../hlp_BA_PROC_UETv2ViewTag.md
+    - name: "Set up UET tags using Shopify, WordPress.com, and other website platforms"
+      href: ../hlp_BA_PROC_UET_WebPlatform.md
+    - name: "Set up UET tags using Google Tag Manager, Tealium, and other tag management systems"
+      href: ../hlp_BA_PROC_UET_TMS.md
+    - name: "Everything you need to know about setting up UET"
+      href: ../hlp_BA_CONC_UET_Setup_Master.md
+    - name: "What is UET and how can it help me?"
+      href: ../hlp_BA_CONC_UETv2WhatIsTag.md
+  - name: "Tips and best practices"
+    items:
+    - name: "Can I set a separate URL for my mobile website?"
+      href: ../hlp_BA_CONC_UpgradeURL_Mobile.md
+    - name: "Can I use {param1}, {param2}, and {param3} for keyword level tracking with Upgraded URLs and final URLs?"
+      href: ../hlp_BA_CONC_UpgradeURL_Param.md
+    - name: "How is my Upgraded URL created?"
+      href: ../hlp_BA_CONC_UpgradeURL_ServingRules.md
+    - name: "Parallel tracking gets customers to your landing page more quickly"
+      href: ../hlp_BA_CONC_ParallelTracking.md
+    - name: "Why isn’t my tracking template working?"
+      href: ../hlp_BA_CONC_UpgradeURL_NotWorking.md
+    - name: "FAQ: Upgraded URLs"
+      href: ../hlp_BA_CONC_UpgradeURL_FAQ.md
+  - name: "Tracking in Microsoft Advertising"
+    items:
+    - name: "How do I see if Microsoft Advertising auto-tagging works?"
+      href: ../hlp_BA_CONC_MicrosoftClickIDCheck.md
+    - name: "Auto-tagging of Microsoft Click ID"
+      href: ../hlp_BA_PROC_MicrosoftClickID.md
+    - name: "What tracking or URL parameters can I use?"
+      href: ../hlp_BA_CONC_UpgradeURL_URLParameters.md
+    - name: "How do I set up final URL tracking?"
+      href: ../hlp_BA_CONC_GoogleAnalytics.md
+    - name: "How do I add UTM tags to my landing page URL?"
+      href: ../hlp_BA_CONC_AutoTag.md
+    - name: "What is URL tracking in Microsoft Advertising?"
+      href: ../hlp_BA_CONC_UpgradeURL_WhatIsTracking.md
+  - name: "Upgraded URLs"
+    items:
+    - name: "Using a final URL suffix"
+      href: ../hlp_BA_CONC_UpgradeURL_FinalURLSuffix.md
+    - name: "Can I use custom parameters?"
+      href: ../hlp_BA_CONC_UpgradeURL_TrackTemplateCustomParam.md
+    - name: "Add additional tracking templates to my campaigns"
+      href: ../hlp_BA_CONC_UpgradeURL_TrackTemplateCampaignLevel.md
+    - name: "Test your URL tracking"
+      href: ../hlp_BA_CONC_UpgradeURL_TestButton.md
+    - name: "Create an account tracking template"
+      href: ../hlp_BA_CONC_UpgradeURL_TrackTemplateGlobalParam.md
+    - name: "What are Upgraded URLs and how do I upgrade?"
+      href: ../hlp_BA_CONC_UpgradeURL_MigrateFAQ.md
