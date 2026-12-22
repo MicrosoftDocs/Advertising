@@ -286,7 +286,7 @@ Select a market below to view its policies.
 <details>
 <summary>Estonia</summary>
 
-- Online gambling, lottery, brick-and-mortar casinos, and sports betting advertisers must be [Licensed by the Estonian Tax and Customs Board](<https://go.microsoft.com/fwlink/?LinkId=2262176>).
+- Online gambling, lottery, brick-and-mortar casinos, and sports betting advertisers must be [Licensed by the Estonian Tax and Customs Board](<https://www.emta.ee/en/business-client/registration-business/gambling-operators/applying-permits>).
 
 - Advertising for other games of chance is not allowed.
 
@@ -467,7 +467,7 @@ Ads cannot:
 <details>
 <summary>Luxembourg</summary>
 
-- Advertisers for online gambling, lottery, brick-and-mortar casinos, and sports betting must be licensed through the [Luxembourg Ministry of Justice](<https://go.microsoft.com/fwlink/?LinkId=2330626>).
+- Advertisers for online gambling, lottery, brick-and-mortar casinos, and sports betting must be licensed through the [Luxembourg Ministry of Justice](<https://mj.gouvernement.lu/fr/service-citoyens/jeux-hasard.html>).
 
 </details>
 
@@ -695,7 +695,7 @@ Ads cannot:
 <details>
 <summary>Slovakia</summary>
 
-- Advertisers for casino games, bingo, lotteries, sports betting, and online gambling must be licensed from the [Slovak Gambling Regulatory Authority](<https://go.microsoft.com/fwlink/?LinkId=2262366>).
+- Advertisers for casino games, bingo, lotteries, sports betting, and online gambling must be licensed from the [Slovak Gambling Regulatory Authority](<https://www.urhh.sk/en/uvod-english/>).
 
 </details>
 
@@ -744,7 +744,7 @@ Ads cannot:
 <details>
 <summary>Spain</summary>
 
-- Advertisers for casino games, bingo, lotteries, sports betting, and online gambling must be licensed from the [Ministerio De Hacienda Y Administraciones Públicas](<https://go.microsoft.com/fwlink/?LinkId=2262528>).
+- Advertisers for casino games, bingo, lotteries, sports betting, and online gambling must be licensed from the [Ministerio De Hacienda Y Administraciones Públicas](<https://sede.ordenacionjuego.gob.es/en>).
 
 </details>
 

@@ -1,6 +1,11 @@
 ---
 title: Microsoft Advertising glossary
+description: Definitions of terms used in Microsoft Advertising.
 ms.topic: glossary
+ms.service: msa-help
+author: rgaritta
+ms.author: v-garittar
+ms.date: "12/22/2026"
 ---
 
 # Microsoft Advertising glossary

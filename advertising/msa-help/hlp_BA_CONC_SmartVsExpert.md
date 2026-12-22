@@ -33,7 +33,7 @@ Expert mode is the full-featured Microsoft Advertising experience. It gives you 
 
 ## Comparing Smart mode and Expert mode
 
-|  | Smart mode | Expert mode |
+| Item | Smart mode | Expert mode |
 | --- | --- | --- |
 | **Content you can have in your ads** | Phone number, text | Images, maps, phone number, prices, reviews, and text |
 | **Ad campaign types you can use** | Advertisers using Smart mode can create Search campaigns for Bing. | Audience, search, and Shopping campaigns |

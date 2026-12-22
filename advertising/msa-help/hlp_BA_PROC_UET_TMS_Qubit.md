@@ -14,7 +14,7 @@ ROBOTS: NOINDEX, NOFOLLOW
 # Set up UET tags using Qubit Opentag
 
 > [!NOTE]
-> This article shows how to do a basic setup of UET tags with Qubit Opentag. Opentag offers several advanced features to customize when and how your tags are fired. Please refer to Qubit's [Opentag Guide](<https://go.microsoft.com/fwlink/?LinkId=2010449>) for more information.
+> This article shows how to do a basic setup of UET tags with Qubit Opentag. Opentag offers several advanced features to customize when and how your tags are fired. Please refer to Qubit's Opentag Guide for more information.
 >
 > Microsoft Advertising is not responsible for Qubit's processes or documentation, nor for changes made to Qubit's processes or documentation.
 

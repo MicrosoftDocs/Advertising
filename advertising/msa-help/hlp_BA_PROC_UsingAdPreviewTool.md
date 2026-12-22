@@ -44,11 +44,11 @@ Select **Yes** to proceed.
 <details>
 <summary>"Your ad is not showing."</summary>
 
-<ol start="1" style="list-style-type:decimal">
-<li>Under <strong>Showing diagnosis details</strong> for each keyword listed, review the short summary to see a full description and suggested action.</li>
-<li>Follow the action suggested.</li>
-<li>Select <strong>Close</strong>.</li>
-</ol>
+1. Under **Showing diagnosis details** for each keyword listed, review the short summary to see a full description and suggested action.
+
+2. Follow the action suggested.
+
+3. Select **Close**.
 
 </details>
 

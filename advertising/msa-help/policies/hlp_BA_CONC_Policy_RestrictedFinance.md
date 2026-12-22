@@ -2128,7 +2128,7 @@ Debt consolidation advertisers in the following states must also follow state-sp
 | Vermont | <p>Only nonprofits can provide debt consolidation services.</p><p>Advertisers must be licensed by the <a href="https://go.microsoft.com/fwlink/?LinkId=2387413">Vermont Department of Financial Regulation (DFR)</a>.</p> |
 | Virginia | Advertisers must be registered with the [Virginia Attorney General’s Office](<https://go.microsoft.com/fwlink/?LinkId=2387617>) or local [Commonwealth’s Attorney (enforcement) State Corporation Commission (oversight)](<https://go.microsoft.com/fwlink/?LinkId=2387711>). |
 | Washington | <p>Only nonprofits can provide debt consolidation services.</p><p>Advertisers must be licensed by the <a href="https://go.microsoft.com/fwlink/?LinkId=2387618">Washington State Department of Financial Institutions (DFI)</a>.</p> |
-| West Virginia | Advertisers must be licensed by the [West Virginia Division of Financial Institutions](<https://go.microsoft.com/fwlink/?LinkId=2387619>). |
+| West Virginia | Advertisers must be licensed by the [West Virginia Division of Financial Institutions](<https://dfi.wv.gov/>). |
 | Wisconsin | <p>Only nonprofits can provide debt consolidation services.</p><p>Advertisers must be licensed by the <a href="https://go.microsoft.com/fwlink/?LinkId=2387414">Wisconsin Department of Financial Institutions</a>.</p> |
 
 </details>
