@@ -135,7 +135,7 @@ Select a market below to view its policies.
 
 ## Url Characters
 
-Display URLs and final URLs may only be in Latin, ASCII characters and must not contain accents or diacritics. Display URLs and final URLs with non-Latin characters — such as Chinese or Russian characters, for example — and Latin characters with accents and diacritics — such as http://contosé.com, for example — will be rejected.
+Display URLs and final URLs may only be in Latin, ASCII characters and must not contain accents or diacritics. Display URLs and final URLs with non-Latin characters — such as Chinese or Russian characters, for example — and Latin characters with accents and diacritics — such as ` http://contosé.com `, for example — will be rejected.
 
 **Search**
 
@@ -176,7 +176,7 @@ Limited to the following circumstances, non-matching display and landing page UR
 - Tracking URLs used for legitimate tracking purposes with redirects. Final URLs with redirects not matching the display URLs are acceptable provided that the top-level domain of the display URL and the top-level domain of the landing page URL match. \
   Approved:
 
-  - Display URL: www.constoso.com/shoe
+  - Display URL: ` www.constoso.com/shoe `
 
   - Final URL: contoso.com/search?p=shoes...
 
@@ -185,7 +185,7 @@ Limited to the following circumstances, non-matching display and landing page UR
 - Descriptive deep links. Subdomains or folders can be used in the display URL for descriptive purposes that do not match the subdomain or folders of the landing page URL provided that the top-level domain match, and that the subdomain or folder adequately describes the portion of your site users will land. \
   Approved:
 
-  - Display URL: www.constoso.com
+  - Display URL: ` www.constoso.com `
 
   - Final URL: contosotracking.com/...
 
@@ -194,7 +194,7 @@ Limited to the following circumstances, non-matching display and landing page UR
 - Hosting sites. You may be allowed to use a descriptive display URL that does not match the landing page URL for hosted domains. If you believe you have a legitimate use case fitting in this category, you may appeal the rejection. \
   Approved:
 
-  - Display URL: www.constoso.com
+  - Display URL: ` www.constoso.com `
 
   - Final URL: contoso2.hosted-domain.com
 

@@ -15,7 +15,7 @@ ROBOTS: NOINDEX, NOFOLLOW
 
 ## What Is Included in the Mrc Accreditation Audit Process?
 
-The Media Rating Council (MRC) accreditation certifies Microsoft Advertising's click measurement systems adheres to the industry standards for counting ad clicks and the processes supporting this technology are accurate. You can view the Microsoft Advertising's [Mrc Accreditation Letter](<https://go.microsoft.com/fwlink/?LinkId=2265318>).
+The Media Rating Council (MRC) accreditation certifies Microsoft Advertising's click measurement systems adheres to the industry standards for counting ad clicks and the processes supporting this technology are accurate. You can view the Microsoft Advertising's [Mrc Accreditation Letter](<https://www.mediaratingcouncil.org/sites/default/files/Accreditation%20Letters/Microsoft/GI013125_Microsoft%20Advertising%20Accreditation%20Letter.pdf>).
 
 > [!IMPORTANT]
 > **MRC accreditation scope disclosure**: Microsoft Advertising's current MRC accreditation scope is limited to US-based Search ad click measurement for desktop and mobile web traffic. Traffic originating outside the United States and other measurements not included in the audited scope aren't covered by this accreditation unless explicitly stated.
@@ -202,7 +202,7 @@ Microsoft Advertising maintains various internal house filter lists, including:
 
 **External Filter Lists**
 
-Microsoft Advertising also uses many external filter lists collected by the Blacklist Capture System.
+Microsoft Advertising also uses many external filter lists collected by the capture system.
 
 **Defect and Data Integrity Checks**
 

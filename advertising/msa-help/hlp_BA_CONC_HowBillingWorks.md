@@ -38,7 +38,7 @@ The big difference between a [postpay threshold account](<reference/glossary.md#
 > [!NOTE]
 > Please note that partial payments are only supported for monthly invoice accounts, not for prepay or postpay threshold accounts.
 
-|  | Postpay threshold | Prepay |
+| Item | Postpay threshold | Prepay |
 | --- | --- | --- |
 | **When do I pay?** | **Pay later.** <br />As your ads are clicked, charges accumulate. You pay for those charges either on your monthly billing date or when you reach your billing threshold, whichever comes first. Your monthly billing date is the monthly anniversary of your sign-up date for Microsoft Advertising. When met, the billing threshold is a set amount that triggers billing for advertising costs. Learn [how billing threshold works](<hlp_BA_CONC_BillingThreshold.md>). | **Pay in advance.** <br />As your ads are clicked, charges are deducted from funds that you've added to your account. When you run out of funds, your account is paused until more money is added. You can avoid having your account paused by [making automatic payments when your remaining balance gets low](<hlp_BA_PROC_AutoRecharge.md>). |
 | **How do I pay?** | **Add a valid credit card and set it as the primary payment method.** <br />When you set up a postpay account, you must add a credit card or other valid form of payment and set it as the primary payment method for your account. Learn [how to add a credit card](<hlp_BA_PROC_AddBilling.md>). | **Add funds to your account.** <br />When you set up a prepay account, in addition to adding a payment method and setting it as primary, you must add funds to your account. Learn [how to add funds to a prepay account](<hlp_BA_PROC_AddFunds.md>). |

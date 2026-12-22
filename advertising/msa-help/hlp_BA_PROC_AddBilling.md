@@ -130,7 +130,7 @@ You can delete a credit/debit card as long as it is not set as the primary payme
 <details>
 <summary>Authorization holds for postpaid accounts</summary>
 
-An authorization hold temporarily reserves funds or available credit on your credit or debit card for future advertising charges. This is a temporary hold, not an actual charge, although it may appear as a pending transaction on your card statement.
+An authorization hold temporarily reserves funds or available credit on your credit or debit card for future advertising charges. This is a temporary hold, not an actual charge, although it may appear as a pending transaction on your card statement. If you're a Super Admin with permission to view billing information, you can view authorization details on the **Billing summary** and **Payment methods** pages.
 
 The authorization amount may vary based on your account activity and other billing factors.
 
@@ -138,9 +138,13 @@ To help ensure the authorization is successful, make sure your card details are 
 
 **When does an authorization hold occur?**
 
-For postpaid accounts with active campaigns, Microsoft Advertising may place an authorization hold on your credit or debit card when certain billing conditions are met.
+- For postpaid accounts with active campaigns, Microsoft Advertising may place an authorization hold on your credit or debit card when certain billing conditions are met.
 
-If you continue advertising, additional authorization holds may occur from time to time. For example, a previous authorization hold may expire and a new one may be placed. If that happens, you'll receive a new notification email.
+- An authorization lifecycle starts when an authorization hold is successfully placed and ends when the hold is released.
+
+- If you continue advertising, the hold amount may change during the lifecycle. If a new hold occurs before the previous hold is released, it's an update to the same authorization, not a separate one.
+
+- Once the hold is released, the authorization status no longer appears on the **Billing summary** and **Payment methods** pages. Continued advertising may trigger a new authorization hold and start a new lifecycle. The status will then appear on these pages again.
 
 **What happens if an authorization fails?**
 
@@ -158,9 +162,9 @@ Once the authorization succeeds, your Microsoft Advertising account will be auto
 
 **When is the authorization hold released?**
 
-The authorization hold is automatically released when the hold period ends (typically within seven days) or when payment for the related advertising charges is received, whichever comes first.
+- The authorization hold is automatically released when the hold period ends (typically within seven days) or when payment for the related advertising charges is received, whichever comes first.
 
-After the hold is released, your bank may require additional processing time before the funds or available credit are restored. If you have questions about timing, contact your bank directly.
+- After the hold is released, your bank may require additional processing time before the funds or available credit are restored. If you have questions about timing, contact your bank directly.
 
 </details>
 

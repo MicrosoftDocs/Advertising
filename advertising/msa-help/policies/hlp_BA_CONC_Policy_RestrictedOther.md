@@ -127,7 +127,7 @@ Select a market below to view its policies.
 <details>
 <summary>India</summary>
 
-- Microsoft has appointed a Grievance Officer for India. Microsoft also provides methods for reporting concerns about content or conduct on our services. [Learn More](<https://go.microsoft.com/fwlink/?LinkId=2262612>).
+- Microsoft has appointed a Grievance Officer for India. Microsoft also provides methods for reporting concerns about content or conduct on our services. [Learn More](<https://support.microsoft.com/en-gb/office/complaint-redressal-mechanisms-for-india>).
 
 - Material that may harm minors. For example, any content that:
 

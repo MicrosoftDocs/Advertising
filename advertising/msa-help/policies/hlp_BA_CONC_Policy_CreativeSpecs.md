@@ -72,7 +72,7 @@ Ad traffickers can reference the following guides for integrating HTML5 creative
 
 **Deliverables**
 
-|  |  |
+| Item | Details |
 | --- | --- |
 | Image type | JPG, JPEG, PNG, GIF |
 | GIF animation | Not supported |
@@ -87,7 +87,7 @@ Ad traffickers can reference the following guides for integrating HTML5 creative
 
 Advertising on Microsoft O&Os such as MSN.com and Outlook.com is supported through Microsoft Invest as well as via third-party platforms. While these options support a broad range of features and ad sizes, Microsoft O&O has the requirements documented below.
 
-|  |  |
+| Item | Details |
 | --- | --- |
 | Border | Creative must feature a 1-pixel border (gray \[#666666\] or black recommended, though any color that clearly distinguishes the ad from the content may be used). |
 | Background | Display ads cannot have a transparent background. |
@@ -109,7 +109,7 @@ Advertising on Microsoft O&Os such as MSN.com and Outlook.com is supported throu
 
 ## Supported Ad Dimensions
 
-|  | MSN | Outlook | Mobile | XBOX |
+| Item | MSN | Outlook | Mobile | XBOX |
 | --- | --- | --- | --- | --- |
 | 320 x 50 <br />Mobile banner |  |  | ![Yes](<../media/Global_Icon_CheckMark.png>) |  |
 | 300 x 250 <br />Inline rectangle | ![Yes](<../media/Global_Icon_CheckMark.png>) | ![Yes](<../media/Global_Icon_CheckMark.png>) | ![Yes](<../media/Global_Icon_CheckMark.png>) |  |
@@ -159,19 +159,19 @@ This section describes each of the three performance metrics in more detail, inc
 
 1. **Total bytes** — The total number of bytes (KB) downloaded over the network for all ad-related assets, including HTML, JS, CSS, images, analytics calls, etc. Total Bytes thresholds are clearly defined in the Microsoft Display ad specs and shown below.
 
-|  | Microsoft | IAB guidelines |
+| Item | Microsoft | IAB guidelines |
 | --- | --- | --- |
 | Bytes threshold | The combination of Initial and Subload (Polite) cannot exceed the KB limits defined in this document.<br /><br />User initiated content is not factored into the size measurement. <br /><br />If the ad contains a video element, this size is separately considered and not calculated in the Banner KB size. | Identical. See [IAB Guidelines](<https://go.microsoft.com/fwlink/?LinkId=2262551>) <br /><br />**Banner MAX Combined Size**<br />300 x 250 - 450 KB <br />728 x 90 - 450 KB <br />300 x 600 - 600 KB <br />970 x 250 - 750 KB <br /><br />Video Max Size <br />1.1MB |
 
 2. **Total requests** — The total number of HTTP requests over the network for all ad-related assets, including HTML, JS, CSS, images, pixels, event beacons, etc.
 
-|  | Microsoft | IAB guidelines |
+| Item | Microsoft | IAB guidelines |
 | --- | --- | --- |
 | Requests threshold | The sum of all HTTP Requests made by an ad which include calls for ad assets, pixels, event beacons, etc. cannot exceed **100**.<br /><br />Note that DSP's and Ad Networks may add additional HTTP requests to an ad **which are included** in this threshold. | Maximum number of initial load file requests is 10. See [IAB Guidelines](<https://go.microsoft.com/fwlink/?LinkId=2262551>). <br /><br />**Note**: Microsoft has found that 10 is quite strict when considering all pixels, beacons, etc. that are commonly included with the ad and/or added by DSPs. 1.1MB |
 
 3. **CPU** — The amount of CPU consumed by the main browser thread over a 30s period when the ad is loaded. A common cause of excessive CPU is JavaScript code/libraries. Because it's impossible to represent CPU performance across the full spectrum of user machines, we take a conservative approach and choose a threshold that errs on the lenient side.
 
-|  | Microsoft | IAB guidelines |
+| Item | Microsoft | IAB guidelines |
 | --- | --- | --- |
 | CPU threshold | An ad should not impose more than an average of 30% CPU utilization during the first 30s when the ad is loaded. This translates to a total of 12s of CPU consumed on a PC with average CPU power. | 30% CPU load max (based on the average CPU of the user base) per active ad. Please refer to the [IAB Guidelines](<https://go.microsoft.com/fwlink/?LinkId=2262551>) for additional information. |
 
@@ -402,7 +402,7 @@ All advertising must conform to the [Microsoft Advertising Policies](<hlp_BA_CON
 
 To serve on the Microsoft Invest platform, all video creatives must adhere to the guidelines and specifications listed here, our creative standards, and any other guidelines that may apply.
 
-|  | Invest DSP |
+| Item | Invest DSP |
 | --- | --- |
 | File size limit | 1 gigabytes for hosted video creatives |
 | Video file types | 3G2 (3GPP2), 3GP (3GPP), Advanced Systems Format (ASF), Audio Video Interactive (AVI), F4A, F4B, F4P, F4V, FLV, M2V, M4V, MKV, MOV, M4P, MPE, MPEG, MPEG-2 (MP2), MPEG-4 (MP4), MPG, MPV, OGG, OGV, QuickTime (QT), RM, SWF, TS, VOB, WebM, and Windows Media Video (WMV). |
@@ -435,14 +435,14 @@ Adhere to these guidelines and specifications when creating video creatives that
 
 **Ad Types**
 
-|  | Video & Connected TV |
+| Item | Video & Connected TV |
 | --- | --- |
 | Linear video | Yes |
 | Linear video \| VPAID | No |
 
 **Linear Video Ad Slots**
 
-|  | Video & Connected TV |
+| Item | Video & Connected TV |
 | --- | --- |
 | Pre-roll | Yes |
 | Mid-roll | Yes |
@@ -450,7 +450,7 @@ Adhere to these guidelines and specifications when creating video creatives that
 
 **Ad Serving Capabilities**
 
-|  | Video & Connected TV |
+| Item | Video & Connected TV |
 | --- | --- |
 | Third-party tracking | No |
 | Third-party ad serving | No |
@@ -459,7 +459,7 @@ Adhere to these guidelines and specifications when creating video creatives that
 
 **IAB Ad Standards**
 
-|  | Video & Connected TV |
+| Item | Video & Connected TV |
 | --- | --- |
 | VAST 2.0 | No |
 | VAST 3.0 | No |
@@ -468,7 +468,7 @@ Adhere to these guidelines and specifications when creating video creatives that
 
 **User Experience**
 
-|  | Video & Connected TV |
+| Item | Video & Connected TV |
 | --- | --- |
 | Ad skipping | Publisher defined |
 | Video click area | CTV: No <br />Online: Yes |
@@ -512,14 +512,14 @@ Use the below guidelines to understand what the requirements are for each of the
 
 **Ad Types**
 
-|  | PC browse | Mobile browse | In-app | XBOX | MCG |
+| Item | PC browse | Mobile browse | In-app | XBOX | MCG |
 | --- | --- | --- | --- | --- | --- |
 | Linear video | Yes | Yes | Yes | Yes | Yes |
 | Linear video \| VPAID | Yes | Yes | No | No | Yes |
 
 **Linear Video Ad Slots**
 
-|  | PC browse | Mobile browse | In-app | XBOX | MCG |
+| Item | PC browse | Mobile browse | In-app | XBOX | MCG |
 | --- | --- | --- | --- | --- | --- |
 | Pre-roll | Yes | Yes | Yes | No | Yes |
 | Mid-roll | Yes | No | No | No | No |
@@ -527,7 +527,7 @@ Use the below guidelines to understand what the requirements are for each of the
 
 **Ad Serving Capabilities**
 
-|  | PC browse | Mobile browse | In-app | XBOX | MCG |
+| Item | PC browse | Mobile browse | In-app | XBOX | MCG |
 | --- | --- | --- | --- | --- | --- |
 | Third-party tracking | Yes | Yes | Yes | No | Yes (including OMSDK) |
 | Third-party ad serving | Yes | Yes | Yes | No | Yes |
@@ -536,7 +536,7 @@ Use the below guidelines to understand what the requirements are for each of the
 
 **IAB Ad Standards**
 
-|  | PC browse | Mobile browse | In-app | XBOX | MCG |
+| Item | PC browse | Mobile browse | In-app | XBOX | MCG |
 | --- | --- | --- | --- | --- | --- |
 | VAST 2.0 | Yes | Yes | Yes | No | Yes |
 | VAST 3.0 | Yes | Yes | Yes | No | Yes |
@@ -545,7 +545,7 @@ Use the below guidelines to understand what the requirements are for each of the
 
 **User Experience**
 
-|  | PC browse | Mobile browse | In-app | XBOX | MCG |
+| Item | PC browse | Mobile browse | In-app | XBOX | MCG |
 | --- | --- | --- | --- | --- | --- |
 | Ad skipping | VPAID | VPAID | N/A | N/A | VPAID |
 | Video click area | VPAID, player | VPAID, player | Button | N/A | Player |
