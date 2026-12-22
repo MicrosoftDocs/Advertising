@@ -9,7 +9,7 @@ ms.subservice: "advertising-scripts"
 ms.topic: "article"
 ---
 
-# Account
+# Account object
 
 Contains the methods used to get account information such as name, customer ID, and account-level performance data.
 
