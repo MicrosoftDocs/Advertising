@@ -1,111 +1,152 @@
-﻿---
-title: Discover the possibilities with experiments
-ms.service: msa-help
-ms.subservice: msa-campaigns-bidding
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn how you can A/B test specific changes to a campaign and come up with the recipe for success!
+---
+title: "Create and manage an Optimization experiment"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-campaigns-bidding"
+source_topic: "hlp_BA_CONC_Experiments_About"
+description: "Learn how to create, manage, evaluate, and apply an Optimization experiment."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# Discover the possibilities with experiments
+# Create and manage an Optimization experiment
 
-How would using a different bid strategy, or a different kind of targeting, affect your ad campaign's performance? Would it be better, worse, or basically the same? Now you can run an A/B test to find out!
-
-With Microsoft Advertising experiments, you create a duplicate of a Search campaign that receives a split of your original campaign's budget and ad traffic. Then, you can:
-
-- Try out changes in the experiment.
-- See how the experiment performs compared to the original campaign.
-- If you like the experiment's results, apply the changes to the original campaign or create a whole new campaign.
+An Optimization experiment measures the impact of a campaign change through a controlled A/B test. Microsoft Advertising creates a treatment campaign from an eligible control campaign and splits budget and traffic between them. You can update the treatment campaign settings, compare its performance with the control campaign, and then apply a successful treatment or end the experiment.
 
 > [!NOTE]
-> Experiments cannot be created for campaigns with Dynamic Search ads enabled in the campaign settings.
+> Optimization experiments are generally available for Search, Shopping, Audience, and Performance Max campaigns.
 
-## FAQ
+## How an Optimization experiment works
 
-- **Creating an experiment**
+- Choose an eligible campaign to use as the control campaign.
 
-  1. From the navigation menu on the left, hover over **Campaigns** and select **Experiments**.
-  1. Select **Create**.
-  1. Select the campaign you want to experiment on.
+- Microsoft Advertising creates a treatment campaign by copying the control campaign.
 
-     > [!NOTE]
-     > Currently, only Search campaigns are eligible for experiments.
-  1. Once you've selected a campaign, we'll provide you with an **Experiment name** based on the campaign's name. You can edit this name however you see fit.
-  1. Select a **Start date**. The default start date is the next day, which gives you time to make the changes you want to test.
-  1. If you only want the experiment to run for a certain period, select an **End date**. Otherwise, select **None**.
-  1. Set your **Experiment split**. This is the percentage of the original campaign's budget and ad traffic that you want to allocate for this experiment. To make sure the experiment gets enough traffic to make a fair comparison, we recommend setting your experiment split at 50/50. <br>
+- Apply the optimization you want to test to the treatment campaign.
 
-     > [!NOTE]
-     > You cannot change the split while an experiment is running.*
-  1. Optional: Select **Advanced options** and choose whether your experiment's ad traffic should be **Search-based** or **Cookie-based**.
+- Run the control and treatment campaigns concurrently using the selected experiment split.
 
-     - **Search-based**: Every time customers search, they are randomly shown either ads from your experiment or ads from your original campaign. This means that individual customers could see ads from both sources if they search multiple times.
-     - **Cookie-based**: When individual customers search, we show ads from either your experiment or your original campaign, and use a cookie to ensure that, going forward, they will only see ads from this source.
+- Compare results and apply the treatment to the control campaign or a new campaign, or end the experiment.
 
-     > [!NOTE]
-     > You cannot change this setting while an experiment is running. For the pros and cons of each option, take a look at [Examples and tips for working with experiments](hlp_BA_CONC_Experiments_BestPractices.md).
-  1. Select **Save**.
-  1. After a few minutes, check to make sure there were no errors in experiment creation:
+## Before you begin
 
-     1. Go back to the **Experiments** page and find the experiment you just created.
-     1. If errors were encountered in experiment creation, there will be a **Download errors** link in this experiment's **Actions** column. Select this link, fix the errors, and try creating the experiment again.
+For meaningful results, prepare the experiment before you create it. For planning guidance, see [Optimization experiments best practices and FAQs](<hlp_BA_CONC_Experiments_BestPractices.md>).
 
-- **Experimenting!**
+- Choose an active control campaign with stable recent delivery and performance.
 
-  If you didn't make any changes to your experiment's settings, it wouldn't be much of an experiment, would it?
+- Confirm that conversion tracking and the campaign settings required for your primary success metric are working correctly.
 
-  1. In the **Experiments** or the **Campaigns** table, select the name of the experiment.
-  1. Select **Settings**.
-  1. Make whatever changes you want to test out. [Here are some examples and tips for working with experiments](hlp_BA_CONC_Experiments_BestPractices.md).
-  1. Select **Save**.
+- Define the change you want to test, your hypothesis, and your primary success metric.
 
-  > [!IMPORTANT]
-  > - The one experiment setting you cannot change here is the experiment's budget. If you want to change an experiment's budget, you will need to change the original campaign's budget. The change in value will then be split based on your experiment split setting.
-  > - Once you have created an experiment, any change you make to the original campaign's settings (except for budget) will not affect the experiment. To ensure you are seeing a fair comparison, we strongly recommend *not* making any changes to the original campaign's settings while an experiment is running.
+- Test one major variable at a time.
 
-  OK, you have your experiment set up and running alongside the original campaign. Now let's see how they compare.
+- Allow time for the treatment campaign to stabilize before evaluating performance.
 
-  On an experiment's page, you'll see a table that compares performance metrics between the experiment and the original campaign. Pick the metrics that are important to you to be visible in the table, and then evaluate how the experiment is performing relative to the original campaign. The color of a metric's value reflects how well the experiment is performing:
+> [!NOTE]
+> Campaigns that use shared budgets or lifetime budgets aren't eligible. Campaigns with Dynamic Search Ads enabled also aren't eligible.
 
-  - Green means that the experiment is performing better than the original campaign for this metric.
-  - Red means the experiment is performing worse than the original campaign for this metric.
-  - Grey means that there is no statistically significant performance difference between the two.
+## Create your experiment
 
-  > [!NOTE]
-  > Each difference's statistical significance is shown below the metric value. You can learn more about the statistical significance by hovering over these figures.
+1. From the left navigation menu, select **Campaigns** \> **Experiments** \> **Create**.
 
-- **Applying or ending an experiment**
+2. Select **Optimization** as the experiment type, and then select the campaign type.
 
-  If your experiment is performing better than its original campaign and you're pleased with the resultsâ€” congrats! Let's apply it.
+3. Choose the campaign you want to use as the control campaign.
 
-  1. On the experiment's page, select **Apply experiment to...**
-  1. Choose whether to apply the experiment to the original campaign or to a new campaign:
+4. Choose the experiment start and end dates. Plan for a total duration of four to eight weeks, typically two to four weeks for treatment-campaign ramp-up followed by two to four weeks of results measurement.
 
-     1. If you apply it to the original campaign, all of the experiment's settings will take effect in the original campaign and the experiment will end. The original campaign will once again have 100% of its original budget and traffic.
-     1. If you apply it to a new campaign, your original campaign will be paused and a new campaign will be created with all of the current settings of this experiment. The new campaign will have the same budget as the original campaign.
-  1. Select **Save**.
+5. Set the experiment split. We recommend a 50/50 split so that the control and treatment campaigns receive equal budget and eligible traffic.
 
-  If, on the other hand, you're not pleased with your experiment's results and you're done testing, you can end an experiment before its scheduled end date.
+6. For Search campaigns only, under **Advanced options**, choose **Cookie-based** or **Search-based** traffic allocation. This legacy option isn't available for Shopping, Audience, or Performance Max campaigns. We recommend Cookie-based for most tests. Use Search-based only for query-level or auction-level outcomes.
 
-  1. On the experiment's page, select **End experiment now**.
-  1. This experiment will continue to be listed on your **Experiments** page for your reference. If you want to remove it completely, select the checkbox for the experiment and then select **Edit** > **Delete experiment** .
+7. Enter an experiment name, review the settings, and then select **Create**.
 
-- **What experiment statuses mean**
+8. After the treatment campaign is created, return to the **Experiments** table and check the experiment status. If creation fails, select **Download errors**, correct the reported issues, and create the experiment again.
 
-  Experiment status
+> [!NOTE]
+> After you select **Create**, you can't replace the control campaign or the generated treatment campaign. Before the experiment starts, you can edit the start date, end date, experiment split, and experiment name. After it starts, you can edit only the end date and experiment name. For Search Optimization experiments, you also can't change the traffic-allocation method after the experiment starts.
 
-  Experiments
+## Edit experiment details
 
-  | Experiment status | What it means |
-  | --- | --- |
-  | **Active** | The experiment is running as expected. |
-  | **Creating experiment** | Microsoft Advertising is in the process of creating the experiment based on your settings. Check back in a few minutes. |
-  | **Experiment creation failed** | Something went wrong with the creation of the experiment. Select **Download errors** in the **Actions** column, fix the errors, and try creating the experiment again. |
-  | **Scheduled** | The experiment has been created successfully, but it is not yet running because its start date is still in the future. |
-  | **Completed** | The experiment was created successfully and ran until it reached its end date. |
-  | **Applying experiment** | Microsoft Advertising is in the process of applying the experiment to either the original campaign or a new campaign, based on your selection. Check back in a few minutes. |
-  | **Experiment applied** | The experiment has been applied to either the original campaign or a new campaign, based on your selection. |
-  | **Applying experiment failed** | Something went wrong with applying the experiment to either the original campaign or a new campaign. Select **Download errors** in the **Actions** column, fix the errors, and try applying the experiment again. |
+| Experiment stage | Details you can edit |
+| --- | --- |
+| **After creation, before the experiment starts** | Start date, end date, experiment split, and experiment name |
+| **After the experiment starts** | End date and experiment name |
+| **After the experiment ends** | Experiment name |
+
+## Update and stabilize the treatment campaign
+
+The treatment campaign initially copies the control campaign. Update it so that the only meaningful difference is the optimization you want to test.
+
+1. From the **Experiments** or **Campaigns** table, select the treatment campaign.
+
+2. Select **Settings**.
+
+3. Apply the optimization you want to test.
+
+4. Review the campaign to confirm that it contains only the intended differences, and then select **Save**.
+
+After the treatment campaign begins serving, allow it to complete its initial learning or stabilization period, which typically takes two to four weeks. Monitor delivery and performance for both campaigns. Begin measuring results only after both campaigns are serving consistently.
+
+## Manage changes and budgets
+
+- You can't change the experiment budget directly. Instead, change the control campaign budget. Microsoft Advertising divides the updated amount according to the experiment split.
+
+- Changes made to the control campaign don't propagate to the treatment campaign after creation, except for budget changes.
+
+- Avoid making material changes to either campaign while the experiment is running. Additional differences make it harder to attribute results to the optimization being tested.
+
+## Review your results
+
+1. From **Campaigns**, select **Experiments**.
+
+2. Select the experiment name.
+
+3. Use the date range selector to exclude the treatment campaign's initial stabilization period of two to four weeks. Winner calculations and displayed results use the selected date range.
+
+4. Collect two to four weeks of valid results after stabilization and allow time for delayed conversions to be recorded.
+
+5. Review the scorecard, **Leading** or **Winner** label, lift, confidence interval, **Performance comparison**, and **Key metric comparison**.
+
+6. Evaluate your primary success metric together with the related efficiency metric. For example, review **Conversions** with **CPA**, or **Conversion value** with **ROAS**.
+
+7. Consider both statistical evidence and business value before applying the treatment. If the result is inconclusive, don't assume the campaigns perform the same.
+
+Use the confidence level selector to view results at 80%, 85%, 90%, or 95% confidence. We recommend using 95% confidence because it provides the strongest statistical confidence among the available options. Lower confidence levels can provide directional insights but carry greater uncertainty.
+
+If you use a split other than 50/50, the **Experiment Results** page scales treatment values for **Cost**, **Impressions**, **Clicks**, **Conversions**, and **Conversion value** to the control traffic share. Control values, CPA, and ROAS aren't adjusted.
+
+## Apply or end your experiment
+
+## Apply the treatment
+
+1. On the experiment results page, select **Apply experiment to**.
+
+2. Choose one of the available options:
+
+   - **Original campaign**: Apply the treatment settings to the control campaign and end the experiment. The control campaign resumes using its full budget and eligible traffic.
+
+   - **New campaign**: Create a campaign using the treatment settings. The control campaign is paused, and the new campaign uses the control campaign's budget.
+
+3. Review your selection, and then select **Save**.
+
+## End the experiment without applying it
+
+1. On the experiment results page, select **End experiment now**.
+
+2. The ended experiment remains in the **Experiments** table for reference. To remove it, select the experiment checkbox, and then select **Edit** \> **Delete experiment**.
+
+## Experiment statuses
+
+| Status | Description |
+| --- | --- |
+| **Active** | The experiment is running. |
+| **Creating experiment** | Microsoft Advertising is creating the treatment campaign and experiment. Check again in a few minutes. |
+| **Experiment creation failed** | Creation encountered an error. Download the errors, correct them, and create the experiment again. |
+| **Scheduled** | The experiment was created successfully, but its start date is in the future. |
+| **Completed** | The experiment ran until its scheduled end date. |
+| **Applying experiment** | Microsoft Advertising is applying the treatment to the selected destination. |
+| **Experiment applied** | The treatment was applied successfully. |
+| **Applying experiment failed** | The treatment couldn't be applied. Download the errors, correct them, and try again. |

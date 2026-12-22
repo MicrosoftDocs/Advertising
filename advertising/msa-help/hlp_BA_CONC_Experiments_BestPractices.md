@@ -1,53 +1,109 @@
-﻿---
-title: Examples and tips for working with experiments
-ms.service: msa-help
-ms.subservice: msa-campaigns-bidding
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: See some examples of working with experiments and learn some best practices.
+---
+title: "Optimization experiments best practices and FAQs"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-campaigns-bidding"
+source_topic: "hlp_BA_CONC_Experiments_BestPractices"
+description: "Use these recommendations to design an Optimization experiment, protect the validity of the comparison, and interpret results."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# Examples and tips for working with experiments
+# Optimization experiments best practices and FAQs
 
-The purpose of experiments is to A/B-test changes to campaigns in a controlled environment. You make a tweak in the experimental campaign, and then see how its subsequent performance compares with the original campaign's. This way, you can understand the impact of the change to your business before you commit to it fully. [Learn more about creating, evaluating, and applying experiments](hlp_BA_CONC_Experiments_About.md).
+Use these recommendations to design an Optimization experiment, protect the validity of the comparison, and interpret results. For instructions on creating and managing experiments, see [Create and manage an Optimization experiment](<hlp_BA_CONC_Experiments_About.md>).
 
-## Example uses of experiments
+> [!NOTE]
+> Optimization experiments are generally available for Search, Shopping, Audience, and Performance Max campaigns.
 
-Here are just a few of the ways you can experiment:
+## Plan a focused test
 
-- **Try a bid strategy**: Compare your manual bids to an automated-bidding [bid strategy](hlp_BA_CONC_BidStrategy.md) like maximize clicks or target CPA.
-- **Go after a new audience**: Try targeting a different audience and see how your performance compares. [What are my options for audiences?](hlp_BA_CONC_Audiences_Options.md)
-- **Test syndication**: If your campaign's [ad distribution](hlp_BA_CONC_AboutAdDistributionHidden.md) (where on the internet you want to show ads) is set to **Bing, AOL, and Yahoo search (owned and operated) only**, run an experiment set to **All search networks** to include our syndicated search partners as well.
-- **Play around with your ad copy**: Try a funnier or edgier tone! Make your text more descriptive or, conversely, more concise. Experiment with [dynamic text parameters](hlp_BA_CONC_AboutParameters.md) or [ad customizers](hlp_BA_CONC_Feeds_AdCustomizers.md).
+Start with a decision the Optimization experiment can answer. Define the change, expected outcome, primary success metric, and related efficiency metric before you launch the experiment.
 
-  > [!IMPORTANT]
-  > - **After February 1, 2023, you will no longer be able to create new or edit existing expanded text ads.** For more information, see [About Responsive Search ads](hlp_BA_CONC_ResponsiveSearchAds.md).
-  > - [Learn more about this change](hlp_BA_CONC_AdCustomizer_RSA.md)
-- **Try out another new feature**: Are you familiar with all of your [ad extension options](hlp_BA_CONC_AboutAdExtensions.md), for example?
+- Test one variable at a time.
 
-## Tips
+- Define what result would be meaningful enough to change your campaign strategy.
 
-To get the most helpful results from your experiments, keep the following in mind:
+**Example**
 
-- We recommend setting your experiment split at 50/50 to make sure the experiment gets enough traffic to make a fair comparison.
-- After you create an experiment, ensure that it was successfully created without errors by checking the **Experiment status** column of the **Experiments** page. If any issues were encountered, you will see a **Download errors** link in the **Action** column. Select this link, fix the errors, and try creating the experiment again.
-- In most cases, we recommend approaching experimentation like this:
+If I change this campaign from manual bidding to target CPA, conversions will increase while maintaining CPA.
 
-  1. For the first two weeks of the experiment, keep the original and experiment campaigns identical.
-  1. At that point, make the desired change to the experiment to commence A/B testing.
-  1. Then let the experiment run in A/B mode for at least two weeks (so at least four weeks in total).
-- You can have up to 10 experiments per campaign, but you can only have 1 experiment running on a campaign at a time. If you want to run multiple experiments on a single campaign, schedule them so they run one after another.
+Other suitable tests include:
 
-## Pros and cons of search-based versus cookie-based
+- Audience or targeting strategy.
 
-When you create an experiment, you can specify how the campaign's ad traffic is split.
+- Creative or ad copy.
 
-| |  Search-based | Cookie-based |
-| --- | --- | --- |
-| **How it works** | Every time customers search, they are randomly shown either ads from your experiment or ads from your original campaign. This means that individual customers could see ads from both sources if they search multiple times. | When individual customers search, we show ads from either your experiment or your original campaign, and use a cookie to ensure that, going forward, they will only see ads from this source. |
-| **Pros** | Potentially faster to get statistically significant comparison data. | Potentially more accurate data for some experiments. |
-| **Cons** | Potentially less accurate data for some experiments. | Potentially slower to get statistically significant comparison data. |
-| **Tip** | Experiments on features such as automated bidding work well with a search-based split, since the comparison is on the bidding in each individual search auction. | Experiments on things like imagery and ad-copy testing work more optimally with a cookie-based split, since you're ensuring that an individual customer is only responding to one source or the other. |
+- Bidding strategy or target.
+
+- Feed, asset, or other supported campaign setting.
+
+## Choose a suitable control campaign
+
+Choose the control campaign carefully before creating the experiment. After you select **Create**, you can't replace the control campaign or the generated treatment campaign.
+
+- Use an active campaign with stable recent delivery and performance.
+
+- Confirm that conversion tracking and offline conversion imports, if used, are working correctly.
+
+- Avoid campaigns that have recently undergone significant campaign or conversion-tracking changes.
+
+- Use campaigns with enough activity to support a meaningful comparison.
+
+## Protect the comparison
+
+- Use a 50/50 split so the control and treatment campaigns receive equal budget and eligible traffic.
+
+- Allow two to four weeks for treatment-campaign ramp-up, followed by two to four weeks of results measurement.
+
+- Avoid making material changes to the control or treatment campaign while the experiment is running.
+
+- Avoid running multiple experiments at the same time if their campaigns target overlapping audiences. Concurrent experiments can affect delivery and performance, making it difficult to isolate the impact of each experiment.
+
+## Monitor the experiment
+
+- Confirm that both the control and treatment campaigns continue serving and recording conversions.
+
+- Monitor spend, eligible traffic, conversion tracking, and the metrics selected for the test.
+
+- Investigate any significant delivery, configuration, or tracking issues before interpreting results.
+
+## Interpret results
+
+Consider lift, confidence intervals, efficiency metrics, and business value together. We recommend using 95% confidence as the default confidence level.
+
+A statistically significant result isn't automatically valuable, and an inconclusive result doesn't prove that the control and treatment campaigns perform the same.
+
+## Frequently asked questions
+
+## How long should an experiment run?
+
+Plan for a total duration of four to eight weeks, typically two to four weeks for treatment-campaign ramp-up followed by two to four weeks of results measurement. Lower-volume campaigns and smaller expected effects may require additional time.
+
+## What if my campaign has low volume?
+
+Low-volume campaigns may require a longer measurement period and can still produce inconclusive results. Don't lower the confidence threshold or end the experiment early solely to force a winner.
+
+## What does an inconclusive result mean?
+
+An inconclusive result means the experiment didn't estimate the treatment effect precisely enough to identify a statistically reliable difference at the selected confidence level. It doesn't mean the campaigns are proven to perform the same.
+
+## Can I change the control or treatment campaign after creating the experiment?
+
+No. After you select **Create**, you can't replace the control campaign or the generated treatment campaign. To use different campaigns, create a new experiment.
+
+## Why do I see traffic-allocation options?
+
+Traffic-allocation options are available only for search Optimization experiments and are maintained for legacy Search testing scenarios.
+
+- Use **Cookie-based** allocation for conversion, automated bidding, creative, and other customer-level tests.
+
+- Use **Search-based** allocation only for query-level or auction-level tests.
+
+You can't change the traffic-allocation method after the experiment starts.
+
+## Why are treatment values adjusted when I use an unequal traffic split?
+
+If you use a split other than 50/50, the **Experiment Results** page scales treatment values for **Cost**, **Impressions**, **Clicks**, **Conversions**, and **Conversion value** to the control traffic share. Control values, CPA, and ROAS aren't adjusted.

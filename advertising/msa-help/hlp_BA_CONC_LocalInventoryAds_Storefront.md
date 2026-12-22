@@ -1,21 +1,22 @@
-﻿---
-title: About storefront hosting for local inventory ads
-ms.service: msa-help
-ms.subservice: msa-shopping-merchant-center
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn about local inventory ads for your Microsoft Shopping campaigns.
+---
+title: "About storefront hosting for Local Inventory Ads"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-shopping-merchant-center"
+source_topic: "hlp_BA_CONC_LocalInventoryAds_Storefront"
+description: "Learn about Local Inventory Ads for your Microsoft Shopping campaigns."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# About storefront hosting for local inventory ads
+# About storefront hosting for Local Inventory Ads
 
 > [!NOTE]
-> Learn more about where [Local inventory ads are available](hlp_BA_CONC_Countries.md).
+> Learn more about where [Local inventory ads are available](<hlp_BA_CONC_Countries.md>).
 
-Bing supports both Bing-hosted and merchant-hosted storefront for local inventory ads. With a Bing-hosted storefront, you can direct customers to a Bing-hosted page, where your products and local retail store information is displayed. On the other hand, a merchant-hosted storefront lets you direct customers to your own website, where you can manage your customers shopping experiences.
+Bing supports both Bing-hosted and merchant-hosted storefront for Local Inventory Ads. With a Bing-hosted storefront, you can direct customers to a Bing-hosted page, where your products and local retail store information is displayed. On the other hand, a merchant-hosted storefront lets you direct customers to your own website, where you can manage your customers shopping experiences.
 
 ## Availability
 
@@ -34,15 +35,16 @@ Once a customer clicks on a Local Inventory Ad, the store code is passed to the 
 
 ## Feed requirements for merchant-hosted local storefront
 
-A local products feed contains all the products that you sell in your stores with attributes describing the products. Learn how to create and submit local product feeds [here](hlp_BA_PROC_LocalInventoryAds_CreateLocalProductFeed.md).
+A local products feed contains all the products that you sell in your stores with attributes describing the products. Learn how to create and submit local product feeds [here](<hlp_BA_PROC_LocalInventoryAds_CreateLocalProductFeed.md>).
 
 In addition to the required attributes for all local product feeds, for merchant-hosted local storefronts, you need to:
 
-- Add the following attributes: ads_redirect and link_template
-- Include the store_code URL parameter for both attributes above
+- Add the following attributes: ads\_redirect and link\_template
+
+- Include the store\_code URL parameter for both attributes above
 
 Here's an example of how your feed file might look:
 
-| itemid | title | price | ads_redirect | link_template |
+| itemid | title | price | ads\_redirect | link\_template |
 | --- | --- | --- | --- | --- |
-| **1234** | Adatum 50" 4K HDTV | $599.99 | http://tailspintoys.com/1234?store={store_code}&trackingParameter=value | http://tailspintoys.com/1234?store={store_code} |
+| **1234** | Adatum 50" 4K HDTV | $599.99 | http://tailspintoys.com/1234?store={store\_code}&trackingParameter=value | http://tailspintoys.com/1234?store={store\_code} |

@@ -1,20 +1,21 @@
-﻿---
-title: Add a Call to Action Button with Action Extensions
-description: Learn how to add a call to action button to your ads using action extensions in Microsoft Advertising.
-ms.date: 5/30/2026
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-ms.author: jonmeyers
-author: jonmeyers
+---
+title: "Action extensions: Add a call to action button with action extensions"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_PROC_AddActionExtension"
+description: "Add a clickable button to your ad with action extensions."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Action extensions: Add a call to action button with action extensions
 
-Add a clickable button in your text ad with action extensions. Clicking on the button lets customers instantly interact with the ad to place an order, book a hotel, send a message, and more. Take a look at all of the preset action types that you can choose from by [downloading a spreadsheet containing the full list](https://aka.ms/ads/ActionExtensionsText2025). Advertisers can easily choose from a curated list of pre-defined actions and enter the URL for the destination page. This helps streamline the process of adding action extensions to ads and ensures consistency for potential customers when they click on the action extension.
+Add a clickable button in your text ad with action extensions. Clicking on the button lets customers instantly interact with the ad to place an order, book a hotel, send a message, and more. Take a look at all of the preset action types that you can choose from by [downloading a spreadsheet containing the full list](<https://go.microsoft.com/fwlink/?LinkId=2325118>). Advertisers can easily choose from a curated list of pre-defined actions and enter the URL for the destination page. This helps streamline the process of adding action extensions to ads and ensures consistency for potential customers when they click on the action extension.
 
-Action extensions
+![Action extensions](<media/BA_Conc_Extension_Action.png>)
 
 This extension is clickable and will appear next to your ad's description. You can use action extensions with other ad extensions.
 
@@ -22,7 +23,7 @@ This extension is clickable and will appear next to your ad's description. You c
 
 **Serves in**: All Bing markets.
 
-Due to character limit restrictions, not all action types are available per supported language. Check out the full list of action types [here](https://aka.ms/ads/ActionExtensionsText2025).
+Due to character limit restrictions, not all action types are available per supported language. Check out the full list of action types [here](<https://go.microsoft.com/fwlink/?LinkId=2325118>).
 
 | Language | Action types not supported |
 | --- | --- |
@@ -35,11 +36,14 @@ Action extensions can be created or edited at the account, campaign, or ad group
 
 ## Get started with action extensions
 
-Head over to the [About ad extensions](hlp_BA_CONC_AboutAdExtensions.md) page for instructions to:
+Head over to the [About ad extensions](<hlp_BA_CONC_AboutAdExtensions.md>) page for instructions to:
 
 - Add, edit, and delete ad extensions
+
 - Associate ad extensions to campaigns and ad groups
 
 ## Related videos
 
-- [Microsoft Advertising's ad extensions](https://www.youtube.com/watch?v=nBl_BGGa5bQ)
+> [!VIDEO https://www.youtube.com/embed/nBl_BGGa5bQ?si=VAzxXTvgKKlgdIPT]
+
+Microsoft Advertising's ad extensions

@@ -1,319 +1,343 @@
 ---
-title: "Russia payments table"
-ms.service: msa-help
-ms.subservice: msa-billing-payments-tax
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: The accepted payments table for Russia.
+title: "Payment information for Russia"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-billing-payments-tax"
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
+ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-## Russia
+# Payment information for Russia
+
+[Choose another country for bank transfers](<../hlp_BA_PROC_PayByCheck.md>)
+
+<a id="country-bank-transfers"></a>
+
+## Bank transfers
+
+**Currency:**
 
 <details>
 <summary>Australian Dollar (AUD)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittanceaudmiol](includes/remittanceaudmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceAUD](includes/RemittanceAUD.md)]
 
 </details>
 
 <details>
 <summary>Danish Krone (DKK)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype2](includes/creditcardtype2.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancedkk](includes/remittancedkk.md)]
+## Payment information
 
-
-</details>
-
-<details>
-<summary>Dirham (AED)</summary>
-
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
-
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
-[!INCLUDE[remittancegbpmiol](includes/remittancegbpmiol.md)]
-
-[!INCLUDE[uae_aedmonthlyinvoice](includes/uae_aedmonthlyinvoice.md)]
-
+[!INCLUDE[RemittanceDKK](includes/RemittanceDKK.md)]
 
 </details>
 
 <details>
 <summary>Euro (EUR)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoiceeur](includes/cardwireinvoiceeur.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittanceeurmiol](includes/remittanceeurmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceEURMIOL](includes/RemittanceEURMIOL.md)]
 
 </details>
 
 <details>
 <summary>Hong Kong Dollar (HKD)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancehkdmiol](includes/remittancehkdmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceHKDMIOL](includes/RemittanceHKDMIOL.md)]
 
 </details>
 
 <details>
 <summary>Indonesian Rupiah (IDR)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
-
-</details>
-
-<details>
-<summary>Japanese Yen (JPY)</summary>
-
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
-
-[!INCLUDE[cardwireinvoicewpp](includes/cardwireinvoicewpp.md)]
-
-[!INCLUDE[creditcardtypejpy](includes/creditcardtypejpy.md)]
-
-[!INCLUDE[remittancejpy](includes/remittancejpy.md)]
-
+[!INCLUDE[NoCheckWire](includes/NoCheckWire.md)]
 
 </details>
 
 <details>
 <summary>Malaysian Ringgit (MYR)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
+[!INCLUDE[NoCheckWire](includes/NoCheckWire.md)]
 
 </details>
 
 <details>
 <summary>Mexican Peso (MXN)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardnoinvoice](includes/cardnoinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype2](includes/creditcardtype2.md)]
-
+[!INCLUDE[NoCheckWire](includes/NoCheckWire.md)]
 
 </details>
 
 <details>
 <summary>New Zealand Dollar (NZD)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancenzdmiol](includes/remittancenzdmiol.md)]
+## Payment information
 
-
-</details>
-
-<details>
-<summary>Nigerian Naira (NGN)</summary>
-
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
-
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
-
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
+[!INCLUDE[RemittanceNZD](includes/RemittanceNZD.md)]
 
 </details>
 
 <details>
 <summary>Norwegian Krone (NOK)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancenok](includes/remittancenok.md)]
+## Payment information
 
+[!INCLUDE[RemittanceNOK](includes/RemittanceNOK.md)]
 
 </details>
 
 <details>
 <summary>Philippine Peso (PHP)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
-
-</details>
-
-<details>
-<summary>Poland (PLN)</summary>
-
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
-
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
+[!INCLUDE[NoCheckWire](includes/NoCheckWire.md)]
 
 </details>
 
 <details>
-<summary>Saudi Riyal (SAR)</summary>
+<summary>Polish Zloty (PLN)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## Forms of payment
 
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
+[!INCLUDE[FormsofPaymentV2](includes/FormsofPaymentV2.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+| Payment Method | Postpay threshold | Prepay | Monthly invoice |
+| --- | --- | --- | --- |
+| **Check** | ![Not accepted](<../media/Global_Icon_Xmark.png>) | ![Not accepted](<../media/Global_Icon_Xmark.png>) | ![Not accepted](<../media/Global_Icon_Xmark.png>) |
+| **Bank transfer** | ![Not accepted](<../media/Global_Icon_Xmark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) |
 
+\*We accept MasterCard and VISA. Prepaid cards can only be used to fund prepay accounts. We do not accept cards that require you to enter a PIN/security verification when making a payment. Microsoft may use information provided by the issuing bank or applicable payment network to confirm the information connected to the payment method remains current.
+
+## Payment information
+
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
+
+- Your 8-digit Microsoft Advertising account number
+
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
+
+**Bank transfer information:**
+
+| Column 1 | Column 2 |
+| --- | --- |
+| **Bank name** | Bank Handlowy w Warszawie S.A. |
+| **Bank address** | ul. Senatorska 16, 00-923 Warszawa |
+| **Bank transfers** | Account name: Microsoft Ireland PLN<br />Account number: 83103015080000000503890004<br />SWIFT code: CITIPLPX<br />CNPJ: 04.712.500/0001-07<br />IBAN number: PL 83103015080000000503890004 |
+| **What to expect** | It can take up to 5 business days after the bank transfer is complete for the funds to appear in your Microsoft Advertising account. |
 
 </details>
 
 <details>
 <summary>Singapore Dollar (SGD)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancesgdmiol](includes/remittancesgdmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceSGD](includes/RemittanceSGD.md)]
 
 </details>
 
 <details>
 <summary>South African Rand (ZAR)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## Forms of payment
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[FormsofPaymentV2](includes/FormsofPaymentV2.md)]
 
+| Payment Method | Postpay threshold | Prepay | Monthly invoice |
+| --- | --- | --- | --- |
+| **Bank transfer** | ![Not accepted](<../media/Global_Icon_Xmark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) |
+
+\*We accept MasterCard and VISA. Prepaid cards can only be used to fund prepay accounts. We do not accept cards that require you to enter a PIN/security verification when making a payment. Microsoft may use information provided by the issuing bank or applicable payment network to confirm the information connected to the payment method remains current.
+
+## Payment information
+
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
+
+- Your 8-digit Microsoft Advertising account number
+
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
+
+**Bank transfer information:**
+
+| Column 1 | Column 2 |
+| --- | --- |
+| **Bank name** | Citibank London |
+| **Bank address** | Citigroup Centre<br />33 Canada Square, Canary Wharf<br />London E14 5LB, United Kingdom |
+| **Bank transfers** | Account name: Microsoft Ireland Operations Limited<br />Account number: 08738904<br />SWIFT code: CITIGB2L<br />IBAN number: GB13 CITI 1850 0808 7389 04 |
+| **What to expect** | It can take up to 5 business days after the bank transfer is complete for the funds to appear in your Microsoft Advertising account. |
 
 </details>
 
 <details>
 <summary>Swedish Krone (SEK)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancesek](includes/remittancesek.md)]
+## Payment information
 
+[!INCLUDE[RemittanceSEK](includes/RemittanceSEK.md)]
 
 </details>
 
 <details>
 <summary>Swiss Franc (CHF)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancechf](includes/remittancechf.md)]
+## Payment information
 
+[!INCLUDE[RemittanceCHF](includes/RemittanceCHF.md)]
 
 </details>
 
 <details>
 <summary>Thai Baht (THB)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardinvoice](includes/cardinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
-
+[!INCLUDE[NoCheckWire](includes/NoCheckWire.md)]
 
 </details>
 
 <details>
 <summary>Turkish Lira (TRY)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## Forms of payment
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[FormsofPaymentV2](includes/FormsofPaymentV2.md)]
 
+| Payment Method | Postpay threshold | Prepay | Monthly invoice |
+| --- | --- | --- | --- |
+| **Bank transfer** | ![Not accepted](<../media/Global_Icon_Xmark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) | ![Accepted](<../media/Global_Icon_CheckMark.png>) |
 
-</details>
+\*We accept MasterCard and VISA. Prepaid cards can only be used to fund prepay accounts. We do not accept cards that require you to enter a PIN/security verification when making a payment. Microsoft may use information provided by the issuing bank or applicable payment network to confirm the information connected to the payment method remains current.
 
-<details>
-<summary>South African Rand (ZAR)</summary>
+## Payment information
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+- Your 8-digit Microsoft Advertising account number
 
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
+
+**Bank transfer information:**
+
+| Column 1 | Column 2 |
+| --- | --- |
+| **Bank name** | Citibank London |
+| **Bank address** | Citigroup Centre<br />33 Canada Square, Canary Wharf<br />London E14 5LB, United Kingdom |
+| **Bank transfers** | Account name: Microsoft Ireland Operations Limited<br />Account number: 08738904<br />SWIFT code: CITIGB2L<br />CNPJ: 04.712.500/0001-07<br />IBAN number: GB13 CITI 1850 0808 7389 04 |
+| **What to expect** | It can take up to 5 business days after the bank transfer is complete for the funds to appear in your Microsoft Advertising account. |
 
 </details>
 
 <details>
 <summary>UK Pound (GBP)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[cardwireinvoice](includes/cardwireinvoice.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[WireOnly](includes/WireOnly.md)]
 
-[!INCLUDE[remittancegbpmiol](includes/remittancegbpmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceGBPMIOL](includes/RemittanceGBPMIOL.md)]
 
 </details>
 
 <details>
 <summary>US Dollar (USD)</summary>
 
-[!INCLUDE[formsofpaymentv2](includes/formsofpaymentv2.md)]
+## About bank transfers
 
-[!INCLUDE[usdnopaypal](includes/usdnopaypal.md)]
+[!INCLUDE[CheckWirePayments](includes/CheckWirePayments.md)]
 
-[!INCLUDE[creditcardtype1](includes/creditcardtype1.md)]
+[!INCLUDE[CheckWire](includes/CheckWire.md)]
 
-[!INCLUDE[remittanceusdmiol](includes/remittanceusdmiol.md)]
+## Payment information
 
+[!INCLUDE[RemittanceUSDMIOL](includes/RemittanceUSDMIOL.md)]
 
 </details>
-

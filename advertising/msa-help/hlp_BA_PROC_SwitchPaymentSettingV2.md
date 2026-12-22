@@ -1,34 +1,46 @@
-﻿---
-title: How Do I Switch My Payment Settings?
-description: See how a guided workflow helps you switch how you pay for Microsoft Advertising (be it prepay, postpay threshold, or monthly invoice billing).
-ms.date: 5/30/2026
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
+---
+title: "How do I switch my payment settings?"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_PROC_SwitchPaymentSettingV2"
+description: "See how a guided workflow helps you switch how you pay for Microsoft Advertising (be it prepay, postpay threshold, or monthly invoice billing)."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # How do I switch my payment settings?
 
 > [!NOTE]
-> Super Admins can change payment settings. Standard Users can also change payment settings, so long as there's a payment method already on file. For more information about user roles, see [How do I give someone access to my Microsoft Advertising account?](hlp_BA_CONC_SSUserRoles.md).
+> Super Admins can change payment settings. Standard Users can also change payment settings, so long as there's a payment method already on file. For more information about user roles, see [How do I give someone access to my Microsoft Advertising account?](<hlp_BA_CONC_SSUserRoles.md>).
 
-Pay now or pay later: You can change [your payment setting for Microsoft Advertising](hlp_BA_CONC_HowBillingWorks.md). You can switch from a to a , and vice versa. If you've met eligibility requirements for monthly invoice billing, you can also switch to and from a . (Want help on *what you pay with* instead? See [Choosing a payment method for Microsoft Advertising](hlp_BA_CONC_PaymentMethodsV2.md) for the complete list of payment methods.)
+Pay now or pay later: You can change [your payment setting for Microsoft Advertising](<hlp_BA_CONC_HowBillingWorks.md>). You can switch from a [prepay account](<reference/glossary.md#pre-pay_account>) to a [postpay threshold account](<reference/glossary.md#post-pay_account>), and vice versa. If you've met eligibility requirements for monthly invoice billing, you can also switch to and from a [monthly invoice account](<reference/glossary.md#monthly_invoice_account>). (Want help on **what you pay with** instead? See [Choosing a payment method for Microsoft Advertising](<hlp_BA_CONC_PaymentMethodsV2.md>) for the complete list of payment methods.)
 
 > [!NOTE]
-> > [!NOTE]
-> > The remaining prepay balance within an account cannot be transferred to another account.
+> Please note that the remaining prepay balance within an account cannot be transferred to another account.
 
-- **How to change payment setting**
+<div class="msa-expandos" data-multiple="true">
 
-  1. From the navigation menu on the left, hover over **Billing** and select **Billing summary**.
-  1. If you have multiple accounts, choose one from the account selector in the top menu.
-  1. In the **How you pay** tile of **Billing Summary**, select **Change how you pay**. If you don't see this, you don't have the correct permissions to make this change. [Learn more](hlp_BA_CONC_SSUserRoles.md).
-  1. From the list, **Choose a new payment setting**, and then select **Next**.
-  1. Depending on your chosen payment setting, you may have to settle a balance, carry a balance forward, or setup a payment method.
-  1. When you've addressed the open items, move on to the next section and select **Make the switch**. Then, you'll see a **Summary** outlining the changes you've made.
+<details>
+<summary>How to change payment setting</summary>
+
+1. From the navigation menu on the left, hover over **Billing** and select **Billing summary**.
+
+2. If you have multiple accounts, choose one from the account selector in the top menu.
+
+3. In the **How you pay** tile of **Billing Summary**, select **Change how you pay**. If you don't see this, you don't have the correct permissions to make this change. [Learn more](<hlp_BA_CONC_SSUserRoles.md>).
+
+4. From the list, **Choose a new payment setting**, and then select **Next**.
+
+5. Depending on your chosen payment setting, you may have to settle a balance, carry a balance forward, or setup a payment method.
+
+6. When you've addressed the open items, move on to the next section and select **Make the switch**. Then, you'll see a **Summary** outlining the changes you've made.
+
+</details>
+
+</div>
 
 ## Things to keep in mind when you switch payment settings
 
@@ -43,4 +55,6 @@ Pay now or pay later: You can change [your payment setting for Microsoft Adverti
 
 ## Related videos
 
-- [Understanding billing and payment](https://www.youtube.com/watch?v=YfyZuoLOCdE)
+> [!VIDEO https://www.youtube.com/embed/YfyZuoLOCdE?si=bm0A8dsbOy9ioIRy]
+
+Understanding billing and payment

@@ -1,263 +1,257 @@
-﻿---
-title: Let Microsoft Advertising manage your bids with bid strategies
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn how Microsoft Advertising can handle bidding for you using bid strategies such as enhanced CPC, maximize clicks, maximize conversions, and target CPA.
+---
+title: "Let Microsoft Advertising manage your bids with bid strategies"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_BidStrategy"
+description: "Learn how Microsoft Advertising can handle bidding for you using bid strategies such as enhanced CPC, maximize clicks, maximize conversions, and target CPA."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Let Microsoft Advertising manage your bids with bid strategies
 
 > [!IMPORTANT]
-> - Starting on August 4, 2025, to set up Target CPA (cost per acquisition) and Target ROAS (return on ad spend), use [Maximize conversions](#maximize-conversions) with the Target CPA value and [Maximize conversion value](#maximize-conversion-value) with the Target ROAS value. Stand-alone Target CPA and Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
-> - Existing campaigns that use these bid strategies won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
-> - Bid strategy consolidation won't impact SA360.
-> - See [Changes to bid strategies options](#changes-to-bid-strategies-options) to learn more about this change.
+> Starting on August 4, 2025, to set up Target CPA (cost per acquisition) and Target ROAS (return on ad spend), use [Maximize conversions](<#MaximizeConversions>) with the Target CPA value and [Maximize conversion value](<#MaximizeConversionValue>) with the Target ROAS value. Stand-alone Target CPA and Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
+>
+> Existing campaigns that use these bid strategies won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
+>
+> Bid strategy consolidation won't impact SA360.
+>
+> See [below](<#BidStrategyChanges>) to learn more about this change.
 
-The bid strategy you choose tells us how you want to manage the [bids](hlp_BA_CONC_NewAd_RefineBids.md) for your campaign. With manual bid strategies, you manually set your bids. With auto-bidding strategies, Microsoft Advertising automatically adjusts your bids in real time to meet your performance goals using our deep analysis of patterns in searches, clicks, and conversions. Whichever bid strategy you use, Microsoft Advertising will always respect your budget limit. Note that manual bid strategies are only available in Shopping, App, and Audience campaigns, depending on which strategy you choose. Please review the below list of bid strategies to see the specific campaign types where you can use them.
+The bid strategy you choose tells us how you want to manage the [bids](<hlp_BA_CONC_NewAd_RefineBids.md>) for your campaign. With manual bid strategies, you manually set your bids. With auto-bidding strategies, Microsoft Advertising automatically adjusts your bids in real time to meet your performance goals using our deep analysis of patterns in searches, clicks, and conversions. Whichever bid strategy you use, Microsoft Advertising will always respect your budget limit. Note that manual bid strategies are only available in Shopping, App, and Audience campaigns, depending on which strategy you choose. Please review the below list of bid strategies to see the specific campaign types where you can use them.
 
-See [Auto-bidding strategy delivery statuses](#auto-bidding-strategy-delivery-statuses) for information about auto-bidding strategy statuses and a list of [frequently asked questions](#frequently-asked-questions-about-auto-bidding-strategy-statuses) about them.
+See [below](<#StrategyStatuses>) for information about auto-bidding strategy statuses and a list of [frequently asked questions](<#FAQ>) about them.
 
-- [Watch the video](https://www.youtube.com/watch?v=TESIk_WU0cc)
+> [!VIDEO https://www.youtube.com/embed/TESIk_WU0cc?si=YUtqDsA93l7EkwCU]
 
 ## How would you like Microsoft Advertising to manage your bids?
 
-Review our [auto-bidding](#auto-bidding-strategies) and [manual bid](#manual-bid-strategies) strategies to see how they can help meet your advertising goals:
+Review our [auto-bidding](<#AutobiddingStrategies>) and [manual bid](<#ManualBidStrategies>) strategies to see how they can help meet your advertising goals:
 
-<a id="auto-bidding-strategies"></a>
+<a id="AutobiddingStrategies"></a>**Auto-bidding strategies** \
+**Generate conversions**
 
-- **Auto-bidding strategies**
+- [Maximize conversions](<#MaximizeConversions>)
 
-  Generate conversions
+- [Maximize conversion value](<#MaximizeConversionValue>)
 
-  - [Maximize conversions](#maximize-conversions)
-  - [Maximize conversion value](#maximize-conversion-value)
-  - [Target CPA](#target-cpa)
-  - [Target ROAS](#target-roas)
+- [Target CPA](<#TargetCPA>)
 
-  Generate leads
+- [Target ROAS](<#TargetROAS>)
 
-  - [Enhanced CPC](#enhanced-cpc)
-  - [Maximize clicks](#maximize-clicks)
+**Generate leads**
 
-  Drive awareness
+- [Enhanced CPC](<#EnhancedCPC>)
 
-  - [Cost per completed view (CPCV)](#cost-per-completed-view-cpcv)
-  - [Target impression share](#target-impression-share)
+- [Maximize clicks](<#MaximizeClicks>)
 
-  <a id="manual-bid-strategies"></a>
+**Drive awareness**
 
-- **Manual bid strategies**
+- [Cost per completed view (CPCV)](<#CPCV>)
 
-  - [Cost per sale (CPS)](#cost-per-sale-cps)
-  - [Manual CPI](#manual-cpi)
-  - [Manual CPM](#manual-cpm)
+- [Target impression share](<#TargetImpressionShare>)
 
-  <a id="cost-per-sale-cps"></a>
+<a id="ManualBidStrategies"></a>**Manual bid strategies**
 
-- **Cost per sale (CPS)**
+- [Cost per sale (CPS)](<#CPS>)
 
-  > [!NOTE]
-  > CPS is supported on Microsoft Advertising and Bing Ads API, in [all available markets](hlp_BA_CONC_Countries.md).
+- [Manual CPI](<#ManualCPI>)
 
-  Cost per sale (CPS) bid strategy is an incremental opportunity for Shopping campaigns, where you only pay for a sale that happens within 24 hours of a click on your [product ad](hlp_BA_CONC_AboutProductAds.md). You set the target cost per sale that you want used to maximize conversions.
+- [Manual CPM](<#ManualCPM>)
 
-  It takes up to 72 hours for a CPS Shopping campaign to start delivering. Until the campaign is live, the delivery status will show as "In review".
+<a id="CPS"></a>**Cost per sale (CPS)**
 
-  Sales for CPS Shopping campaigns are recorded in sales count column, rather than the conversion column. To view the sales count, simply add the **Sales** column in the Campaigns grid.
+> [!NOTE]
+> CPS is supported on Microsoft Advertising and Bing Ads API, in [all available markets](<hlp_BA_CONC_Countries.md>).
 
-  To ensure the best possible performance, we recommend that this bid strategy should only be applied after 30-50 successful conversions have been recorded.
+Cost per sale (CPS) bid strategy is an incremental opportunity for Shopping campaigns, where you only pay for a sale that happens within 24 hours of a click on your [product ad](<hlp_BA_CONC_AboutProductAds.md>). You set the target cost per sale that you want used to maximize conversions.
 
-  > [!NOTE]
-  > Due to how we track sales over a 24-hour period, we're unable to determine how many sales will take place within that timeframe. Therefore, there's a possibility we'll exceed your daily budget cap beyond the normal limit of 200%. However, we'll always honor monthly budgets for CPS Shopping campaigns.
+It takes up to 72 hours for a CPS Shopping campaign to start delivering. Until the campaign is live, the delivery status will show as "In review".
 
-  <a id="maximize-conversions"></a>
+Sales for CPS Shopping campaigns are recorded in sales count column, rather than the conversion column. To view the sales count, simply add the **Sales** column in the Campaigns grid.
 
-- **Maximize conversions**
+To ensure the best possible performance, we recommend that this bid strategy should only be applied after 30-50 successful conversions have been recorded.
 
-  > [!NOTE]
-  > Maximize conversions is available for:
-  >
-  > - Audience campaigns.
-  > - Search campaigns.
+> [!NOTE]
+> Due to how we track sales over a 24-hour period, we're unable to determine how many sales will take place within that timeframe. Therefore, there's a possibility we'll exceed your daily budget cap beyond the normal limit of 200%. However, we'll always honor monthly budgets for CPS Shopping campaigns.
 
-  > [!NOTE]
-  > > [!NOTE]
-  > > This bid strategy doesn't count conversion goals that aren't included in your conversion goal settings. [If you clear the checkbox](hlp_BA_CONC_ConvsVsAllConvs.md) next to **Include in "Conversions"** for a particular conversion goal, it will no longer factor into auto-bidding calculations.
+<a id="MaximizeConversions"></a>**Maximize conversions**
 
-  With maximize conversions, Microsoft Advertising automatically sets your bids in real time to get as many conversions as possible within your budget.
+> [!NOTE]
+> Maximize conversions is available for:
+>
+> - Performance Max campaigns.
+>
+> - Audience campaigns.
+>
+> - Search campaigns.
 
-  Microsoft Advertising will always respect your overall budget limit, but if you want greater control over your bids while using maximize conversions, you can also set a maximum cost per click (CPC). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click.
+<!-- -->
 
-  You need to have [conversion tracking](hlp_BA_CONC_UETv2WhatIsCT.md) (either a UET tag + an active conversion goal, or offline conversions) set up in order to use the maximize conversions bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
+> [!NOTE]
+> Please note that this bid strategy doesn't count conversion goals that aren't included in your conversion goal settings. [If you clear the checkbox](<hlp_BA_CONC_ConvsVsAllConvs.md>) next to **Include in "Conversions"** for a particular conversion goal, it will no longer factor into auto-bidding calculations.
 
-  You cannot change bids for keywords that are using maximize conversions. This means that automated rules and third-party bid management tools will *not* affect these keywords. With maximize conversions, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your maximize conversions automated bids.
+With maximize conversions, Microsoft Advertising automatically sets your bids in real time to get as many conversions as possible within your budget.
 
-  [See Best practices for maximize conversions below.](#best-practices-for-maximize-conversions-and-target-cpa)
+You need to have [conversion tracking](<hlp_BA_CONC_UETv2WhatIsCT.md>) (either a UET tag + an active conversion goal, or offline conversions) set up in order to use the maximize conversions bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
 
-  <a id="maximize-conversion-value"></a>
+You cannot change bids for keywords that are using maximize conversions. This means that automated rules and third-party bid management tools will **not** affect these keywords. With maximize conversions, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your maximize conversions automated bids.
 
-- **Maximize conversion value**
+[See Best practices for maximize conversions below.](<#BestPractices>)
 
-  > [!NOTE]
-  > Maximize conversion value is available for:
-  >
-  > - Search campaigns.
-  > - [Shopping search](https://go.microsoft.com/fwlink/?linkid=2263702) campaigns, [where available](hlp_BA_CONC_Countries.md).
+<a id="MaximizeConversionValue"></a>**Maximize conversion value**
 
-  > [!IMPORTANT]
-  > Maximize conversion value is not supported for Microsoft Store ads.
+> [!NOTE]
+> Maximize conversion value is available for:
+>
+> - Performance Max campaigns.
+>
+> - Search campaigns.
+>
+> - [Shopping search](<https://go.microsoft.com/fwlink/?LinkId=2263702>) campaigns, [where available](<hlp_BA_CONC_Countries.md>).
 
-  Maximize conversion value focuses on optimizing high-value conversions and the total sales value of your campaign. We'll automatically set your bids in real time to maximize total conversion value within your budget. If you have specific return on investment (ROI) goals, you can choose to add a **Target ROAS (return on ad spend)**. To learn more about **Target ROAS**, please see [below](#target-roas).
+<!-- -->
 
-  <a id="target-cpa"></a>
+> [!IMPORTANT]
+> Maximize conversion value is not supported for Microsoft Store ads.
 
-- **Target CPA**
+Maximize conversion value focuses on optimizing high-value conversions and the total sales value of your campaign. We'll automatically set your bids in real time to maximize total conversion value within your budget. If you have specific return on investment (ROI) goals, you can choose to add a **Target ROAS (return on ad spend)**. To learn more about **Target ROAS**, please see [below](<#TargetROAS>).
 
-  > [!IMPORTANT]
-  > - Starting on August 4, 2025, to set up Target CPA (cost per acquisition), use [Maximize conversions](#maximize-conversions) with the Target CPA value. Stand-alone Target CPA bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
-  > - Existing campaigns that use this bid strategy won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
-  > - Bid strategy consolidation won't impact SA360.
-  > - See [Changes to bid strategies options](#changes-to-bid-strategies-options) to learn more about this change.
+<a id="TargetCPA"></a>**Target CPA**
 
-  > [!NOTE]
-  > Target CPA is available for:
-  >
-  > - Audience campaigns.
-  >
-  >   > [!NOTE]
-  >   > To set a target CPA for Audience campaigns, you must select the [maximize conversions](#maximize-conversions) bid strategy. Then, you'll be prompted to optionally set a target CPA.
-  > - Search campaigns.
+> [!IMPORTANT]
+> Starting on August 4, 2025, to set up Target CPA (cost per acquisition), use [Maximize conversions](<#MaximizeConversions>) with the Target CPA value. Stand-alone Target CPA bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
+>
+> Existing campaigns that use this bid strategy won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
+>
+> Bid strategy consolidation won't impact SA360.
+>
+> See [below](<#BidStrategyChanges>) to learn more about this change.
 
-  With Target cost per acquisition (CPA), you set your budget and your target 30-day average CPA, and Microsoft Advertising automatically sets your bids in real time to get you to this average. Some conversions may cost more than your target and some may cost less, but Microsoft Advertising will try to make sure your average cost per conversion is in line with your target.
+<!-- -->
 
-  Microsoft Advertising will always respect your overall budget limit, but if you want greater control over your bids while using target CPA, you can also set a maximum CPC (cost per click). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click.
+> [!NOTE]
+> Target CPA is available for:
+>
+> - Performance Max campaigns.
+>
+> - Audience campaigns. **Note:** To set a target CPA for Audience campaigns, you must select the [maximize conversions](<#MaximizeConversions>) bid strategy. Then, you'll be prompted to optionally set a target CPA.
+>
+> - Search campaigns.
 
-  You need to have [conversion tracking](hlp_BA_CONC_UETv2WhatIsCT.md) (either a UET tag + an active conversion goal, or offline conversions) set up in order to use the target CPA bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
+With Target cost per acquisition (CPA), you set your budget and your target 30-day average CPA, and Microsoft Advertising automatically sets your bids in real time to get you to this average. Some conversions may cost more than your target and some may cost less, but Microsoft Advertising will try to make sure your average cost per conversion is in line with your target.
 
-  You cannot change bids for keywords that are using target CPA. This means that automated rules and third-party bid management tools will *not* affect these keywords. With target CPA, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your target CPA automated bids (while still striving to achieve your target CPA).
+You need to have [conversion tracking](<hlp_BA_CONC_UETv2WhatIsCT.md>) (either a UET tag + an active conversion goal, or offline conversions) set up in order to use the target CPA bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
 
-  > [!NOTE]
-  > - Target CPA is a campaign-level target. Individual ad groups may have different CPAs that may vary over time while the campaign target CPA is met. Different devices may see different CPAs as well.
-  > - When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
+You cannot change bids for keywords that are using target CPA. This means that automated rules and third-party bid management tools will **not** affect these keywords. With target CPA, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your target CPA automated bids (while still striving to achieve your target CPA).
 
-  [See Best practices for Target CPA below.](#best-practices-for-maximize-conversions-and-target-cpa)
+> [!NOTE]
+> Target CPA is a campaign-level target. Individual ad groups may have different CPAs that may vary over time while the campaign target CPA is met. Different devices may see different CPAs as well.
+>
+> When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
 
-  <a id="target-roas"></a>
+[See Best practices for Target CPA below.](<#BestPractices>)
 
-- **Target ROAS**
+<a id="TargetROAS"></a>**Target ROAS**
 
-  > [!IMPORTANT]
-  > - Starting on August 4, 2025, to set up Target ROAS (return on ad spend), use [Maximize conversion value](#maximize-conversion-value) with the Target ROAS value. Stand-alone Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
-  > - Existing campaigns that use this bid strategy won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
-  > - Bid strategy consolidation won't impact SA360.
-  > - See [Changes to bid strategies options](#changes-to-bid-strategies-options) to learn more about this change.
+> [!IMPORTANT]
+> Starting on August 4, 2025, to set up Target ROAS (return on ad spend), use [Maximize conversion value](<#MaximizeConversionValue>) with the Target ROAS value. Stand-alone Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
+>
+> Existing campaigns that use this bid strategy won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
+>
+> Bid strategy consolidation won't impact SA360.
+>
+> See [below](<#BidStrategyChanges>) to learn more about this change.
 
-  With Target return on ad spend (ROAS), you set your budget and your target 30-day average ROAS, and Microsoft Advertising automatically sets your bids in real time to get you to this average.
+With Target return on ad spend (ROAS), you set your budget and your target 30-day average ROAS, and Microsoft Advertising automatically sets your bids in real time to get you to this average.
 
-  Microsoft Advertising will always respect your overall budget limit; but if you want greater control over your bids while using target ROAS, you can also set a maximum CPC (cost per click). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click.
+You need to have [conversion tracking](<hlp_BA_CONC_UETv2WhatIsCT.md>) (either a UET tag + an active conversion goal, or offline conversions) set up and have positive revenue tracked in order to use the target ROAS bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
 
-  You need to have [conversion tracking](hlp_BA_CONC_UETv2WhatIsCT.md) (either a UET tag + an active conversion goal, or offline conversions) set up and have positive revenue tracked in order to use the target ROAS bid strategy. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
+You cannot change bids for keywords that are using target ROAS. This means that automated rules and third-party bid management tools will **not** affect these keywords. With target ROAS, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your target ROAS automated bids (while still striving to achieve your target ROAS).
 
-  You cannot change bids for keywords that are using target ROAS. This means that automated rules and third-party bid management tools will *not* affect these keywords. With target ROAS, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your target ROAS automated bids (while still striving to achieve your target ROAS).
+> [!NOTE]
+> Target ROAS is a campaign-level target. Individual ad groups may have different ROAS values, and those ROAS values may vary over time, while the campaign target ROAS is met. Different devices may see different ROAS values as well.
+>
+> This bid strategy type cannot be used by campaigns that use [shared budgets](<hlp_BA_CONC_SharedBudgets.md>), except with a [portfolio bid strategy](<hlp_BA_CONC_BidStrategy_Portfolio.md>).
+>
+> When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
 
-  > [!NOTE]
-  > - Target ROAS is a campaign-level target. Individual ad groups may have different ROAS values, and those ROAS values may vary over time, while the campaign target ROAS is met. Different devices may see different ROAS values as well.
-  > - This bid strategy type cannot be used by campaigns that use [shared budgets](hlp_BA_CONC_SharedBudgets.md), except with a [portfolio bid strategy](hlp_BA_CONC_BidStrategy_Portfolio.md).
-  > - When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
+<a id="EnhancedCPC"></a>**Enhanced CPC**
 
-  <a id="enhanced-cpc"></a>
+> [!NOTE]
+> Enhanced CPC is available for:
+>
+> - Audience campaigns. **Note**: When using Enhanced CPC in Audience campaigns, you may see a suggested bid range based on advertisers with similar targeting. If your bid falls outside that range, a message appears below the bid field indicating that it may be uncompetitive and showing the typical successful range.
+>
+> - Search campaigns.
+>
+> - Shopping campaigns, [where available](<hlp_BA_CONC_AboutProductAds.md>).
 
-- **Enhanced CPC**
+This is the best bid strategy to generate leads. With enhanced CPC for Search campaigns, you set your ad group and keyword bids, and Microsoft Advertising automatically adjusts your bids in real time to increase your chances for a conversion. Your bid will go higher on searches that are more likely to convert and lower on searches less likely to convert (up or down, this change will be made after we apply any bid adjustments you have set). Over the long haul, though, we will try to make sure that your average CPC is not higher than your bid. With enhanced CPC for Audience campaigns, you choose audiences to target and define your bid (i.e., **Target and bid** or **Bid only**).
 
-  > [!NOTE]
-  > Enhanced CPC is available for:
-  >
-  > - Audience campaigns.
-  >
-  >   > [!NOTE]
-  >   > When using Enhanced CPC in Audience campaigns, you may see a suggested bid range based on advertisers with similar targeting. If your bid falls outside that range, a message appears below the bid field indicating that it may be uncompetitive and showing the typical successful range.
-  > - Search campaigns.
-  > - Shopping campaigns, [where available](hlp_BA_CONC_AboutProductAds.md).
+If you haven't optimized your campaign yet, enhanced CPC should reduce your cost per conversion and increase your total conversion count while respecting your current budget.
 
-  This is the best bid strategy to generate leads. With enhanced CPC for Search campaigns, you set your ad group and keyword bids, and Microsoft Advertising automatically adjusts your bids in real time to increase your chances for a conversion. Your bid will go higher on searches that are more likely to convert and lower on searches less likely to convert (up or down, this change will be made after we apply any bid adjustments you have set). Over the long haul, though, we will try to make sure that your average CPC is not higher than your bid. With enhanced CPC for Audience campaigns, you choose audiences to target and define your bid (i.e., **Target and bid** or **Bid only**).
+> [!NOTE]
+> For the best results, we strongly recommend using Enhanced CPC in conjunction with [conversion tracking](<hlp_BA_CONC_UETv2WhatIsCT.md>) (a UET tag and a conversion goal).
+>
+> Enhanced CPC will not break third-party bid management tools. Enhanced CPC will always use the bids set by your bid management tool as a starting point before applying any adjustment.
 
-  If you haven't optimized your campaign yet, enhanced CPC should reduce your cost per conversion and increase your total conversion count while respecting your current budget.
+<a id="MaximizeClicks"></a>**Maximize clicks**
 
-  > [!NOTE]
-  > - For the best results, we strongly recommend using Enhanced CPC in conjunction with [conversion tracking](hlp_BA_CONC_UETv2WhatIsCT.md) (a UET tag and a conversion goal).
-  > - Enhanced CPC will not break third-party bid management tools. Enhanced CPC will always use the bids set by your bid management tool as a starting point before applying any adjustment.
+> [!NOTE]
+> Maximize clicks is available only for Search ad and Microsoft Shopping campaigns.
 
-  <a id="maximize-clicks"></a>
+With maximize clicks, Microsoft Advertising automatically sets your bids in real time to get as many clicks as possible within your budget.
 
-- **Maximize clicks**
+You cannot change bids for keywords that are using maximize clicks. This means that automated rules and third-party bid management tools will **not** affect these keywords. With maximize clicks, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your maximize clicks automated bids.When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
 
-  > [!NOTE]
-  > Maximize clicks is available only for Search ad and Microsoft Shopping campaigns.
+**Tips for using maximize clicks with Microsoft Shopping campaigns**
 
-  With maximize clicks, Microsoft Advertising automatically sets your bids in real time to get as many clicks as possible within your budget.
+- Shopping campaigns that use maximize clicks should be kept at the highest priority.
 
-  Microsoft Advertising will always respect your overall budget limit; but if you want greater control over your bids while using maximize clicks, you can also set a maximum CPC (cost per click). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click. Maximum CPC campaigns do not support [bid landscape](hlp_ba_conc_bidlandscape.md) functionality.
+- Avoid creating overlapping product offers in multiple Shopping campaigns that use maximize clicks.
 
-  You cannot change bids for keywords that are using maximize clicks. This means that automated rules and third-party bid management tools will *not* affect these keywords. With maximize clicks, Microsoft Advertising will have full and final control over optimizing your bids. That said, any bid adjustments you have set (or that you set in the future) can be used to inform your maximize clicks automated bids.When using the auto bidding function, you can only set the bid on the campaign level. The auction bid for every keyword is calculated by the backend model in real-time.
+<a id="CPCV"></a>**Cost per completed view (CPCV)**
 
-  Tips for using maximize clicks with Microsoft Shopping campaigns
+> [!NOTE]
+> CPCV is only available for [Premium Streaming](<hlp_BA_CONC_AboutVideoAds.md>).
 
-  - Shopping campaigns that use maximize clicks should be kept at the highest priority.
-  - Avoid creating overlapping product offers in multiple Shopping campaigns that use maximize clicks.
+With CPCV, we optimize your bids based on the cost you want to pay per completed view of a ad. You set the amount you want to pay per completed view of your ad. Then, Microsoft Advertising automatically finds traffic based on your targeting to show ads to potential customers who are likely to view your ad to completion. Please note that CPCV is the only bid strategy available for Premium Streaming.
 
-  <a id="cost-per-completed-view-cpcv"></a>
+<a id="TargetImpressionShare"></a>**Target impression share**
 
-- **Cost per completed view (CPCV)**
+> [!NOTE]
+> Target impression share is only available for Search campaigns.
 
-  > [!NOTE]
-  > CPCV is only available for [Premium Streaming](hlp_BA_CONC_AboutVideoAds.md).
+With Target impression share, you set your budget, where you want ads to appear, and your target impression share. Then, Microsoft Advertising automatically sets your bids.
 
-  With CPCV, we optimize your bids based on the cost you want to pay per completed view of a ad. You set the amount you want to pay per completed view of your ad. Then, Microsoft Advertising automatically finds traffic based on your targeting to show ads to potential customers who are likely to view your ad to completion. Please note that CPCV is the only bid strategy available for Premium Streaming.
+Microsoft Advertising will always respect your overall budget limit, but if you want greater control over your bids while using target impression share, you can also set a maximum cost per click (CPC). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click.
 
-  <a id="target-impression-share"></a>
+<a id="ManualCPI"></a>**Manual CPI**
 
-- **Target impression share**
+> [!NOTE]
+> Manual CPI is only available for App Ads campaigns.
 
-  > [!NOTE]
-  > Target impression share is only available for Search campaigns.
+With the Manual CPI bid strategy, you set the maximum value of installs for your App Ads campaign. Microsoft Advertising will set your bids that are lower than your defined CPI value.
 
-  With Target impression share, you set your budget, where you want ads to appear, and your target impression share. Then, Microsoft Advertising automatically sets your bids.
+<a id="ManualCPM"></a>**Manual CPM**
 
-  Microsoft Advertising will always respect your overall budget limit, but if you want greater control over your bids while using target impression share, you can also set a maximum cost per click (CPC). This is an optional limit you can set to make sure that Microsoft Advertising never charges more than a certain amount for each individual click.
+> [!NOTE]
+> Manual CPM is only available for Audience campaigns. **Note**: When using Manual CPM in Audience campaigns, you may see a suggested bid range based on advertisers with similar targeting. If your bid falls outside that range, a message appears below the bid field indicating that it may be uncompetitive and showing the typical successful range.
 
-  <a id="manual-cpi"></a>
+This is the recommended bid strategy for advertisers who want to drive awareness and reach. With manual cost-per-thousand impressions (CPM), you set the actual cost you want to pay per 1,000 viewed impressions. A viewed impression for Display and Native ads is counted when more than 50% of the ad pixels are in the user's view and the ad is viewed for at least one second. A viewed impression for Online Video ads is counted when more than 50% of pixels are in the user's view and the video plays for at least two seconds.
 
-- **Manual CPI**
+This bid strategy allows advertisers to control their frequency limit. This limits how often a potential customer sees your ad. You can choose to limit how many times a customer sees your ad per hour, day, and week.
 
-  > [!NOTE]
-  > Manual CPI is only available for App Ads campaigns.
-
-  With the Manual CPI bid strategy, you set the maximum value of installs for your App Ads campaign. Microsoft Advertising will set your bids that are lower than your defined CPI value.
-
-  <a id="manual-cpm"></a>
-
-- **Manual CPM**
-
-  > [!NOTE]
-  > Manual CPM is only available for Audience campaigns.
-  >
-  > > [!NOTE]
-  > > When using Manual CPM in Audience campaigns, you may see a suggested bid range based on advertisers with similar targeting. If your bid falls outside that range, a message appears below the bid field indicating that it may be uncompetitive and showing the typical successful range.
-
-  This is the recommended bid strategy for advertisers who want to drive awareness and reach. With manual cost-per-thousand impressions (CPM), you set the actual cost you want to pay per 1,000 viewed impressions. A viewed impression for Display and Native ads is counted when more than 50% of the ad pixels are in the user's view and the ad is viewed for at least one second. A viewed impression for Online Video ads is counted when more than 50% of pixels are in the user's view and the video plays for at least two seconds.
-
-  This bid strategy allows advertisers to control their frequency limit. This limits how often a potential customer sees your ad. You can choose to limit how many times a customer sees your ad per hour, day, and week.
-
-  <a id="changes-to-bid-strategies-options"></a>
+<a id="BidStrategyChanges"></a>
 
 ## Changes to bid strategies options
 
-Starting on August 4, 2025, to set up Target CPA (cost per acquisition) and Target ROAS (return on ad spend), use [Maximize conversions](#maximize-conversions) with the Target CPA value and [Maximize conversion value](#maximize-conversion-value) with the Target ROAS value. Stand-alone Target CPA and Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
+Starting on August 4, 2025, to set up Target CPA (cost per acquisition) and Target ROAS (return on ad spend), use [Maximize conversions](<#MaximizeConversions>) with the Target CPA value and [Maximize conversion value](<#MaximizeConversionValue>) with the Target ROAS value. Stand-alone Target CPA and Target ROAS bid strategies can't be set up for newly created campaigns or for campaigns that aren't currently using them.
 
 Existing campaigns that use these bid strategies won't be impacted and will run as usual. Portfolio bid strategies won't be impacted, either.
 
@@ -273,14 +267,14 @@ Additionally, if you want to set a target CPA value for your Audience, Performan
 
 | Bid strategy | Do I set bids myself? | Can I use a third-party bid management tool? | Do I need conversion tracking? | Campaign type supported |
 | --- | --- | --- | --- | --- |
-| **Enhanced CPC** | ![Yes](media/Global_Icon_CheckMark.png) | ![Yes](media/Global_Icon_CheckMark.png) | ![No](media/Global_Icon_Xmark.png) | Audience, Search (including Vertical ads), Shopping |
-| **Manual CPM** | ![Yes](media/Global_Icon_CheckMark.png) | ![Yes](media/Global_Icon_CheckMark.png) | ![No](media/Global_Icon_Xmark.png) | Audience |
-| **Maximize Clicks** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | Search, Shopping |
-| **Maximize Conversions** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![Yes](media/Global_Icon_CheckMark.png) | Search, Audience |
-| **Maximize Conversion Value** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![Yes](media/Global_Icon_CheckMark.png) | Search, Shopping Search |
-| **Target CPA** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![Yes](media/Global_Icon_CheckMark.png) | Search, Audience |
-| **Target impression share** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | Search |
-| **Target ROAS** | ![No](media/Global_Icon_Xmark.png) | ![No](media/Global_Icon_Xmark.png) | ![Yes](media/Global_Icon_CheckMark.png) | Search, Shopping |
+| **Enhanced CPC** | ![Yes](<media/Global_Icon_CheckMark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | ![No](<media/Global_Icon_Xmark.png>) | Audience, Search (including Vertical ads), Shopping |
+| **Manual CPM** | ![Yes](<media/Global_Icon_CheckMark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | ![No](<media/Global_Icon_Xmark.png>) | Audience |
+| **Maximize Clicks** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | Search, Shopping |
+| **Maximize Conversions** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | Performance Max, Search, Audience |
+| **Maximize Conversion Value** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | Performance Max, Search, Shopping Search |
+| **Target CPA** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | Performance Max, Search, Audience |
+| **Target impression share** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | Search |
+| **Target ROAS** | ![No](<media/Global_Icon_Xmark.png>) | ![No](<media/Global_Icon_Xmark.png>) | ![Yes](<media/Global_Icon_CheckMark.png>) | Performance Max, Search, Shopping |
 
 ## Share a portfolio bid strategy with other campaigns
 
@@ -288,55 +282,78 @@ Portfolio bid strategy manages bidding across multiple campaigns that are all wo
 
 In a portfolio bid strategy, we automatically adjust your bids to balance under- and over-performing campaigns that share the same strategy, whether to maximize conversions, clicks, target impression share, or other performance goals. Portfolio bid strategies could be a great option for advertisers who want to make sure their entire budgets are spent efficiently.
 
-Learn more: [Portfolio bid strategies: Auto-bidding for performance goals](hlp_BA_CONC_BidStrategy_Portfolio.md)
+Learn more: [Portfolio bid strategies: Auto-bidding for performance goals](<hlp_BA_CONC_BidStrategy_Portfolio.md>)
 
 ## Set a campaign's bid strategy
 
 You can set the bid strategy at the campaign level. To change a campaign's bid strategy:
 
 1. From the navigation menu on the left, hover over **Campaigns** and select **Overview**.
-1. In the table, select the name of the campaign you want to edit.
-1. From the menu on the left, select **Settings**.
-1. Under **Bid strategy**, select the strategy you want to use.
-1. Select **Save**.
+
+2. In the table, select the name of the campaign you want to edit.
+
+3. From the menu on the left, select **Settings**.
+
+4. Under **Bid strategy**, select the strategy you want to use.
+
+5. Select **Save**.
 
 > [!NOTE]
-> - Your bids will start changing automatically within two hours of turning on a bid strategy. However, a bid strategy needs to run for up to two weeks to build up enough data to bid optimally. During the initial two weeks, changing your bid strategy setting, campaign budget, or conversion settingsâ€”or adding or removing ad groups or keywordsâ€”may cause this period to take longer.
-> - At the ad group level you cannot change the bid strategy; you can either use the bid strategy that is at the campaign level or set a manual bid.
+> Your bids will start changing automatically within two hours of turning on a bid strategy. However, a bid strategy needs to run for up to two weeks to build up enough data to bid optimally. During the initial two weeks, changing your bid strategy setting, campaign budget, or conversion settings—or adding or removing ad groups or keywords—may cause this period to take longer.
+>
+> At the ad group level you cannot change the bid strategy; you can either use the bid strategy that is at the campaign level or set a manual bid.
 
 ## Set a maximum CPC (cost per click)
 
 > [!IMPORTANT]
-> You can only set the maximum CPC on the campaign level.
+> Starting October 1, 2026, maximum CPC will be unavailable for new non-portfolio campaigns that use Target CPA, Target ROAS, Maximize conversions, Maximize conversion value, or Maximize clicks, regardless of account. Existing campaigns created before October 1, 2026, will retain their maximum CPC settings.
+>
+> To control campaign outcomes, we recommend using targets, budgets, [conversion value rules](<hlp_BA_CONC_UET_ConversionValueRules.md>), and [seasonality adjustments](<hlp_BA_CONC_SeasonalityAdjustments.md>), as appropriate.
 
-To set a maximum CPC, your campaign must use one of the follow bid strategy types: [Maximize conversions](#maximize-conversions), [Target CPA](#target-cpa), or [Target ROAS](#target-roas). If your campaign uses one of these bid strategies, follow these steps:
+**Set a maximum CPC for eligible campaigns and portfolios.**
 
-1. From the navigation menu on the left, hover over **Campaigns** and select **Settings** > **Settings**.
-1. In the table, select the name of the campaign you want to edit.
-1. In your campaign settings, under **Bid strategy**, select the checkbox next to **I want to set a maximum CPC**.
-1. Set the maximum CPC amount you want to apply.
-1. Select **Save**.
+1. From the navigation menu on the left, hover over **Campaigns** and select **Settings** \> **Settings**.
 
-<a id="best-practices-for-maximize-conversions-and-target-cpa"></a>
+2. In the table, select the name of the campaign you want to edit.
 
-## Best practices for maximize conversions and Target CPA
+3. In your campaign settings, under **Bid strategy**, select the checkbox next to **I want to set a maximum CPC**.
 
-- **Requirements**: In order to turn on maximize conversions or Target CPA, your campaign:
+4. Set the maximum CPC amount you want to apply.
 
-  - Must have [conversion tracking](hlp_BA_CONC_UETv2WhatIsCT.md) (either a UET tag + an active conversion goal, or offline conversions) set up. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
-- **How to make sure maximize conversions and Target CPA work optimally:** Maximize conversions and Target CPA need time to work. For best results, keep this timeline in mind:
+5. Select **Save**.
 
-  1. **Getting set up: 30 days** â€” We recommend having at least 30 conversions in the previous 30 days. When setting up Target CPA, we suggest basing your target on your actual CPA from the previous 30 days. For new campaigns, we suggest basing your target on your account's performance.
-  1. **Learning period: 1-2 weeks** â€” Our platform usually needs two weeks to acquaint itself with your campaign. Avoid changing budgets or conversion goals during this period, as this may cause the learning period to start over. We recommend *not* evaluating the bid strategy's performance based on these two weeks.  YT::https://www.youtube.com/embed/FpBrb0soCFk?si=1dETwPz88eIour6H::END 
-  1. **Run campaign: 2-4 weeks** â€” Let your campaign run for two to four weeks after the learning period (avoiding changing budgets or conversion goals, as this may cause the learning period to start over) and then start evaluating the bid strategy's performance. Keep your conversion goal window in mind while evaluating performance.
-  1. **Evaluate and adjust: Going forward** â€” Review the campaign's performance since the learning period is aggregate and make adjustments as needed. For Target CPA, we recommend keeping adjustments within 10-15%, up or down.
-- **Timing of conversions**: When conversions occur more than seven days after the associated clicks, it's harder for maximize conversions and Target CPA to make effective bids. If most of your conversions occur more than seven days after the associated clicks, we recommend not using maximize conversions or Target CPA.
-- **Offline conversions**: If you don't or can't upload offline conversions on a daily basis, we recommend not using maximize conversions or Target CPA. For best results, upload offline conversions within two days of the conversion.
+<a id="BestPractices"></a>
+
+## Best practices for Maximize Conversions (with Target CPA) and Maximize Conversion Value (with Target ROAS)
+
+- **Requirements**: In order to turn on a conversion-based bid strategy, your campaign:
+
+  - Must have [conversion tracking](<hlp_BA_CONC_UETv2WhatIsCT.md>) (either a UET tag + an active conversion goal, or offline conversions) set up. We recommend giving the bid strategy enough time to accumulate at least 30 conversions before evaluating its performance.
+
+- **How to make sure your conversion-based bid strategy works optimally:** Conversion-based bid strategies need time to work. For best results, keep this timeline in mind:
+
+  1. **Getting set up: 30 days** — We recommend having at least 30 conversions in the previous 30 days. When setting up a target CPA or ROAS, we suggest basing your target on your actual CPA or ROAS from the previous 30 days. For new campaigns, we suggest basing your target on your account's performance.
+
+  2. **Learning period: 1-2 weeks** — Our platform usually needs two weeks to acquaint itself with your campaign. Avoid changing budgets or conversion goals during this period, as this may cause the learning period to start over. We recommend **not** evaluating the bid strategy's performance based on these two weeks.
+
+     > [!VIDEO https://www.youtube.com/embed/FpBrb0soCFk?si=1dETwPz88eIour6H]
+
+  3. **Run campaign: 2-4 weeks** — Let your campaign run for two to four weeks after the learning period (avoiding changing budgets or conversion goals, as this may cause the learning period to start over) and then start evaluating the bid strategy's performance. Keep your conversion delay cycle in mind while evaluating performance using the [bid strategy report](<hlp_BA_CONC_BidStrategyReport.md>).
+
+  4. **Evaluate performance: Going forward** — Evaluate performance after accumulating sufficient conversions (ideally 30 conversions in 30 days), and wait 1-2 conversion cycles after major changes before evaluating again. Smaller samples create variance that can obscure true performance. Additionally, evaluate at the campaign or portfolio level (not at the ad group or keyword level), and judge performance by conversions and CPA or ROAS, not keyword-level CPCs.
+
+  5. **Make adjustments: Going forward** — Make adjustments as needed—targets can be changed at any time, and the system learns continuously. The changes that tend to drive volatility are major ones: creating a new campaign, switching your bid strategy, and adding or removing conversion goals.
+
+     Large target CPA increases or ROAS decreases open up new inventory, so you can expect some short-term volatility while the system calibrates. If you need to minimize the chances of potential volatility, you can make changes in 15% increments and review after one conversion cycle.
+
+- **Use outcome-based controls**: Keeping a maximum CPC set on your campaigns is not recommended. These settings override your own CPA or ROAS targets, which provides conflicting instructions to the system and can cause you to miss your overall desired outcomes, even when the cap is above average CPC. Rather than relying on CPC caps, manage performance through the controls most directly tied to outcomes: budgets, bid targets, and [conversion value rules](<hlp_BA_CONC_UET_ConversionValueRules.md>).
+
+- **If using offline conversions**: If you don't or can't upload offline conversions on a daily basis, we recommend not using a conversion-based bid strategy. For best results, upload offline conversions within two days of the conversion.
 
 > [!NOTE]
-> Want expert advice on your ads? [Schedule a no-cost session with a personal Microsoft Advertising consultant](https://go.microsoft.com/fwlink/?linkid=837456)
+> Want expert advice on your ads? [Schedule a no-cost session with a personal Microsoft Advertising consultant](<https://go.microsoft.com/fwlink/?LinkId=837456>)
 
-<a id="auto-bidding-strategy-delivery-statuses"></a>
+<a id="StrategyStatuses"></a>
 
 ## Auto-bidding strategy delivery statuses
 
@@ -344,34 +361,38 @@ There are two auto-bidding strategy statuses that may appear in the **Delivery**
 
 - **Limited by auto-bidding target**
 
-  This status means that your campaign could gain additional opportunities by adjusting the target for [Target ROAS](#target-roas) and [Target CPA](#target-cpa) bid strategies. For Target ROAS, this status means that we recommend you lower the target. For Target CPA, this status means that we recommend you increase the target. This will adjust your acceptable target range so that we can find new opportunities that align with your performance goals.
+  This status means that your campaign could gain additional opportunities by adjusting the target for [Target ROAS](<#TargetROAS>) and [Target CPA](<#TargetCPA>) bid strategies. For Target ROAS, this status means that we recommend you lower the target. For Target CPA, this status means that we recommend you increase the target. This will adjust your acceptable target range so that we can find new opportunities that align with your performance goals.
+
 - **Performance limited by budget**
 
   This status means that your campaign's performance is limited by the budget you've set and so it isn't performing as well as it could if you increased the budget. We suggest that you apply our recommended campaign budget by following these steps: From the navigation menu on the left, select **Campaigns**. In the **Delivery** column of the campaigns grid, hover over your auto-bidding status for the appropriate campaign and select **Apply the recommended Campaign budget**.
 
-<a id="frequently-asked-questions-about-auto-bidding-strategy-statuses"></a>
+<a id="FAQ"></a>
 
 ## Frequently asked questions about auto-bidding strategy statuses
 
-- **If my campaign's auto-bidding status says â€œLimited by auto-bidding target," does this indicate that there's something wrong with my campaign's optimization?**
+**If my campaign's auto-bidding status says “Limited by auto-bidding target," does this indicate that there's something wrong with my campaign's optimization?**
 
-  No, this status does not indicate that anything is wrong with your campaign's optimization. The purpose of this status is simply to inform advertisers that we have high confidence in the campaign's ability to gain additional opportunities by adjusting the target for [Target ROAS](#target-roas) and [Target CPA](#target-cpa) bid strategies. For Target ROAS, this status means that we recommend you lower the target. For Target CPA, this status means that we recommend you increase the target. It does not indicate any issues with the campaign optimization.
+No, this status does not indicate that anything is wrong with your campaign's optimization. The purpose of this status is simply to inform advertisers that we have high confidence in the campaign's ability to gain additional opportunities by adjusting the target for [Target ROAS](<#TargetROAS>) and [Target CPA](<#TargetCPA>) bid strategies. For Target ROAS, this status means that we recommend you lower the target. For Target CPA, this status means that we recommend you increase the target. It does not indicate any issues with the campaign optimization.
 
-- **My campaign is meeting/exceeding the Target CPA or Target ROAS. Why do I still see the â€œLimited by auto-bidding targetâ€ status?**
+**My campaign is meeting/exceeding the Target CPA or Target ROAS. Why do I still see the “Limited by auto-bidding target” status?**
 
-  Even if your campaign is meeting or exceeding its target, it can still benefit by adjusting the target to gain additional opportunities. For Target ROAS, we recommend you lower the target. For Target CPA, we recommend you increase the target. This will adjust your acceptable target range so that we can find new opportunities that align with your performance goals for cost per acquisition and return on ad spend.
+Even if your campaign is meeting or exceeding its target, it can still benefit by adjusting the target to gain additional opportunities. For Target ROAS, we recommend you lower the target. For Target CPA, we recommend you increase the target. This will adjust your acceptable target range so that we can find new opportunities that align with your performance goals for cost per acquisition and return on ad spend.
 
-- **I have adjusted my campaign's target based on Microsoft Advertising's recommendation for the â€œLimited by auto-bidding targetâ€ status (i.e., increasing the target for Target CPA and lowering the target for Target ROAS). Why do I still see the â€œLimited by auto-bidding targetâ€ status?**
+**I have adjusted my campaign's target based on Microsoft Advertising's recommendation for the “Limited by auto-bidding target” status (i.e., increasing the target for Target CPA and lowering the target for Target ROAS). Why do I still see the “Limited by auto-bidding target” status?**
 
-  You may still see this status for two reasons:
+You may still see this status for two reasons:
 
-  - Not enough time has passed since changing the target. In which case, the status will be updated the next day.
-  - If more than a day has passed and you see the same status, it's because we still see additional opportunities that can be gained by further adjusting the target (i.e., increasing the target for Target CPA and lowering the target for Target ROAS).
+- Not enough time has passed since changing the target. In which case, the status will be updated the next day.
 
-- **Is it required/highly recommended to adjust the target (i.e., increasing the target for Target CPA and lowering the target for Target ROAS) every time I see the â€œLimited by auto-bidding targetâ€ status for my campaign?**
+- If more than a day has passed and you see the same status, it's because we still see additional opportunities that can be gained by further adjusting the target (i.e., increasing the target for Target CPA and lowering the target for Target ROAS).
 
-  Changing or updating the target is based on your discretion and specific business goals. With this status, we recommend that you adjust the target based on our high confidence in the campaign's ability to gain additional opportunities. However, we don't recommend frequent target changes unless they are aligned with the advertiser's business goals.
+**Is it required/highly recommended to adjust the target (i.e., increasing the target for Target CPA and lowering the target for Target ROAS) every time I see the “Limited by auto-bidding target” status for my campaign?**
+
+Changing or updating the target is based on your discretion and specific business goals. With this status, we recommend that you adjust the target based on our high confidence in the campaign's ability to gain additional opportunities. However, we don't recommend frequent target changes unless they are aligned with the advertiser's business goals.
 
 ## Related videos
 
-- [Embrace the power of Microsoft Advertising AI](https://www.youtube.com/watch?v=KGwXlSMyrGk)
+> [!VIDEO https://www.youtube.com/embed/KGwXlSMyrGk?si=-niRjrqj2RsyeuOT]
+
+Embrace the power of Microsoft Advertising AI

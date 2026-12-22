@@ -1,12 +1,13 @@
-﻿---
-title: Set up UET Tags Using Squarespace
-description: If you built your website on Squarespace, read this article to learn how to set up UET tags on it.
-ms.date: 5/30/2026
-ms.service: msa-help
-ms.subservice: msa-conversions-uet
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
+---
+title: "Set up UET tags using Squarespace"
+ms.topic: "article"
+ms.service: "msa-help"
+ms.subservice: "msa-conversions-uet"
+source_topic: "hlp_BA_PROC_UET_WebPlatform_SquareSpace"
+description: "If you built your website on Squarespace, read this article to learn how to set up UET tags on it."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -16,19 +17,18 @@ If you created and manage your website with Squarespace, you can add and manage 
 
 ## Implementing UET using Squarespace
 
-Before completing the following steps at Squarespace, copy your Microsoft Advertising Universal Event Tracking (UET) tag ID. Select **Conversion Tracking** > **UET tags** and copy the tag ID.
+Before completing the following steps at Squarespace, copy your Microsoft Advertising Universal Event Tracking (UET) tag ID. Select **Conversion Tracking** \> **UET tags** and copy the tag ID.
 
-1. Sign in to your Squarespace account and select the webage you would like to track conversions for.
+1. Sign in to your Squarespace account and select the webage you would like to track conversions for. ![Dashboard in Squarespace](<media/BA_Conc_UET_SquareSpace_Dashboard.PNG>)
 
-   :::image type="content" source="media/BA_Conc_UET_SquareSpace_Dashboard.png" alt-text="Dashboard in Squarespace.":::
-1. Install the UET tag.
+2. Install the UET tag.
 
    1. Select **Settings**.
-   1. Select **Advanced**.
-   1. Select **Code Injection**.
 
-      :::image type="content" source="media/BA_Conc_UET_SquareSpace_CodeInjection.png" alt-text="Select Settings, select Advanced, select Code injection.":::
-   1. Paste the UET tag in the **HEADER** section.
+   2. Select **Advanced**.
 
-      :::image type="content" source="media/BA_Conc_UET_SquareSpace_Header.png" alt-text="Paste the UET tag in the HEADER section.":::
-   1. Select **Save**.
+   3. Select **Code Injection**. ![Select Settings, select Advanced, select Code injection.](<media/BA_Conc_UET_SquareSpace_CodeInjection.PNG>)
+
+   4. Paste the UET tag in the **HEADER** section. ![Paste the UET tag in the HEADER section.](<media/BA_Conc_UET_SquareSpace_Header.PNG>)
+
+   5. Select **Save**.

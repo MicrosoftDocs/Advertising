@@ -1,22 +1,25 @@
-﻿---
-title: Where can I find information about the Conversions API (CAPI)?
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn about resources for the Conversions API (CAPI).
+---
+title: "Where can I find information about the Conversions API (CAPI)?"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_AboutCAPI"
+description: "Learn about resources for the Conversions API (CAPI)."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Where can I find information about the Conversions API (CAPI)?
 
 > [!NOTE]
-> Not everyone has this feature yet. If you don't, don't worryâ€”it's coming soon!
->
+> Not everyone has this feature yet. If you don't, don't worry—it's coming soon!
+
+<!-- -->
+
 > [!IMPORTANT]
-> For more information, see the [CAPI guide.](../bingads-13/guides/uet-conversion-api-integration).
+> For more information, see the [CAPI guide.](<https://go.microsoft.com/fwlink/?LinkId=2352581>).
 
 The Microsoft Advertising Conversions API (CAPI) enables advertisers to send conversion and engagement events directly from their servers using Universal Event Tracking (UET). By moving conversion tracking server-side, CAPI helps ensure more reliable measurement when browser restrictions, privacy controls, or ad blockers limit client-side tracking. It supports key business actions such as purchases, subscriptions, and custom goals, improving attribution accuracy and campaign optimization across web and app environments.
 

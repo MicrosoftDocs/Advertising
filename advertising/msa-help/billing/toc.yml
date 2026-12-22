@@ -1,0 +1,549 @@
+items:
+  - name: "Billing and payments"
+    href: index.md
+  - name: "Agency management"
+    items:
+    - name: "About Account map"
+      href: ../hlp_BA_CONC_AccountMap.md
+    - name: "How to have an agency manage your Microsoft Advertising account"
+      href: ../hlp_BA_CONC_AboutAgencyClientProcess.md
+    - name: "Managing your clients as an agency on Microsoft Advertising"
+      href: ../hlp_BA_PROC_AgencyEnable.md
+  - name: "Basic billing tasks"
+    items:
+    - name: "How do I switch my payment settings?"
+      href: ../hlp_BA_PROC_SwitchPaymentSettingV2.md
+    - name: "Pay your account balance"
+      href: ../hlp_BA_PROC_MakePayment.md
+    - name: "Add funds to a prepay account"
+      href: ../hlp_BA_PROC_AddFunds.md
+    - name: "Deleting a payment method"
+      href: ../hlp_BA_PROC_DeleteCard.md
+    - name: "Add a backup payment method"
+      href: ../hlp_BA_PROC_AddBackupPM.md
+    - name: "How to change payment methods and bill-to customer"
+      href: ../hlp_BA_PROC_Account_AssociateCCard.md
+  - name: "Billing documents"
+    items:
+    - name: "Get billing alerts"
+      href: ../hlp_BA_PROC_BillingEmails.md
+    - name: "Settings Per SAP ID (enhanced)"
+      href: ../hlp_BA_CONC_BillingSettingsEnhanced.md
+    - name: "Combine similar bills into a single invoice (Enhanced consolidated billing)"
+      href: ../hlp_BA_PROC_ConsolidatedBilling.md
+    - name: "Download and print a billing statement or invoice"
+      href: ../hlp_BA_PROC_ViewBillingPg.md
+  - name: "Coupons and promotions"
+    items:
+    - name: "About ads for social impact"
+      href: ../hlp_BA_CONC_AboutAdsforSocialImpact.md
+    - name: "Existing customer coupon offer details"
+      href: ../hlp_BA_CONC_AboutPBCDetails.md
+    - name: "Microsoft Advertising promotional offers (coupons)"
+      href: ../hlp_BA_CONC_AboutPromoOffers.md
+    - name: "New customer coupon offer details"
+      href: ../hlp_BA_CONC_NewCustomerAboutPBCDetails.md
+  - name: "Microsoft Invest"
+    items:
+    - name: "Microsoft Advertising Contract Cut-over FAQ"
+      href: ../hlp_BA_CONC_Billing_InvestFAQ.md
+  - name: "Payment and billing issues"
+    items:
+    - name: "About credits, refunds, and adjustments"
+      href: ../hlp_BA_CONC_CreditsRefunds.md
+    - name: "How do I fix a declined payment?"
+      href: ../hlp_BA_CONC_PaymentDeclined.md
+    - name: "Update your credit card expiration date"
+      href: ../hlp_BA_PROC_AlertCardExpire.md
+    - name: "Critical alert: No payment method has been added"
+      href: ../hlp_BA_PROC_AlertNoPI.md
+    - name: "Why is my account on hold?"
+      href: ../hlp_BA_PROC_AlertAcctHold.md
+    - name: "I'm having trouble adding a credit card or debit card"
+      href: ../hlp_BA_CONC_TshootCreditCards.md
+    - name: "Payment processing"
+      href: ../hlp_BA_CONC_PaymentProcessing.md
+  - name: "Tax and VAT"
+    items:
+    - name: "Why we need your business location (and maybe VAT information)"
+      href: ../hlp_BA_CONC_EuropaFAQ.md
+    - name: "Tax or VAT information"
+      href: ../hlp_BA_CONC_TaxVATInfo.md
+  - name: "What you pay with"
+    items:
+    - name: "Paying with Boleto Bancário"
+      href: ../hlp_BA_PROC_Boleto.md
+    - name: "Paying with SEPA Direct Debit"
+      href: ../hlp_BA_PROC_SEPA.md
+    - name: "Using PayPal to pay your charges"
+      href: ../hlp_BA_CONC_PayPal.md
+    - name: "Paying by bank transfer"
+      href: ../hlp_BA_PROC_PayByCheck.md
+      items:
+      - name: "Russia"
+        href: ../payment-methods/russia.md
+    - name: "How do I create and edit an insertion order?"
+      href: ../hlp_BA_CONC_EIO.md
+    - name: "Paying by credit and debit card"
+      href: ../hlp_BA_PROC_AddBilling.md
+    - name: "The Payment Methods page"
+      href: ../hlp_BA_CONC_AvailablePaymentMethods.md
+    - name: "Choosing a payment method for Microsoft Advertising"
+      href: ../hlp_BA_CONC_PaymentMethodsV2.md
+      items:
+      - name: "Afghanistan"
+        href: ../payment-methods/afghanistan.md
+      - name: "Albania"
+        href: ../payment-methods/albania.md
+      - name: "Algeria"
+        href: ../payment-methods/algeria.md
+      - name: "American Samoa"
+        href: ../payment-methods/american-samoa.md
+      - name: "Andorra"
+        href: ../payment-methods/andorra.md
+      - name: "Angola"
+        href: ../payment-methods/angola.md
+      - name: "Anguilla"
+        href: ../payment-methods/anguilla.md
+      - name: "Antarctica"
+        href: ../payment-methods/antarctica.md
+      - name: "Antigua and Barbuda"
+        href: ../payment-methods/antigua-and-barbuda.md
+      - name: "Argentina"
+        href: ../payment-methods/argentina.md
+      - name: "Armenia"
+        href: ../payment-methods/armenia.md
+      - name: "Aruba"
+        href: ../payment-methods/aruba.md
+      - name: "Australia"
+        href: ../payment-methods/australia.md
+      - name: "Austria"
+        href: ../payment-methods/austria.md
+      - name: "Azerbaijan"
+        href: ../payment-methods/azerbaijan.md
+      - name: "Bahamas"
+        href: ../payment-methods/bahamas.md
+      - name: "Bahrain"
+        href: ../payment-methods/bahrain.md
+      - name: "Bangladesh"
+        href: ../payment-methods/bangladesh.md
+      - name: "Barbados"
+        href: ../payment-methods/barbados.md
+      - name: "Belarus"
+        href: ../payment-methods/belarus.md
+      - name: "Belgium"
+        href: ../payment-methods/belgium.md
+      - name: "Belize"
+        href: ../payment-methods/belize.md
+      - name: "Benin"
+        href: ../payment-methods/benin.md
+      - name: "Bermuda"
+        href: ../payment-methods/bermuda.md
+      - name: "Bhutan"
+        href: ../payment-methods/bhutan.md
+      - name: "Bolivia"
+        href: ../payment-methods/bolivia.md
+      - name: "Bonaire, Curaçao, Saba, Sint Eustatius, Sint Maarten"
+        href: ../payment-methods/bonaire-curacao-saba-sint-eustatius-sint-maarten.md
+      - name: "Bosnia and Herzegovina"
+        href: ../payment-methods/bosnia-and-herzegovina.md
+      - name: "Botswana"
+        href: ../payment-methods/botswana.md
+      - name: "Brazil"
+        href: ../payment-methods/brazil.md
+      - name: "British Virgin Islands"
+        href: ../payment-methods/british-virgin-islands.md
+      - name: "Brunei"
+        href: ../payment-methods/brunei.md
+      - name: "Bulgaria"
+        href: ../payment-methods/bulgaria.md
+      - name: "Burkina Faso"
+        href: ../payment-methods/burkina-faso.md
+      - name: "Burundi"
+        href: ../payment-methods/burundi.md
+      - name: "Cabo Verde"
+        href: ../payment-methods/cabo-verde.md
+      - name: "Cambodia"
+        href: ../payment-methods/cambodia.md
+      - name: "Cameroon"
+        href: ../payment-methods/cameroon.md
+      - name: "Canada"
+        href: ../payment-methods/canada.md
+      - name: "Cayman Islands"
+        href: ../payment-methods/cayman-islands.md
+      - name: "Central African Republic"
+        href: ../payment-methods/central-african-republic.md
+      - name: "Chad"
+        href: ../payment-methods/chad.md
+      - name: "Chile"
+        href: ../payment-methods/chile.md
+      - name: "China"
+        href: ../payment-methods/china.md
+      - name: "Christmas Island"
+        href: ../payment-methods/christmas-island.md
+      - name: "Cocos (Keeling) Islands"
+        href: ../payment-methods/cocos-keeling-islands.md
+      - name: "Colombia"
+        href: ../payment-methods/colombia.md
+      - name: "Comoros"
+        href: ../payment-methods/comoros.md
+      - name: "Congo (DRC)"
+        href: ../payment-methods/congo-drc.md
+      - name: "Cook Islands"
+        href: ../payment-methods/cook-islands.md
+      - name: "Costa Rica"
+        href: ../payment-methods/costa-rica.md
+      - name: "Croatia"
+        href: ../payment-methods/croatia.md
+      - name: "Cyprus"
+        href: ../payment-methods/cyprus.md
+      - name: "Czech Republic"
+        href: ../payment-methods/czech-republic.md
+      - name: "Côte d'Ivoire"
+        href: ../payment-methods/cote-d-ivoire.md
+      - name: "Denmark"
+        href: ../payment-methods/denmark.md
+      - name: "Djibouti"
+        href: ../payment-methods/djibouti.md
+      - name: "Dominica"
+        href: ../payment-methods/dominica.md
+      - name: "Dominican Republic"
+        href: ../payment-methods/dominican-republic.md
+      - name: "Ecuador"
+        href: ../payment-methods/ecuador.md
+      - name: "Egypt"
+        href: ../payment-methods/egypt.md
+      - name: "El Salvador"
+        href: ../payment-methods/el-salvador.md
+      - name: "Equatorial Guinea"
+        href: ../payment-methods/equatorial-guinea.md
+      - name: "Eritrea"
+        href: ../payment-methods/eritrea.md
+      - name: "Estonia"
+        href: ../payment-methods/estonia.md
+      - name: "Ethiopia"
+        href: ../payment-methods/ethiopia.md
+      - name: "Faroe Islands"
+        href: ../payment-methods/faroe-islands.md
+      - name: "Fiji Islands"
+        href: ../payment-methods/fiji-islands.md
+      - name: "Finland"
+        href: ../payment-methods/finland.md
+      - name: "France"
+        href: ../payment-methods/france.md
+      - name: "French Guiana"
+        href: ../payment-methods/french-guiana.md
+      - name: "French Polynesia"
+        href: ../payment-methods/french-polynesia.md
+      - name: "Gabon"
+        href: ../payment-methods/gabon.md
+      - name: "Gambia"
+        href: ../payment-methods/gambia.md
+      - name: "Georgia"
+        href: ../payment-methods/georgia.md
+      - name: "Germany"
+        href: ../payment-methods/germany.md
+      - name: "Ghana"
+        href: ../payment-methods/ghana.md
+      - name: "Gibraltar"
+        href: ../payment-methods/gibraltar.md
+      - name: "Greece"
+        href: ../payment-methods/greece.md
+      - name: "Greenland"
+        href: ../payment-methods/greenland.md
+      - name: "Grenada"
+        href: ../payment-methods/grenada.md
+      - name: "Guadeloupe"
+        href: ../payment-methods/guadeloupe.md
+      - name: "Guam"
+        href: ../payment-methods/guam.md
+      - name: "Guatemala"
+        href: ../payment-methods/guatemala.md
+      - name: "Guinea"
+        href: ../payment-methods/guinea.md
+      - name: "Guinea-Bissau"
+        href: ../payment-methods/guinea-bissau.md
+      - name: "Guyana"
+        href: ../payment-methods/guyana.md
+      - name: "Haiti"
+        href: ../payment-methods/haiti.md
+      - name: "Honduras"
+        href: ../payment-methods/honduras.md
+      - name: "Hong Kong SAR"
+        href: ../payment-methods/hong-kong-sar.md
+      - name: "Hungary"
+        href: ../payment-methods/hungary.md
+      - name: "Iceland"
+        href: ../payment-methods/iceland.md
+      - name: "India"
+        href: ../payment-methods/india.md
+      - name: "Indonesia"
+        href: ../payment-methods/indonesia.md
+      - name: "Iraq"
+        href: ../payment-methods/iraq.md
+      - name: "Ireland"
+        href: ../payment-methods/ireland.md
+      - name: "Israel"
+        href: ../payment-methods/israel.md
+      - name: "Italy"
+        href: ../payment-methods/italy.md
+      - name: "Jamaica"
+        href: ../payment-methods/jamaica.md
+      - name: "Japan"
+        href: ../payment-methods/japan.md
+      - name: "Jordan"
+        href: ../payment-methods/jordan.md
+      - name: "Kazakhstan"
+        href: ../payment-methods/kazakhstan.md
+      - name: "Kenya"
+        href: ../payment-methods/kenya.md
+      - name: "Kiribati"
+        href: ../payment-methods/kiribati.md
+      - name: "Korea"
+        href: ../payment-methods/korea.md
+      - name: "Kuwait"
+        href: ../payment-methods/kuwait.md
+      - name: "Kyrgyzstan"
+        href: ../payment-methods/kyrgyzstan.md
+      - name: "Laos"
+        href: ../payment-methods/laos.md
+      - name: "Latvia"
+        href: ../payment-methods/latvia.md
+      - name: "Lebanon"
+        href: ../payment-methods/lebanon.md
+      - name: "Lesotho"
+        href: ../payment-methods/lesotho.md
+      - name: "Liberia"
+        href: ../payment-methods/liberia.md
+      - name: "Libya"
+        href: ../payment-methods/libya.md
+      - name: "Liechtenstein"
+        href: ../payment-methods/liechtenstein.md
+      - name: "Lithuania"
+        href: ../payment-methods/lithuania.md
+      - name: "Luxembourg"
+        href: ../payment-methods/luxembourg.md
+      - name: "Macao SAR"
+        href: ../payment-methods/macao-sar.md
+      - name: "Madagascar"
+        href: ../payment-methods/madagascar.md
+      - name: "Malawi"
+        href: ../payment-methods/malawi.md
+      - name: "Malaysia"
+        href: ../payment-methods/malaysia.md
+      - name: "Maldives"
+        href: ../payment-methods/maldives.md
+      - name: "Mali"
+        href: ../payment-methods/mali.md
+      - name: "Malta"
+        href: ../payment-methods/malta.md
+      - name: "Marshall Islands"
+        href: ../payment-methods/marshall-islands.md
+      - name: "Martinique"
+        href: ../payment-methods/martinique.md
+      - name: "Mauritania"
+        href: ../payment-methods/mauritania.md
+      - name: "Mauritius"
+        href: ../payment-methods/mauritius.md
+      - name: "Mayotte"
+        href: ../payment-methods/mayotte.md
+      - name: "Mexico"
+        href: ../payment-methods/mexico.md
+      - name: "Micronesia"
+        href: ../payment-methods/micronesia.md
+      - name: "Moldova"
+        href: ../payment-methods/moldova.md
+      - name: "Monaco"
+        href: ../payment-methods/monaco.md
+      - name: "Mongolia"
+        href: ../payment-methods/mongolia.md
+      - name: "Montenegro"
+        href: ../payment-methods/montenegro.md
+      - name: "Montserrat"
+        href: ../payment-methods/montserrat.md
+      - name: "Morocco"
+        href: ../payment-methods/morocco.md
+      - name: "Mozambique"
+        href: ../payment-methods/mozambique.md
+      - name: "Myanmar"
+        href: ../payment-methods/myanmar.md
+      - name: "Namibia"
+        href: ../payment-methods/namibia.md
+      - name: "Nauru"
+        href: ../payment-methods/nauru.md
+      - name: "Nepal"
+        href: ../payment-methods/nepal.md
+      - name: "Netherlands"
+        href: ../payment-methods/netherlands.md
+      - name: "New Caledonia"
+        href: ../payment-methods/new-caledonia.md
+      - name: "New Zealand"
+        href: ../payment-methods/new-zealand.md
+      - name: "Nicaragua"
+        href: ../payment-methods/nicaragua.md
+      - name: "Niger"
+        href: ../payment-methods/niger.md
+      - name: "Nigeria"
+        href: ../payment-methods/nigeria.md
+      - name: "Niue"
+        href: ../payment-methods/niue.md
+      - name: "Norfolk Island"
+        href: ../payment-methods/norfolk-island.md
+      - name: "North Macedonia"
+        href: ../payment-methods/north-macedonia.md
+      - name: "Northern Mariana Islands"
+        href: ../payment-methods/northern-mariana-islands.md
+      - name: "Norway"
+        href: ../payment-methods/norway.md
+      - name: "Oman"
+        href: ../payment-methods/oman.md
+      - name: "Pakistan"
+        href: ../payment-methods/pakistan.md
+      - name: "Palau"
+        href: ../payment-methods/palau.md
+      - name: "Palestinian Authority"
+        href: ../payment-methods/palestinian-authority.md
+      - name: "Panama"
+        href: ../payment-methods/panama.md
+      - name: "Papua New Guinea"
+        href: ../payment-methods/papua-new-guinea.md
+      - name: "Paraguay"
+        href: ../payment-methods/paraguay.md
+      - name: "Peru"
+        href: ../payment-methods/peru.md
+      - name: "Philippines"
+        href: ../payment-methods/philippines.md
+      - name: "Pitcairn Island"
+        href: ../payment-methods/pitcairn-island.md
+      - name: "Poland"
+        href: ../payment-methods/poland.md
+      - name: "Portugal"
+        href: ../payment-methods/portugal.md
+      - name: "Puerto Rico"
+        href: ../payment-methods/puerto-rico.md
+      - name: "Qatar"
+        href: ../payment-methods/qatar.md
+      - name: "Romania"
+        href: ../payment-methods/romania.md
+      - name: "Rwanda"
+        href: ../payment-methods/rwanda.md
+      - name: "Réunion"
+        href: ../payment-methods/reunion.md
+      - name: "Saint Helena, Ascension and Tristan da Cunha"
+        href: ../payment-methods/saint-helena-ascension-and-tristan-da-cunha.md
+      - name: "Saint Kitts and Nevis"
+        href: ../payment-methods/saint-kitts-and-nevis.md
+      - name: "Saint Lucia"
+        href: ../payment-methods/saint-lucia.md
+      - name: "Sainte Pierre and Miquelon"
+        href: ../payment-methods/sainte-pierre-and-miquelon.md
+      - name: "Samoa"
+        href: ../payment-methods/samoa.md
+      - name: "San Marino"
+        href: ../payment-methods/san-marino.md
+      - name: "Saudi Arabia"
+        href: ../payment-methods/saudi-arabia.md
+      - name: "Senegal"
+        href: ../payment-methods/senegal.md
+      - name: "Serbia"
+        href: ../payment-methods/serbia.md
+      - name: "Seychelles"
+        href: ../payment-methods/seychelles.md
+      - name: "Sierra Leone"
+        href: ../payment-methods/sierra-leone.md
+      - name: "Singapore"
+        href: ../payment-methods/singapore.md
+      - name: "Slovakia"
+        href: ../payment-methods/slovakia.md
+      - name: "Slovenia"
+        href: ../payment-methods/slovenia.md
+      - name: "Solomon Islands"
+        href: ../payment-methods/solomon-islands.md
+      - name: "Somalia"
+        href: ../payment-methods/somalia.md
+      - name: "South Africa"
+        href: ../payment-methods/south-africa.md
+      - name: "Spain"
+        href: ../payment-methods/spain.md
+      - name: "Sri Lanka"
+        href: ../payment-methods/sri-lanka.md
+      - name: "Suriname"
+        href: ../payment-methods/suriname.md
+      - name: "Swaziland"
+        href: ../payment-methods/swaziland.md
+      - name: "Sweden"
+        href: ../payment-methods/sweden.md
+      - name: "Switzerland"
+        href: ../payment-methods/switzerland.md
+      - name: "São Tomé and Príncipe"
+        href: ../payment-methods/sao-tome-and-principe.md
+      - name: "Tajikistan"
+        href: ../payment-methods/tajikistan.md
+      - name: "Tanzania"
+        href: ../payment-methods/tanzania.md
+      - name: "Thailand"
+        href: ../payment-methods/thailand.md
+      - name: "Timor-Leste"
+        href: ../payment-methods/timor-leste.md
+      - name: "Togo"
+        href: ../payment-methods/togo.md
+      - name: "Tokelau"
+        href: ../payment-methods/tokelau.md
+      - name: "Tonga"
+        href: ../payment-methods/tonga.md
+      - name: "Trinidad and Tobago"
+        href: ../payment-methods/trinidad-and-tobago.md
+      - name: "Tunisia"
+        href: ../payment-methods/tunisia.md
+      - name: "Turkey"
+        href: ../payment-methods/turkey.md
+      - name: "Turkmenistan"
+        href: ../payment-methods/turkmenistan.md
+      - name: "Turks and Caicos Islands"
+        href: ../payment-methods/turks-and-caicos-islands.md
+      - name: "Tuvalu"
+        href: ../payment-methods/tuvalu.md
+      - name: "Uganda"
+        href: ../payment-methods/uganda.md
+      - name: "Ukraine"
+        href: ../payment-methods/ukraine.md
+      - name: "United Arab Emirates"
+        href: ../payment-methods/united-arab-emirates.md
+      - name: "United Kingdom"
+        href: ../payment-methods/united-kingdom.md
+      - name: "United States"
+        href: ../payment-methods/united-states.md
+      - name: "Uruguay"
+        href: ../payment-methods/uruguay.md
+      - name: "US Virgin Islands"
+        href: ../payment-methods/us-virgin-islands.md
+      - name: "Uzbekistan"
+        href: ../payment-methods/uzbekistan.md
+      - name: "Vanuatu"
+        href: ../payment-methods/vanuatu.md
+      - name: "Vatican City"
+        href: ../payment-methods/vatican-city.md
+      - name: "Venezuela"
+        href: ../payment-methods/venezuela.md
+      - name: "Vietnam"
+        href: ../payment-methods/vietnam.md
+      - name: "Wallis and Futuna"
+        href: ../payment-methods/wallis-and-futuna.md
+      - name: "Yemen"
+        href: ../payment-methods/yemen.md
+      - name: "Zambia"
+        href: ../payment-methods/zambia.md
+      - name: "Zimbabwe"
+        href: ../payment-methods/zimbabwe.md
+  - name: "When you pay"
+    items:
+    - name: "What is auto-recharge and how does it work?"
+      href: ../hlp_BA_PROC_AutoRecharge.md
+    - name: "What is billing threshold and how does it work?"
+      href: ../hlp_BA_CONC_BillingThreshold.md
+    - name: "Apply for monthly invoice billing"
+      href: ../hlp_BA_PROC_MonthlyInvoiceApply.md
+    - name: "What you need to know about monthly invoice billing"
+      href: ../hlp_BA_CONC_MonthlyInvoiceBilling.md
+    - name: "What are my billing options? Pay now or pay later"
+      href: ../hlp_BA_CONC_HowBillingWorks.md

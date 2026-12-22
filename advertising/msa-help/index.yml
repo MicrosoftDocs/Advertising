@@ -1,0 +1,121 @@
+### YamlMime:Hub
+
+title: Microsoft Advertising Platform documentation
+summary: Find help setting up your account, creating and running campaigns, measuring results, and paying for your ads.
+brand: m365
+
+metadata:
+  title: Microsoft Advertising Platform documentation
+  description: Find help setting up your account, creating and running campaigns, measuring results, and paying for your ads.
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/21/2026
+  ai-usage: ai-generated
+
+conceptualContent:
+  items:
+    - title: Get started
+      links:
+        - url: hlp_BA_PROC_CreateAcctSelfServe.md
+          itemType: get-started
+          text: Create an account
+        - url: hlp_BA_PROC_Create1stAd.md
+          itemType: get-started
+          text: Create your first campaign
+        - url: hlp_BA_PROC_ImportCampaign.md
+          itemType: how-to-guide
+          text: Import from Google Ads
+        - url: hlp_BA_CONC_PaymentMethodsV2.md
+          itemType: how-to-guide
+          text: Set up billing
+    - title: Manage keywords and bids
+      links:
+        - url: hlp_BA_CONC_AboutKW.md
+          itemType: concept
+          text: Choose keywords and match types
+        - url: hlp_BA_CONC_AboutNegativeKeywords.md
+          itemType: how-to-guide
+          text: Add negative keywords
+        - url: hlp_BA_CONC_AboutAdvancedBidding.md
+          itemType: concept
+          text: Choose a bid strategy
+    - title: Reach new audiences
+      links:
+        - url: hlp_BA_PROC_CreatePmax.md
+          itemType: how-to-guide
+          text: Create a Performance Max campaign
+        - url: hlp_BA_PROC_CreateAudienceCampaign.md
+          itemType: how-to-guide
+          text: Create an Audience campaign
+        - url: manage-ads/index.md
+          itemType: overview
+          text: Explore campaign types and targeting
+    - title: Keep your ads running
+      links:
+        - url: hlp_BA_CONC_AdsNotShowing.md
+          itemType: how-to-guide
+          text: Check whether your ads are live
+        - url: manage-ads/index.md#fix-ad-approval-issues
+          itemType: how-to-guide
+          text: Fix ad approval issues
+        - url: hlp_BA_CONC_AboutAcctStatus.md
+          itemType: concept
+          text: Resolve an out-of-budget status
+    - title: Track and improve results
+      links:
+        - url: hlp_BA_CONC_UET_Setup_Master.md
+          itemType: get-started
+          text: Set up Universal Event Tracking (UET)
+        - url: hlp_BA_PROC_UETv2CreateGoal.md
+          itemType: how-to-guide
+          text: Create a conversion goal
+        - url: hlp_BA_CONC_AboutQualityScore.md
+          itemType: concept
+          text: Understand your quality score
+    - title: Browse help by area
+      links:
+        - url: setup/index.md
+          itemType: overview
+          text: Setup and basics
+        - url: manage-ads/index.md
+          itemType: overview
+          text: Manage ads
+        - url: measure-results/index.md
+          itemType: overview
+          text: Measure results
+        - url: billing/index.md
+          itemType: overview
+          text: Billing and payments
+    - title: Learn your way
+      links:
+        - url: https://learninglab.about.ads.microsoft.com/
+          itemType: learn
+          text: Learning Lab
+        - url: https://learninglab.about.ads.microsoft.com/
+          itemType: learn
+          text: Get certified
+        - url: https://about.ads.microsoft.com/en/resources
+          itemType: reference
+          text: Microsoft Advertising resources
+        - url: https://learn.microsoft.com/advertising/
+          itemType: reference
+          text: Automate with scripts and APIs
+    - title: Support and reference
+      links:
+        - url: https://about.ads.microsoft.com/en/resources/support
+          itemType: reference
+          text: Contact Microsoft Advertising Support
+        - url: policies/index.md
+          itemType: reference
+          text: Policies and agreements
+        - url: https://about.ads.microsoft.com/en/blog
+          itemType: whats-new
+          text: Microsoft Advertising blog
+        - url: reference/glossary.md
+          itemType: reference
+          text: Advertising glossary
+        - url: reference/index.md
+          itemType: reference
+          text: Additional help

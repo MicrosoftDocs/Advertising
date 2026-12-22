@@ -1,0 +1,297 @@
+items:
+  - name: "Setup and basics"
+    href: index.md
+  - name: "Account basics"
+    items:
+    - name: "About the Ad Library"
+      href: ../hlp_BA_CONC_AboutAdLibrary.md
+    - name: "Account access troubleshooting"
+      href: ../hlp_BA_CONC_AccountAccess.md
+    - name: "About language options in Microsoft Advertising"
+      href: ../hlp_BA_CONC_AboutLanguageOptions.md
+    - name: "Managing your addresses"
+      href: ../hlp_BA_PROC_ManagingAddresses.md
+    - name: "Choosing your account currency"
+      href: ../hlp_BA_CONC_Currency.md
+    - name: "Stay on top of your notifications"
+      href: ../hlp_BA_CONC_Notifications.md
+    - name: "Get the big picture from the Accounts summary page"
+      href: ../hlp_BA_CONC_AccountsSummary.md
+    - name: "Monitor all accounts from the Manager account overview"
+      href: ../hlp_BA_CONC_MgrAcctOverview.md
+    - name: "Why is my account pending?"
+      href: ../hlp_BA_CONC_PendingAccount.md
+    - name: "Account errors"
+      href: ../hlp_BA_CONC_AccountErrors.md
+    - name: "How should I organize my accounts and campaigns?"
+      href: ../hlp_BA_CONC_AboutAccts.md
+  - name: "Account security"
+    items:
+    - name: "Best practices to help protect your Microsoft Advertising account"
+      href: ../hlp_BA_CONC_SecurityBestPractices.md
+  - name: "Account tasks"
+    items:
+    - name: "How do I delete my account?"
+      href: ../hlp_BA_CONC_AcctDeletion.md
+    - name: "If an account is deactivated or deleted"
+      href: ../hlp_BA_PROC_DeleteAcct.md
+    - name: "Change my password or user name"
+      href: ../hlp_BA_PROC_ChangePassword.md
+    - name: "Change contact information"
+      href: ../hlp_BA_PROC_EditMySettings.md
+    - name: "Setting email preferences"
+      href: ../hlp_BA_PROC_EmailNotifications.md
+    - name: "Create additional accounts"
+      href: ../hlp_BA_PROC_CreateAcctSelfServe.md
+  - name: "Explore Microsoft Advertising"
+    items:
+    - name: "Using keyboard shortcuts"
+      href: ../hlp_BA_PROC_KeyboardShortcuts.md
+    - name: "Understanding the Microsoft Advertising navigation experience"
+      href: ../hlp_BA_CONC_NavigationRefresh.md
+    - name: "What's new in Microsoft Advertising?"
+      href: ../hlp_BA_CONC_WhatsNew.md
+    - name: "Microsoft Advertising features"
+      href: ../hlp_BA_CONC_NewAd_BingAdsFeatures.md
+    - name: "Learn how Microsoft Advertising works"
+      href: ../hlp_BA_CONC_NewAd_HowBingAdsWorks.md
+  - name: "Find out if your ad is running"
+    items:
+    - name: "How do I disable ad-blocking extensions?"
+      href: ../hlp_BA_PROC_DisableAdBlock.md
+    - name: "Understand your ad group status"
+      href: ../hlp_BA_CONC_NewAd_UnderstandingAdGroupStatus.md
+    - name: "How do I preview my ad in Bing search results?"
+      href: ../hlp_BA_PROC_UsingAdPreviewTool.md
+    - name: "Why can't I find my ad?"
+      href: ../hlp_BA_CONC_WhereIsAd.md
+    - name: "Are my ads live?"
+      href: ../hlp_BA_CONC_pitfalls.md
+  - name: "Getting started"
+    items:
+    - name: "Free coaching to help you get started"
+      href: ../hlp_BA_CONC_AboutQuickLaunch.md
+    - name: "Setting up your billing"
+      href: ../hlp_BA_CONC_NewAd_SetUpBilling.md
+    - name: "Understand your billing options"
+      href: ../hlp_BA_CONC_NewAd_HowBillingWorks.md
+    - name: "What is \"ad position\"?"
+      href: ../hlp_BA_CONC_WhatIsAdPosition.md
+    - name: "Where your ads will appear with Microsoft Advertising"
+      href: ../hlp_BA_CONC_NewAd_WhereWillMyAdsAppear.md
+    - name: "Ad types that you can create with Microsoft Advertising"
+      href: ../hlp_BA_CONC_AdOptions.md
+    - name: "Use vertical-based Product ads to showcase dynamic product and service feeds"
+      href: ../hlp_BA_CONC_VerticalBasedProductAds.md
+  - name: "Import campaigns"
+    items:
+    - name: "Edit your scheduled imports and review import history and results"
+      href: ../hlp_BA_CONC_ImportScheduleHistory.md
+    - name: "Import data using a file"
+      href: ../hlp_BA_PROC_AboutCreatingAnImportFile.md
+    - name: "What gets imported from Pinterest Ads"
+      href: ../hlp_BA_CONC_Import_PI_WhatInfo.md
+    - name: "Import campaigns directly from Pinterest Ads"
+      href: ../hlp_BA_PROC_Import_PI_Campaign.md
+    - name: "Bulk import preference"
+      href: ../hlp_BA_CONC_ImportBulkPref.md
+    - name: "Import campaigns directly from Meta Ads"
+      href: ../hlp_BA_PROC_Import_FB_Campaign.md
+    - name: "What gets imported from Meta Ads"
+      href: ../hlp_BA_CONC_Import_FB_WhatInfo.md
+    - name: "Import campaigns directly from Google Ads"
+      href: ../hlp_BA_PROC_ImportCampaign.md
+    - name: "What gets imported from Google Ads"
+      href: ../hlp_BA_CONC_ImportWhatInfo.md
+    - name: "Import Shopping campaigns from Google Ads"
+      href: ../hlp_BA_CONC_MapMMCStoreToGoogleMCStore.md
+  - name: "Improve your campaign"
+    items:
+    - name: "About automatic Cash back promotions"
+      href: ../hlp_BA_CONC_CashBackPromos.md
+    - name: "About performance insights"
+      href: ../hlp_BA_CONC_PerformanceInsights.md
+    - name: "About search insights"
+      href: ../hlp_BA_CONC_SearchInsights.md
+    - name: "Copy and paste campaigns, ad groups, ads, and keywords"
+      href: ../hlp_BA_PROC_CopyPaste.md
+    - name: "Ad group base domain requirements: One display domain per ad group"
+      href: ../hlp_BA_CONC_OneDisplayDomainPerAdGroup.md
+    - name: "About improving ad relevance"
+      href: ../hlp_BA_CONC_AboutIncreasingAdRelevance.md
+    - name: "Monitor your account with the Overview tab"
+      href: ../hlp_BA_CONC_Overview_Tab.md
+    - name: "Add your keywords"
+      href: ../hlp_BA_CONC_NewAd_AddYourKeywords.md
+    - name: "About the campaign diagnostics tile"
+      href: ../hlp_BA_CONC_Campaign_DiagnosticTiles.md
+    - name: "Create a new ad group"
+      href: ../hlp_BA_CONC_NewAd_CreateANewAdGroup.md
+    - name: "Set your campaign budget and bid amounts"
+      href: ../hlp_BA_CONC_NewAd_SetCampaignBudgetAndBidAmounts.md
+  - name: "Microsoft Audience ads"
+    items:
+    - name: "Best practices for Audience ad images"
+      href: ../hlp_BA_CONC_ImagesForAudienceAds.md
+    - name: "Forecast campaign results with the Audience planner"
+      href: ../hlp_BA_CONC_Audiences_NetworkPlanner.md
+    - name: "What are Audience campaigns?"
+      href: ../hlp_BA_CONC_NativeAds.md
+    - name: "About content targeting"
+      href: ../hlp_BA_CONC_ContentTargeting.md
+  - name: "Other topics"
+    items:
+    - name: "New campaign creation experience goal selections"
+      href: ../hlp_BA_CONC_Redesign.md
+  - name: "Set up a new campaign"
+    items:
+    - name: "Create a Performance Max campaign"
+      href: ../hlp_BA_PROC_CreatePmax.md
+    - name: "About Performance Max campaigns"
+      href: ../hlp_BA_PROC_AboutPmax.md
+    - name: "Pause, enable, or delete your campaigns"
+      href: ../hlp_BA_PROC_PauseEnableCampaign.md
+    - name: "Using IndexNow to enhance ad performance"
+      href: ../hlp_BA_CONC_IndexNow.md
+    - name: "About Dynamic Search ads"
+      href: ../hlp_BA_CONC_DynamicSearchAds.md
+    - name: "About Dynamic Search ads page feeds"
+      href: ../hlp_BA_CONC_DynamicSearchAds_PageFeeds.md
+    - name: "How do I create a Search campaign?"
+      href: ../hlp_BA_PROC_Create1stAd.md
+    - name: "Getting ad campaigns up and running in Microsoft Advertising"
+      href: ../hlp_BA_CONC_adcenter_flow.md
+    - name: "About AI Max for Search campaigns"
+      href: ../hlp_BA_CONC_AboutAIMax.md
+    - name: "About brand lists"
+      href: ../hlp_BA_CONC_BrandLists.md
+    - name: "About LinkedIn campaigns"
+      href: ../hlp_BA_CONC_LinkedInCampaigns.md
+    - name: "About Performance Max page feeds"
+      href: ../hlp_BA_PROC_PageFeedsPMAX.md
+    - name: "Best practices for Performance Max campaigns"
+      href: ../hlp_BA_PROC_PmaxBestPractices.md
+    - name: "Create a Mobile App campaign"
+      href: ../hlp_BA_CONC_MobileCampaigns.md
+    - name: "Disclaimer in ads"
+      href: ../hlp_BA_CONC_DisclaimerInAds.md
+    - name: "FAQ: AI Max Text customization setting migration"
+      href: ../hlp_BA_CONC_AIMaxTextCustomizationMigrationFAQ.md
+    - name: "How do I create an Audience campaign?"
+      href: ../hlp_BA_PROC_CreateAudienceCampaign.md
+    - name: "Make bulk changes to your campaigns and ad groups within Microsoft Advertising"
+      href: ../hlp_BA_CONC_BulkManage.md
+  - name: "Set up ads"
+    items:
+    - name: "Connect Microsoft Advertising to HubSpot"
+      href: ../hlp_BA_PROC_ConnectHubSpot.md
+    - name: "App Install ads: Drive app downloads"
+      href: ../hlp_BA_CONC_AppInstallAds.md
+    - name: "Send your customers to a specific landing page"
+      href: ../hlp_BA_PROC_ChangeLandingPage.md
+    - name: "About IF functions"
+      href: ../hlp_BA_CONC_IFfunction.md
+    - name: "About Responsive Search ads"
+      href: ../hlp_BA_CONC_ResponsiveSearchAds.md
+    - name: "Best practices for creating effective Responsive Search ads"
+      href: ../hlp_BA_CONC_RSA_BestPractices.md
+    - name: "Multimedia ads"
+      href: ../hlp_BA_CONC_MMA_Search.md
+    - name: "Show a countdown to an event in your ad"
+      href: ../hlp_BA_CONC_Countdown.md
+    - name: "How to create or edit expanded text ads"
+      href: ../hlp_BA_PROC_CreateEXTA.md
+    - name: "What makes an effective ad?"
+      href: ../hlp_BA_CONC_AboutWritingEffectiveAds.md
+    - name: "About Ad strength"
+      href: ../hlp_BA_CONC_AdStrength.md
+    - name: "About Ads Studio"
+      href: ../hlp_BA_CONC_AdStudio.md
+    - name: "About Display ads"
+      href: ../hlp_BA_CONC_DisplayAds.md
+    - name: "About Online Video ads"
+      href: ../hlp_BA_CONC_AboutVideoAds.md
+    - name: "About Premium Streaming campaigns"
+      href: ../hlp_BA_CONC_AboutPremiumStreamingCampaigns.md
+    - name: "Asset guidelines and accepted file types"
+      href: ../hlp_BA_CONC_AssetGuidelines.md
+    - name: "Connecting to third-party measurement partners"
+      href: ../hlp_BA_CONC_ConnectingThirdParty.md
+    - name: "Disclaimer in ads"
+      href: ../hlp_BA_CONC_Feeds_DisclaimerInAds.md
+    - name: "FAQ: Expanded text ads"
+      href: ../hlp_BA_CONC_EXTA_FAQ.md
+    - name: "How do I create Native ads?"
+      href: ../hlp_BA_PROC_CreateNative.md
+    - name: "Use Asset library to manage all your creative assets"
+      href: ../hlp_BA_CONC_AssetLibrary.md
+  - name: "Set up Smart Pages"
+    items:
+    - name: "Get to know your Smart Pages custom domains"
+      href: ../hlp_BA_CONC_SmartPagesCustomDomains.md
+    - name: "How to book appointments through your Smart Page"
+      href: ../hlp_BA_CONC_SmartPagesBooking.md
+    - name: "Best practices for optimizing your Smart Page"
+      href: ../hlp_BA_CONC_SmartPageOptimization.md
+    - name: "Edit your Smart Page"
+      href: ../hlp_BA_CONC_SmartPageEdit.md
+    - name: "Build a free business website with Smart Pages"
+      href: ../hlp_BA_CONC_SmartPages.md
+  - name: "Share access"
+    items:
+    - name: "Choosing between a hierarchy or multi-user access"
+      href: ../hlp_BA_CONC_HierarchiesVersusMU.md
+    - name: "Hierarchies in Microsoft Advertising"
+      href: ../hlp_BA_CONC_Hierarchies.md
+    - name: "Managing your user name to access multiple accounts"
+      href: ../hlp_BA_CONC_UserNamePermissions.md
+    - name: "Linking to an existing account"
+      href: ../hlp_BA_CONC_MultiAccount.md
+    - name: "How do I access Microsoft Advertising as an invited user?"
+      href: ../hlp_BA_PROC_InviteNewUser.md
+    - name: "How do I give someone access to my Microsoft Advertising account?"
+      href: ../hlp_BA_CONC_SSUserRoles.md
+  - name: "Show ads on Bing and other search sites"
+    items:
+    - name: "Microsoft Advertising in Bing Smart Search"
+      href: ../hlp_BA_CONC_AboutSearchCharmAds.md
+    - name: "What is the Microsoft Advertising Network?"
+      href: ../hlp_BA_CONC_AboutAdvertisingNetwork.md
+    - name: "What are Search ads?"
+      href: ../hlp_BA_CONC_SearchNetContentNet.md
+    - name: "Ad distribution settings"
+      href: ../hlp_BA_CONC_AboutAdDistributionHidden.md
+    - name: "How to prevent your ads from showing to certain people"
+      href: ../hlp_BA_PROC_AddExclusions.md
+    - name: "Get my ad to the top of the search results page"
+      href: ../hlp_BA_CONC_ImproveAdPosition.md
+    - name: "About content suitability"
+      href: ../hlp_BA_CONC_BrandSafety.md
+    - name: "About the Ad preview hub"
+      href: ../hlp_BA_CONC_AdPreviewHub.md
+    - name: "About website control lists"
+      href: ../hlp_BA_CONC_WebExclusionsTargetedWebsites.md
+  - name: "Show ads to specific locations and languages"
+    items:
+    - name: "Inline location targeting recommendations"
+      href: ../hlp_BA_CONC_SettingsGrid_LocationTargetingRecommendations.md
+    - name: "How to target customers"
+      href: ../hlp_BA_PROC_TargetingAgeGender.md
+    - name: "How can I get my ads in front of my customers?"
+      href: ../hlp_BA_CONC_Targeting.md
+    - name: "How does ad language and location targeting affect who can see my ads?"
+      href: ../hlp_BA_CONC_LocTargetAndLang.md
+    - name: "Market availability for Microsoft Advertising and its features"
+      href: ../hlp_BA_CONC_Countries.md
+  - name: "Sign In"
+    items:
+    - name: "Create a Microsoft Advertising account and campaign"
+      href: ../hlp_BA_CONC_PMAXlite_CreateAcct.md
+  - name: "Sign in"
+    items:
+    - name: "Microsoft Advertising system requirements"
+      href: ../hlp_BA_CONC_SystemReqs.md
+    - name: "I forgot my user name or password"
+      href: ../hlp_BA_PROC_ForgotPassword.md
+    - name: "Sign in to Microsoft Advertising"
+      href: ../hlp_BA_PROC_UseWLIDv2.md

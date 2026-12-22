@@ -1,29 +1,33 @@
-﻿---
-title: What are audience campaigns?
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Learn about audience campaigns, a way to place custom-designed ads in high-quality web properties.
+---
+title: "What are Audience campaigns?"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_NativeAds"
+description: "Learn about Audience campaigns, a way to place custom-designed ads in high-quality web properties."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
-# What are audience campaigns?
+# What are Audience campaigns?
 
 > [!NOTE]
-> This feature is available in [all Microsoft Advertising markets](hlp_BA_CONC_Countries.md).
+> This feature is available in [all Microsoft Advertising markets](<hlp_BA_CONC_Countries.md>).
 
-Audience ad types include [Display](#display-ads), [Native](#native-ads), and [Online Video ads](#online-video-ads). Each ad type offers engaging formats to help you reach your ideal audience in placements across the webâ€”all powered by Microsoft AI. Audience ads are visually rich and integrate naturally into page content. They are designed to be highly relevant for potential customers, including those who have demonstrated purchase intent and those who are ready to buy.
+Audience ad types include [Display](<#Display>), [Native](<#Native>), and [Online Video ads](<#OnlineVideo>). Each ad type offers engaging formats to help you reach your ideal audience in placements across the web—all powered by Microsoft AI. Audience ads are visually rich and integrate naturally into page content. They are designed to be highly relevant for potential customers, including those who have demonstrated purchase intent and those who are ready to buy.
 
 Audience ads on Outlook.com and other Microsoft sites are integrated into the user experience of the webpage where they are displayed. When a potential customer clicks an ad, it takes them directly to the advertiser's website. It's common for mobile views to only display a portion of the ad content followed by an ellipsis (...) to indicate that there's more text. This format is designed to make the ad blend naturally into the webpage's content while still providing a pathway to the full landing page after clicking the ad.
 
-## The benefits of using audience ads
+## The benefits of using Audience ads
 
-- Create engaging and visually appealing ads from our diverse formats, including [Display](#display-ads), [Native](#native-ads), and [Online Video ads](#online-video-ads).
+- Create engaging and visually appealing ads from our diverse formats, including [Display](<#Display>), [Native](<#Native>), and [Online Video ads](<#OnlineVideo>).
+
 - Reach a wide audience across Microsoft sites, including MSN, Microsoft Start, Microsoft Edge, Outlook.com, and publisher partners based on our unique knowledge about your potential customers. These placements are brand-safe, and we partner with Integral Ad Science-certified brand safety protection to ensure it.
-- Take advantage of unique targeting options with [LinkedIn audiences](hlp_BA_CONC_LinkedInTargeting.md), [in-market audiences](hlp_BA_CONC_Audiences_InMarketAudience.md), [impression-based remarketing](hlp_BA_CONC_Audiences_ImpressionRemarketing.md), and [ad placement targeting](hlp_BA_CONC_AboutAdDistributionHidden.md).
+
+- Take advantage of unique targeting options with [LinkedIn audiences](<hlp_BA_CONC_LinkedInTargeting.md>), [in-market audiences](<hlp_BA_CONC_Audiences_InMarketAudience.md>), [impression-based remarketing](<hlp_BA_CONC_Audiences_ImpressionRemarketing.md>), and [ad placement targeting](<hlp_BA_CONC_AboutAdDistributionHidden.md>).
+
 - Optimize performance to meet awareness, leads, and conversion goals. We leverage our data about potential customers to help ensure that you meet your advertising goals.
 
 ## How does audience marketing work?
@@ -32,59 +36,66 @@ While search engine marketing is focused on showing the best ad for a search que
 
 Microsoft AI learns about individual consumers, including: 1) Their content preferences, 2) what products and services they're searching for, 3) what they've read on the web, 4) what they've purchased, and 5) LinkedIn profile data, among other variables. Then, our AI matches individuals with Audience ads that are personalized for them, so advertisers can reach an audience that's ready to take action.
 
-:::image type="content" source="media/BA_CONC_NativeAds_Audience.png" alt-text="Sample native ads.":::
+![Sample native ads](<media/BA_CONC_NativeAds_Audience.png>)
 
 ## Creating Audience ads
 
-There are three types of Audience ads: [Display](#display-ads), [Native](#native-ads), and [Online Video ads](#online-video-ads). You can also create ads by providing a [feed](#creating-audience-ads-with-feeds) or [importing campaigns](#creating-audience-ads-by-importing-campaigns).
+There are three types of Audience ads: [Display](<#Display>), [Native](<#Native>), and [Online Video ads](<#OnlineVideo>). You can also create ads by providing a [feed](<#Feed>) or [importing campaigns](<#Import>).
 
-To create an Audience campaign with multiple ad types, see [How do I create an Audience campaign?](hlp_BA_PROC_CreateAudienceCampaign.md)
+To create an Audience campaign with multiple ad types, see [How do I create an Audience campaign?](<hlp_BA_PROC_CreateAudienceCampaign.md>)
 
-<a id="display-ads"></a>
+<a id="Display"></a>**Display ads**
 
-- **Display ads**
+Display ads are designed to showcase your brand with eye-catching, customized image ads. These ads offer a variety of cross-device display placements for you to choose from, including banner, billboard, and half-page. To learn more about creating Display ads, see [About Display ads](<hlp_BA_CONC_DisplayAds.md>).
 
-  Display ads are designed to showcase your brand with eye-catching, customized image ads. These ads offer a variety of cross-device display placements for you to choose from, including banner, billboard, and half-page. To learn more about creating Display ads, see [About Display ads](hlp_BA_CONC_DisplayAds.md).
+<a id="Native"></a>**Native ads**
 
-  <a id="native-ads"></a>
+With Native ads, you can use creative assets such as images, logos, and videos to grab people's attention and drive clicks and conversions.
 
-- **Native ads**
+For more information about best practices for adding images to your Native ads, see [Best practices for Audience ad images](<hlp_BA_CONC_ImagesForAudienceAds.md>). To create Native ads, see [How do I create Native ads?](<hlp_BA_PROC_CreateNative.md>) Here's an example of what Native ads with images could look like:
 
-  With Native ads, you can use creative assets such as images, logos, and videos to grab people's attention and drive clicks and conversions.
+![Sample image-based Audience ad](<media/BA_Conc_ImageBasedAds.png>)
 
-  For more information about best practices for adding images to your Native ads, see [Best practices for Audience ad images](hlp_BA_CONC_ImagesForAudienceAds.md). To create Native ads, see [How do I create Native ads?](hlp_BA_PROC_CreateNative.md) Here's an example of what Native ads with images could look like:
+<a id="OnlineVideo"></a>**Online Video ads**
 
-  :::image type="content" source="media/BA_Conc_ImageBasedAds.png" alt-text="Sample image-based Audience ad.":::
+Video ads are designed to capture your audience's attention and showcase your brand, boost visibility, and expand your video ad reach. You can reach your target audience while they're streaming media. For more information about creating Online Video ads, see [About Online Video ads](<hlp_BA_CONC_AboutVideoAds.md>).
 
-  <a id="online-video-ads"></a>
+Here's an example of what your Online Video ads could look like:
 
-- **Online Video ads**
+![Sample online Video ad](<media/BA_CONC_NativeAds_Video.png>) <br />
+<br />
+<a id="Feed"></a>**Creating Audience ads with feeds**
 
-  Video ads are designed to capture your audience's attention and showcase your brand, boost visibility, and expand your video ad reach. You can reach your target audience while they're streaming media. For more information about creating Online Video ads, see [About Online Video ads](hlp_BA_CONC_AboutVideoAds.md).
+You can use [dynamic remarketing lists](<hlp_BA_CONC_Audiences_ProductAudience.md>) to remarket to potential customers based on the specific products they have looked at, considered, or already purchased on your website. You can promote ads to those potential customers using the same product IDs from your catalog feed file. Here's an example of what a feed-based Audience ad could look like:
 
-  Here's an example of what your Online Video ads could look like:
+![Sample feed-based audienece ad](<media/BA_Conc_FeedBasedProductAds.png>)
 
-  :::image type="content" source="media/BA_CONC_NativeAds_Video.png" alt-text="Sample online Video ad.":::
+<a id="Import"></a>**Creating Audience ads by importing campaigns**
 
-  <a id="creating-audience-ads-with-feeds"></a>
-
-- **Creating Audience ads with feeds**
-
-  You can use [dynamic remarketing lists](hlp_BA_CONC_Audiences_ProductAudience.md) to remarket to potential customers based on the specific products they have looked at, considered, or already purchased on your website. You can promote ads to those potential customers using the same product IDs from your catalog feed file. Here's an example of what a feed-based Audience ad could look like:
-
-  :::image type="content" source="media/BA_Conc_FeedBasedProductAds.png" alt-text="Sample feed-based audienece ad.":::
-
-  <a id="creating-audience-ads-by-importing-campaigns"></a>
-
-- **Creating Audience ads by importing campaigns**
-
-  If you advertise on different platforms like Google Ads, Meta Ads, and Pinterest Ads, you can leverage those campaigns to create Audience ads by importing them. To learn more about importing campaigns, see [Import campaigns directly from Google Ads](hlp_BA_PROC_ImportCampaign.md), [Import campaigns directly from Meta Ads](hlp_BA_PROC_Import_FB_Campaign.md), and [Import campaigns directly from Pinterest Ads](hlp_BA_PROC_Import_PI_Campaign.md).
+If you advertise on different platforms like Google Ads, Meta Ads, and Pinterest Ads, you can leverage those campaigns to create Audience ads by importing them. To learn more about importing campaigns, see [Import campaigns directly from Google Ads](<hlp_BA_PROC_ImportCampaign.md>), [Import campaigns directly from Meta Ads](<hlp_BA_PROC_Import_FB_Campaign.md>), and [Import campaigns directly from Pinterest Ads](<hlp_BA_PROC_Import_PI_Campaign.md>).
 
 ## Related videos
 
-- [Embrace the power of Microsoft Advertising AI](https://www.youtube.com/watch?v=KGwXlSMyrGk)
-- [Which ad type is right for me?](https://www.youtube.com/watch?v=Egn71qDLEeQ)
-- [Which campaign type is right for me?](https://www.youtube.com/watch?v=cCM5BUpSJ38)
-- [How to enhance your copywriting](https://www.youtube.com/watch?v=FaN9qjOAxU4)
-- [How to create beautiful images](https://www.youtube.com/watch?v=qvXdXjDbzqM)
-- [How to customize an images background](https://www.youtube.com/watch?v=hu5FGb9zK-A)
+> [!VIDEO https://www.youtube.com/embed/KGwXlSMyrGk?si=-niRjrqj2RsyeuOT]
+
+Embrace the power of Microsoft Advertising AI
+
+> [!VIDEO https://www.youtube.com/embed/Egn71qDLEeQ?si=Uh2aMqOHfanCM6YN]
+
+Which ad type is right for me?
+
+> [!VIDEO https://www.youtube.com/embed/cCM5BUpSJ38?si=JSTdKFuYeETSbTuL]
+
+Which campaign type is right for me?
+
+> [!VIDEO https://www.youtube.com/embed/FaN9qjOAxU4?si=zFZI3I4PunoT_41V]
+
+How to enhance your copywriting
+
+> [!VIDEO https://www.youtube.com/embed/qvXdXjDbzqM?si=g5Tk4bmadCvxjlxy]
+
+How to create beautiful images
+
+> [!VIDEO https://www.youtube.com/embed/hu5FGb9zK-A?si=xYFLCa0NWwuvXCbz]
+
+How to customize an images background

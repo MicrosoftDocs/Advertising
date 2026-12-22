@@ -1,9 +1,9 @@
-| Payment method | Postpay threshold | Prepay | Monthly invoice |
+| Payment Method | Postpay threshold | Prepay | Monthly invoice |
 | --- | --- | --- | --- |
-| Credit card | Not accepted | Not accepted | Not accepted |
-| Prepaid credit card | Not accepted | Not accepted | Not accepted |
-| Debit card | Not accepted | Not accepted | Not accepted |
-| Bank transfer | Not accepted | Not accepted | Accepted |
-| PayPal | Not accepted | Not accepted | Not accepted |
-| SEPA direct debit | Not accepted | Not accepted | Not accepted |
-| Brazilian Boleto Bancário | Not accepted | Not accepted | Not accepted |
+| **Credit card\*** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |
+| **Prepaid credit card\*** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |
+| **Debit card\*** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |
+| **Bank transfer** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Accepted](<../../media/Global_Icon_CheckMark.png>) |
+| **PayPal** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |
+| **SEPA direct debit** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |
+| **Brazilian Boleto Bancário** | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) | ![Not accepted](<../../media/Global_Icon_Xmark.png>) |

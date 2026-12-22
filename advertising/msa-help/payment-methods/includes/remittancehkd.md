@@ -1,14 +1,16 @@
-## Payment information
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
 
-To process your payment, include your **8-digit Microsoft Advertising account number** and the word "Prepay" (if funding a prepay account) in your bank transfer's payment details. If we do not receive your account number, **your payment will be returned**.
+- Your 8-digit Microsoft Advertising account number
+
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
 
 **Bank transfer information:**
-| Field | Value |
+
+| Column 1 | Column 2 |
 | --- | --- |
-| Bank name | Bank of America |
-| Bank address | 901 Main St., 7th Floor, Dallas, TX 75202 |
-| Account name | Microsoft Online, Inc. |
-| Account number | 3751736507 |
-| ABA number | 026009593 (wire transfer) / 111000012 (ACH payments) |
-| SWIFT code | BOFAUS3N |
-| What to expect | Up to 5 business days after transfer completes |
+| **Bank name** | Bank of America |
+| **Bank address** | 901 Main St., 7th Floor<br />Dallas, TX 75202 |
+| **Wire transfers** | Account name: Microsoft Online, Inc.<br />Account number: 3751736507<br />ABA number: 026009593 (wire transfer)/111000012 (ACH payments)<br />SWIFT code: BOFAUS3N |
+| **What to expect** | It can take up to 5 business days after the wire transfer is complete for the funds to appear in your Microsoft Advertising account. |

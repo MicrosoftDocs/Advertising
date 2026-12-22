@@ -1,13 +1,16 @@
-## Payment information
+In order for Microsoft Advertising to process your payment, you must include the following information in your bank transfer's payment details:
 
-To process your payment, include your **8-digit Microsoft Advertising account number** and the word "Prepay" (if funding a prepay account) in your bank transfer's payment details. If we do not receive your account number, **your payment will be returned**.
+- Your 8-digit Microsoft Advertising account number
+
+- The word "Prepay" if you are funding a prepay account
+
+If we do not receive your account number, **your payment will be returned**.
 
 **Bank transfer information:**
-| Field | Value |
+
+| Column 1 | Column 2 |
 | --- | --- |
-| Bank name | Citibank N.A. Singapore |
-| Bank address | 8 Marina View, #16-01, Asia Square Tower 1, Singapore 108960 |
-| Account name | Microsoft Ireland Operations Ltd. |
-| Account number | 855378019 |
-| SWIFT code | CITISGSG |
-| What to expect | Up to 5 business days after transfer completes |
+| **Bank name** | Citibank N.A. Singapore |
+| **Bank address** | 8 Marina View, #16-01<br />Asia Square Tower 1<br />Singapore 108960 |
+| **Bank transfers** | Account name: Microsoft Ireland Operations Limited<br />Account number: 855378019<br />SWIFT code: CITISGSG |
+| **What to expect** | It can take up to 5 business days after the wire transfer is complete for the funds to appear in your Microsoft Advertising account. |

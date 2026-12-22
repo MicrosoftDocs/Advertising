@@ -1,16 +1,17 @@
-﻿---
-title: Events feeds
-ms.service: msa-help
-ms.subservice: msa-shopping-merchant-center
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Get details about events feed attributes.
+---
+title: "Events feeds"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-shopping-merchant-center"
+source_topic: "hlp_BA_CONC_Feeds_Events"
+description: "Get details about events feed attributes."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
 # Events feeds
 
 > [!NOTE]
-> Not everyone has this feature yet. If you don't, don't worryâ€”it's coming soon!
+> Not everyone has this feature yet. If you don't, don't worry—it's coming soon!

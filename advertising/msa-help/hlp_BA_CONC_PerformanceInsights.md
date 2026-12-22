@@ -1,12 +1,13 @@
-﻿---
-title: About performance insights
-ms.service: msa-help
-ms.subservice: msa-general
-ms.topic: article
-author: jonmeyers
-ms.author: jonmeyers
-ms.date: 6/18/2026
-description: Performance insights are AI-powered alerts that make analyzing performance data easier.
+---
+title: "About performance insights"
+ms.topic: "article"
+ms.service: "msa-help"
+# ms.subservice: "msa-general"
+source_topic: "hlp_BA_CONC_PerformanceInsights"
+description: "Performance insights are AI-powered alerts that make analyzing performance data easier."
+author: "rgaritta"
+ms.author: "v-garittar"
+ms.date: "12/18/2026"
 ROBOTS: NOINDEX, NOFOLLOW
 ---
 
@@ -18,10 +19,14 @@ You can access performance insights in the accounts overview, campaigns overview
 
 ## How performance insights work
 
-When a significant change in your account performance is detected, we automatically set out to figure out what happened and why. When we figure it out, we'll add a ![light bulb icon](media/Global_Icon_Info.png) under the performance trend graph. Each Performance Insight contains three sections:
+When a significant change in your account performance is detected, we automatically set out to figure out what happened and why. When we figure it out, we'll add a light bulb icon ![lightbulb icon](<media/Global_Icon_Info.png>) under the performance trend graph.
+
+Each Performance Insight contains three sections:
 
 - **Summary:** Which account or campaign exhibited the fluctuation and by how much.
+
 - **What happened?:** Reasons why the fluctuation may have occurred.
+
 - **What can I do?:** Specific actions to take, if any, to further optimize performance.
 
 You can provide feedback on the quality of the insights, or you can just dismiss it all together. If you dismiss an insight, we'll remove it from your view. However, other users on the account will continue to see the same insight unless they dismiss it.
