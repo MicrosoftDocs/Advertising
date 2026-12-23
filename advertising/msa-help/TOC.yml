@@ -3,19 +3,19 @@ items:
     href: index.yml
   - name: "Setup and basics"
     href: setup/toc.yml
-    homepage: setup/index.md
+    homepage: setup/index.yml
   - name: "Manage ads"
     href: manage-ads/toc.yml
-    homepage: manage-ads/index.md
+    homepage: manage-ads/index.yml
   - name: "Measure results"
     href: measure-results/toc.yml
-    homepage: measure-results/index.md
+    homepage: measure-results/index.yml
   - name: "Billing and payments"
     href: billing/toc.yml
-    homepage: billing/index.md
+    homepage: billing/index.yml
   - name: "Policies and agreements"
     href: policies/toc.yml
-    homepage: policies/index.md
+    homepage: policies/index.yml
   - name: "Additional help"
     href: reference/toc.yml
-    homepage: reference/index.md
+    homepage: reference/index.yml

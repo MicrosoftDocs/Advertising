@@ -1,0 +1,362 @@
+### YamlMime:Hub
+
+title: "Additional help"
+summary: "Explore additional features and reference information."
+brand: m365
+
+metadata:
+  title: "Additional help - Microsoft Advertising"
+  description: "Explore additional features and reference information."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Glossary"
+      links:
+        - url: "glossary.md"
+          itemType: reference
+          text: "Microsoft Advertising glossary"
+    - title: "Other topics (1 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_AdvertiserIdentityVerificationCustomer.md"
+          itemType: concept
+          text: "A note about how we verify our advertisers"
+        - url: "../hlp_BA_CONC_AdvertiserIdentityVerificationChina.md"
+          itemType: concept
+          text: "About China Advertiser identity verification"
+        - url: "../hlp_BA_CONC_LiftMeasurement.md"
+          itemType: concept
+          text: "About Lift measurement"
+        - url: "../hlp_BA_CONC_AboutDesktop.md"
+          itemType: concept
+          text: "About Microsoft Advertising Editor"
+        - url: "../hlp_BA_CONC_StoreAds_Intro.md"
+          itemType: concept
+          text: "About Microsoft Store Ads"
+        - url: "../hlp_BA_CONC_ObjectiveBasedCampaignCreation.md"
+          itemType: concept
+          text: "About objective-based campaign creation"
+        - url: "../hlp_BA_CONC_UKFinancialServicesVerification.md"
+          itemType: concept
+          text: "About UK Financial services verification"
+        - url: "../hlp_BA_CONC_AboutAcctStatus.md"
+          itemType: concept
+          text: "Account status and financial status"
+        - url: "../hlp_BA_DEFN_AdExtensions.md"
+          itemType: concept
+          text: "Ad extension - Definition"
+        - url: "../hlp_BA_DEFN_LandingPageRelevance.md"
+          itemType: concept
+          text: "Ad relevance - Definition"
+        - url: "../hlp_BA_CONC_AdsNotShowing.md"
+          itemType: concept
+          text: "Ads not showing: What can I do?"
+        - url: "../hlp_BA_CONC_AdvertiserIdentityVerification.md"
+          itemType: concept
+          text: "Advertiser identity verification"
+    - title: "Other topics (2 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_AIVAppeals.md"
+          itemType: concept
+          text: "Advertiser identity verification appeals"
+        - url: "../hlp_BA_CONC_SmartCamps_Intro.md"
+          itemType: concept
+          text: "All about Smart campaigns"
+        - url: "../hlp_BA_DEFN_IncBid.md"
+          itemType: concept
+          text: "Bid adjustment - Definition"
+        - url: "../hlp_BA_CONC_BillingTabEnhanced.md"
+          itemType: concept
+          text: "Billing Summary in depth (enhanced)"
+        - url: "../hlp_BA_DEFN_BillingThreshold.md"
+          itemType: concept
+          text: "Billing threshold - Definition"
+        - url: "../hlp_BA_DEFN_Budget.md"
+          itemType: concept
+          text: "Budget - Definition"
+        - url: "../hlp_BA_DEFN_BudgetPaused.md"
+          itemType: concept
+          text: "Budget paused - Definition"
+        - url: "../hlp_BA_DEFN_Conversions.md"
+          itemType: concept
+          text: "Conversion tracking - Definition"
+        - url: "../hlp_BA_CONC_FeedsAttributes_CreditCards.md"
+          itemType: concept
+          text: "Credit Card ads' dynamic data feeds"
+        - url: "../hlp_BA_CONC_FeedsAttributes_Cruises.md"
+          itemType: concept
+          text: "Cruise ads' dynamic data feeds"
+        - url: "../hlp_BA_DEFN_DestinationURL.md"
+          itemType: concept
+          text: "Destination URL - Definition"
+        - url: "../hlp_BA_DEFN_DisplayURL.md"
+          itemType: concept
+          text: "Display URL - Definition"
+    - title: "Other topics (3 of 9)"
+      links:
+        - url: "../hlp_BA_DEFN_DynamicText.md"
+          itemType: concept
+          text: "Dynamic text - Definition"
+        - url: "../hlp_BA_DEFN_EndDate.md"
+          itemType: concept
+          text: "End date - Definition"
+        - url: "../hlp_BA_CONC_Feeds_Events.md"
+          itemType: concept
+          text: "Events feeds"
+        - url: "../hlp_BA_PROC_UET_ExampleEventsEcommerce.md"
+          itemType: how-to-guide
+          text: "Example custom events for e-commerce customers"
+        - url: "../hlp_BA_CONC_Remarketing_FAQ.md"
+          itemType: concept
+          text: "FAQ: Remarketing"
+        - url: "../hlp_BA_CONC_SmartVsExpert.md"
+          itemType: concept
+          text: "Get to know your Microsoft Advertising account modes"
+        - url: "../hlp_BA_GUIDEDTOUR_Images.md"
+          itemType: concept
+          text: "Guided Tour Images"
+        - url: "../hlp_BA_CONC_CopilotHiddenTopic.md"
+          itemType: concept
+          text: "Hidden Copilot reference topic"
+        - url: "../hlp_BA_CONC_GetStarted2017.md"
+          itemType: concept
+          text: "hlp_BA_CONC_GetStarted2017"
+        - url: "../hlp_BA_CONC_Home.md"
+          itemType: concept
+          text: "hlp_BA_CONC_Home"
+        - url: "../hlp_BA_CONC_Home2020.md"
+          itemType: concept
+          text: "hlp_BA_CONC_Home2020"
+        - url: "../hlp_BA_CONC_VidDirectory.md"
+          itemType: concept
+          text: "hlp_BA_CONC_VidDirectory"
+    - title: "Other topics (4 of 9)"
+      links:
+        - url: "../hlp_ERR_NoTopicsFound.md"
+          itemType: concept
+          text: "hlp_ERR_NoTopicsFound"
+        - url: "../hlp_BA_CONC_AboutScripts.md"
+          itemType: concept
+          text: "How can I automate my campaigns with Microsoft Advertising scripts?"
+        - url: "../hlp_BA_PROC_LocalInventoryAds_CreateLocalProductFeed.md"
+          itemType: how-to-guide
+          text: "How do I create and submit local product feeds?"
+        - url: "../hlp_BA_PROC_LocalInventoryAds_CreateLocalProdInvenUpdateFeed.md"
+          itemType: how-to-guide
+          text: "How do I create and submit local product inventory update feeds?"
+        - url: "../hlp_BA_PROC_LocalInventoryAds_CreateLocalProdInvenFeed.md"
+          itemType: how-to-guide
+          text: "How do I create local product inventory feeds?"
+        - url: "../hlp_BA_PROC_LocalInventoryAds_EnableLIA.md"
+          itemType: how-to-guide
+          text: "How do I enable Local inventory ads?"
+        - url: "../hlp_BA_CONC_UETv3SetUpConversionTracking.md"
+          itemType: concept
+          text: "How do I setup conversion tracking?"
+        - url: "../hlp_BA_CONC_AIVStatus.md"
+          itemType: concept
+          text: "Identity verification status"
+        - url: "../hlp_BA_CONC_ISS.md"
+          itemType: concept
+          text: "Imposto sobre Serviços"
+        - url: "../hlp_BA_DEFN_InsertionOrder.md"
+          itemType: concept
+          text: "Insertion order - Definition"
+        - url: "../hlp_BA_DEFN_LandingPage.md"
+          itemType: concept
+          text: "Landing page - Definition"
+        - url: "../hlp_BA_CONC_MYSToDS.md"
+          itemType: concept
+          text: "Malaysia Sales and Service Tax"
+    - title: "Other topics (5 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_StoreAds_Manage.md"
+          itemType: concept
+          text: "Manage your Microsoft Store Ads campaigns"
+        - url: "../hlp_BA_CONC_IndiaPANFAQ.md"
+          itemType: concept
+          text: "Managing your India tax ID"
+        - url: "../hlp_BA_CONC_TermsandConditions.md"
+          itemType: concept
+          text: "Microsoft Advertising Agreement"
+        - url: "../hlp_BA_CONC_DOM2.md"
+          itemType: concept
+          text: "Microsoft Advertising click measurement: Description of methodology (DOM)"
+        - url: "../hlp_BA_DEFN_Coupon.md"
+          itemType: concept
+          text: "Microsoft Advertising promotional offer - Definition"
+        - url: "../hlp_BA_CONC_ThirdPartyPartners.md"
+          itemType: concept
+          text: "Microsoft Advertising third-party partners"
+        - url: "../hlp_BA_DEFN_NegKeyword.md"
+          itemType: concept
+          text: "Negative keyword - Definition"
+        - url: "../hlp_BA_CONC_NZGST.md"
+          itemType: concept
+          text: "New Zealand Goods and Services Tax"
+        - url: "../hlp_BA_CONC_FeedsAttributes_ProfessionalServices.md"
+          itemType: concept
+          text: "Professional Services ads' dynamic data feeds"
+        - url: "../hlp_BA_DEFN_QualityScore.md"
+          itemType: concept
+          text: "Quality Score - Definition"
+        - url: "../hlp_BA_DEFN_Rebill.md"
+          itemType: concept
+          text: "Rebill - Definition"
+        - url: "../hlp_BA_PROC_UET_TMS_AdobeDTM.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Adobe Dynamic Tag Management"
+    - title: "Other topics (6 of 9)"
+      links:
+        - url: "../hlp_BA_PROC_UET_TMS_AdobeLaunch.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Adobe Experience Platform"
+        - url: "../hlp_BA_PROC_UET_WebPlatform_BigCommerce.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using BigCommerce"
+        - url: "../hlp_BA_PROC_UET_TMS_Ensighten.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Ensighten"
+        - url: "../hlp_BA_PROC_UET_TMS_GTM.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Google Tag Manager"
+        - url: "../hlp_BA_PROC_UET_TMS_Qubit.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Qubit Opentag"
+        - url: "../hlp_BA_PROC_UET_WebPlatform_Shopify.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Shopify"
+        - url: "../hlp_BA_PROC_UET_TMS_Signal.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Signal"
+        - url: "../hlp_BA_PROC_UET_WebPlatform_SquareSpace.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Squarespace"
+        - url: "../hlp_BA_PROC_UET_TMS_Tealium.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Tealium"
+        - url: "../hlp_BA_PROC_UET_WebPlatform_Wix.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Wix"
+        - url: "../hlp_BA_PROC_UET_WebPlatform_WordPress.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using WordPress.com"
+        - url: "../hlp_BA_PROC_UET_TMS_GTM_DI.md"
+          itemType: how-to-guide
+          text: "Set up UET with Google Tag Manager using direct integration"
+    - title: "Other topics (7 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_AAD.md"
+          itemType: concept
+          text: "Signing in with a work account"
+        - url: "../hlp_BA_DEFN_SimilarKWs.md"
+          itemType: concept
+          text: "Similar keywords - Definition"
+        - url: "../hlp_BA_CONC_UET_AutoConversions.md"
+          itemType: concept
+          text: "Simplified conversion goal setup"
+        - url: "../hlp_BA_CONC_SGGST.md"
+          itemType: concept
+          text: "Singapore Goods and Services Tax"
+        - url: "../hlp_BA_CONC_SmartCT_AddTag.md"
+          itemType: concept
+          text: "Smart campaigns: Add the tracking tag to your website"
+        - url: "../hlp_BA_CONC_SmartCT_WebPlat_BigComm.md"
+          itemType: concept
+          text: "Smart campaigns: Add tracking tags using BigCommerce"
+        - url: "../hlp_BA_CONC_SmartCamps_Budget.md"
+          itemType: concept
+          text: "Smart campaigns: Budgets and what you pay for"
+        - url: "../hlp_BA_CONC_SmartCamps_CodeFree.md"
+          itemType: concept
+          text: "Smart campaigns: Code-free conversion goals"
+        - url: "../hlp_BA_CONC_SmartCamps_EffectiveAds.md"
+          itemType: concept
+          text: "Smart campaigns: Creating effective ads"
+        - url: "../hlp_BA_CONC_SmartCT_SpecialPages.md"
+          itemType: concept
+          text: "Smart campaigns: Define special pages of your website"
+        - url: "../hlp_BA_CONC_SmartCamps_Targeting.md"
+          itemType: concept
+          text: "Smart campaigns: How your settings for locations, products, and services affect who sees your ads"
+        - url: "../hlp_BA_CONC_SmartCamps_Monitor.md"
+          itemType: concept
+          text: "Smart campaigns: Monitor your campaign's performance"
+    - title: "Other topics (8 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_SmartCT_WebPlat_Shopify.md"
+          itemType: concept
+          text: "Smart campaigns: Set up tracking tags using Shopify"
+        - url: "../hlp_BA_CONC_SmartCT_WebPlat_Wix.md"
+          itemType: concept
+          text: "Smart campaigns: Set up tracking tags using Wix"
+        - url: "../hlp_BA_CONC_SmartCT_WebPlat_WordPress.md"
+          itemType: concept
+          text: "Smart campaigns: Set up tracking tags using WordPress.com"
+        - url: "../hlp_BA_CONC_SmartCT_Intro.md"
+          itemType: concept
+          text: "Smart campaigns: Track what customers do after they click your ad"
+        - url: "../hlp_BA_CONC_SmartCamps_AdNetwork.md"
+          itemType: concept
+          text: "Smart campaigns: Where and when will my ads appear?"
+        - url: "../hlp_BA_CONC_SmartGoals.md"
+          itemType: concept
+          text: "Smart goals"
+        - url: "../hlp_BA_DEFN_StartDate.md"
+          itemType: concept
+          text: "Start date - Definition"
+        - url: "../hlp_BA_DEFN_Status.md"
+          itemType: concept
+          text: "Status - Definition"
+        - url: "../hlp_BA_CONC_FeedsAttributes_ToursActivities.md"
+          itemType: concept
+          text: "Tours and Activities ads' dynamic data feeds"
+        - url: "../hlp_BA_CONC_Accounts_Reparenting.md"
+          itemType: concept
+          text: "Transferring accounts to a new owner"
+        - url: "../hlp_BA_PROC_UETv2TBTag.md"
+          itemType: how-to-guide
+          text: "Troubleshoot UET tag"
+        - url: "../hlp_BA_CONC_EXTA_Truncation.md"
+          itemType: concept
+          text: "Truncation of Expanded Text Ads"
+    - title: "Other topics (9 of 9)"
+      links:
+        - url: "../hlp_BA_CONC_UET_Parameters_Table.md"
+          itemType: concept
+          text: "UET Parameters Table"
+        - url: "../hlp_BA_CONC_UnderstandingPerfEsts.md"
+          itemType: concept
+          text: "Understanding performance estimates and keyword suggestions"
+        - url: "../hlp_BA_CONC_UET_IMG_Tag.md"
+          itemType: concept
+          text: "Universal Event Tracking (UET) using an IMG tag"
+        - url: "../hlp_BA_PROC_UseSuggestionsOpportunities.md"
+          itemType: how-to-guide
+          text: "Use inline recommendations to update keyword and bids"
+        - url: "../hlp_BA_CONC_UETv2ProductGoal.md"
+          itemType: concept
+          text: "Using the product conversion goal"
+        - url: "../hlp_BA_CONC_NewVersion.md"
+          itemType: concept
+          text: "Welcome to the redesigned Microsoft Advertising"
+        - url: "../hlp_BA_CONC_OtherPaymentMethods.md"
+          itemType: concept
+          text: "What does “Other Payment Methods” mean?"
+        - url: "../hlp_BA_CONC_ImportWhatInfoSC.md"
+          itemType: concept
+          text: "What gets imported from Google Ads for Smart campaigns"
+        - url: "../hlp_BA_CONC_UETDepCA.md"
+          itemType: concept
+          text: "Where are my Campaign Analytics goals?"
+        - url: "../hlp_BA_CONC_AboutTheAPI.md"
+          itemType: concept
+          text: "Where can I find information about the Bing Ads API?"
+        - url: "../hlp_BA_PROC_UETv2FindTag.md"
+          itemType: how-to-guide
+          text: "Where do I find the UET tag tracking code in Microsoft Advertising?"

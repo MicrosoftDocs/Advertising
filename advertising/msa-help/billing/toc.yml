@@ -1,74 +1,18 @@
 items:
   - name: "Billing and payments"
-    href: index.md
-  - name: "Agency management"
+    href: index.yml
+  - name: "When you pay"
     items:
-    - name: "About Account map"
-      href: ../hlp_BA_CONC_AccountMap.md
-    - name: "How to have an agency manage your Microsoft Advertising account"
-      href: ../hlp_BA_CONC_AboutAgencyClientProcess.md
-    - name: "Managing your clients as an agency on Microsoft Advertising"
-      href: ../hlp_BA_PROC_AgencyEnable.md
-  - name: "Basic billing tasks"
-    items:
-    - name: "How do I switch my payment settings?"
-      href: ../hlp_BA_PROC_SwitchPaymentSettingV2.md
-    - name: "Pay your account balance"
-      href: ../hlp_BA_PROC_MakePayment.md
-    - name: "Add funds to a prepay account"
-      href: ../hlp_BA_PROC_AddFunds.md
-    - name: "Deleting a payment method"
-      href: ../hlp_BA_PROC_DeleteCard.md
-    - name: "Add a backup payment method"
-      href: ../hlp_BA_PROC_AddBackupPM.md
-    - name: "How to change payment methods and bill-to customer"
-      href: ../hlp_BA_PROC_Account_AssociateCCard.md
-  - name: "Billing documents"
-    items:
-    - name: "Get billing alerts"
-      href: ../hlp_BA_PROC_BillingEmails.md
-    - name: "Settings Per SAP ID (enhanced)"
-      href: ../hlp_BA_CONC_BillingSettingsEnhanced.md
-    - name: "Combine similar bills into a single invoice (Enhanced consolidated billing)"
-      href: ../hlp_BA_PROC_ConsolidatedBilling.md
-    - name: "Download and print a billing statement or invoice"
-      href: ../hlp_BA_PROC_ViewBillingPg.md
-  - name: "Coupons and promotions"
-    items:
-    - name: "About ads for social impact"
-      href: ../hlp_BA_CONC_AboutAdsforSocialImpact.md
-    - name: "Existing customer coupon offer details"
-      href: ../hlp_BA_CONC_AboutPBCDetails.md
-    - name: "Microsoft Advertising promotional offers (coupons)"
-      href: ../hlp_BA_CONC_AboutPromoOffers.md
-    - name: "New customer coupon offer details"
-      href: ../hlp_BA_CONC_NewCustomerAboutPBCDetails.md
-  - name: "Microsoft Invest"
-    items:
-    - name: "Microsoft Advertising Contract Cut-over FAQ"
-      href: ../hlp_BA_CONC_Billing_InvestFAQ.md
-  - name: "Payment and billing issues"
-    items:
-    - name: "About credits, refunds, and adjustments"
-      href: ../hlp_BA_CONC_CreditsRefunds.md
-    - name: "How do I fix a declined payment?"
-      href: ../hlp_BA_CONC_PaymentDeclined.md
-    - name: "Update your credit card expiration date"
-      href: ../hlp_BA_PROC_AlertCardExpire.md
-    - name: "Critical alert: No payment method has been added"
-      href: ../hlp_BA_PROC_AlertNoPI.md
-    - name: "Why is my account on hold?"
-      href: ../hlp_BA_PROC_AlertAcctHold.md
-    - name: "I'm having trouble adding a credit card or debit card"
-      href: ../hlp_BA_CONC_TshootCreditCards.md
-    - name: "Payment processing"
-      href: ../hlp_BA_CONC_PaymentProcessing.md
-  - name: "Tax and VAT"
-    items:
-    - name: "Why we need your business location (and maybe VAT information)"
-      href: ../hlp_BA_CONC_EuropaFAQ.md
-    - name: "Tax or VAT information"
-      href: ../hlp_BA_CONC_TaxVATInfo.md
+    - name: "What is auto-recharge and how does it work?"
+      href: ../hlp_BA_PROC_AutoRecharge.md
+    - name: "What is billing threshold and how does it work?"
+      href: ../hlp_BA_CONC_BillingThreshold.md
+    - name: "Apply for monthly invoice billing"
+      href: ../hlp_BA_PROC_MonthlyInvoiceApply.md
+    - name: "What you need to know about monthly invoice billing"
+      href: ../hlp_BA_CONC_MonthlyInvoiceBilling.md
+    - name: "What are my billing options? Pay now or pay later"
+      href: ../hlp_BA_CONC_HowBillingWorks.md
   - name: "What you pay with"
     items:
     - name: "Paying with Boleto Bancário"
@@ -535,15 +479,71 @@ items:
         href: ../payment-methods/zambia.md
       - name: "Zimbabwe"
         href: ../payment-methods/zimbabwe.md
-  - name: "When you pay"
+  - name: "Microsoft Invest"
     items:
-    - name: "What is auto-recharge and how does it work?"
-      href: ../hlp_BA_PROC_AutoRecharge.md
-    - name: "What is billing threshold and how does it work?"
-      href: ../hlp_BA_CONC_BillingThreshold.md
-    - name: "Apply for monthly invoice billing"
-      href: ../hlp_BA_PROC_MonthlyInvoiceApply.md
-    - name: "What you need to know about monthly invoice billing"
-      href: ../hlp_BA_CONC_MonthlyInvoiceBilling.md
-    - name: "What are my billing options? Pay now or pay later"
-      href: ../hlp_BA_CONC_HowBillingWorks.md
+    - name: "Microsoft Advertising Contract Cut-over FAQ"
+      href: ../hlp_BA_CONC_Billing_InvestFAQ.md
+  - name: "Basic billing tasks"
+    items:
+    - name: "How do I switch my payment settings?"
+      href: ../hlp_BA_PROC_SwitchPaymentSettingV2.md
+    - name: "Pay your account balance"
+      href: ../hlp_BA_PROC_MakePayment.md
+    - name: "Add funds to a prepay account"
+      href: ../hlp_BA_PROC_AddFunds.md
+    - name: "Deleting a payment method"
+      href: ../hlp_BA_PROC_DeleteCard.md
+    - name: "Add a backup payment method"
+      href: ../hlp_BA_PROC_AddBackupPM.md
+    - name: "How to change payment methods and bill-to customer"
+      href: ../hlp_BA_PROC_Account_AssociateCCard.md
+  - name: "Billing documents"
+    items:
+    - name: "Get billing alerts"
+      href: ../hlp_BA_PROC_BillingEmails.md
+    - name: "Settings Per SAP ID (enhanced)"
+      href: ../hlp_BA_CONC_BillingSettingsEnhanced.md
+    - name: "Combine similar bills into a single invoice (Enhanced consolidated billing)"
+      href: ../hlp_BA_PROC_ConsolidatedBilling.md
+    - name: "Download and print a billing statement or invoice"
+      href: ../hlp_BA_PROC_ViewBillingPg.md
+  - name: "Tax and VAT"
+    items:
+    - name: "Why we need your business location (and maybe VAT information)"
+      href: ../hlp_BA_CONC_EuropaFAQ.md
+    - name: "Tax or VAT information"
+      href: ../hlp_BA_CONC_TaxVATInfo.md
+  - name: "Payment and billing issues"
+    items:
+    - name: "About credits, refunds, and adjustments"
+      href: ../hlp_BA_CONC_CreditsRefunds.md
+    - name: "How do I fix a declined payment?"
+      href: ../hlp_BA_CONC_PaymentDeclined.md
+    - name: "Update your credit card expiration date"
+      href: ../hlp_BA_PROC_AlertCardExpire.md
+    - name: "Critical alert: No payment method has been added"
+      href: ../hlp_BA_PROC_AlertNoPI.md
+    - name: "Why is my account on hold?"
+      href: ../hlp_BA_PROC_AlertAcctHold.md
+    - name: "I'm having trouble adding a credit card or debit card"
+      href: ../hlp_BA_CONC_TshootCreditCards.md
+    - name: "Payment processing"
+      href: ../hlp_BA_CONC_PaymentProcessing.md
+  - name: "Coupons and promotions"
+    items:
+    - name: "About ads for social impact"
+      href: ../hlp_BA_CONC_AboutAdsforSocialImpact.md
+    - name: "Existing customer coupon offer details"
+      href: ../hlp_BA_CONC_AboutPBCDetails.md
+    - name: "Microsoft Advertising promotional offers (coupons)"
+      href: ../hlp_BA_CONC_AboutPromoOffers.md
+    - name: "New customer coupon offer details"
+      href: ../hlp_BA_CONC_NewCustomerAboutPBCDetails.md
+  - name: "Agency management"
+    items:
+    - name: "About Account map"
+      href: ../hlp_BA_CONC_AccountMap.md
+    - name: "How to have an agency manage your Microsoft Advertising account"
+      href: ../hlp_BA_CONC_AboutAgencyClientProcess.md
+    - name: "Managing your clients as an agency on Microsoft Advertising"
+      href: ../hlp_BA_PROC_AgencyEnable.md

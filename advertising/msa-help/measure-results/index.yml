@@ -1,0 +1,338 @@
+### YamlMime:Hub
+
+title: "Measure results"
+summary: "Track conversions, build reports, review insights, and find recommendations to optimize."
+brand: m365
+
+metadata:
+  title: "Measure results - Microsoft Advertising"
+  description: "Track conversions, build reports, review insights, and find recommendations to optimize."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Organize data"
+      links:
+        - url: "../hlp_BA_CONC_CampaignPageGraphs.md"
+          itemType: concept
+          text: "Use graphs to see data for every level of your campaign"
+        - url: "../hlp_BA_CONC_Segmentation.md"
+          itemType: concept
+          text: "Segment your performance data"
+        - url: "../hlp_BA_CONC_CustomColumns.md"
+          itemType: concept
+          text: "Create custom columns to show data you want"
+        - url: "../hlp_BA_CONC_Labels.md"
+          itemType: concept
+          text: "What can I do with labels?"
+        - url: "../hlp_BA_CONC_POP.md"
+          itemType: concept
+          text: "How can I compare performance by date ranges?"
+        - url: "../hlp_BA_CONC_CustomizeData.md"
+          itemType: concept
+          text: "Customize what data shows in the table"
+    - title: "Create reports"
+      links:
+        - url: "../hlp_BA_CONC_BidStrategyReport.md"
+          itemType: concept
+          text: "Monitor and optimize your bid strategies"
+        - url: "../hlp_BA_CONC_ReportFields.md"
+          itemType: concept
+          text: "What do the report columns mean?"
+        - url: "../hlp_BA_CONC_GeoLocationReport.md"
+          itemType: concept
+          text: "See where ad traffic comes from with the Geographic report"
+        - url: "../hlp_BA_CONC_AboutSearchQueryReport.md"
+          itemType: concept
+          text: "Run a search term report"
+        - url: "../hlp_BA_CONC_AboutSearchTermsInsights.md"
+          itemType: concept
+          text: "Search terms insights"
+        - url: "../hlp_BA_CONC_UnderstandingTheAdExtensionsReport.md"
+          itemType: concept
+          text: "Understanding the Ad extension report"
+        - url: "../hlp_BA_CONC_AssetReport.md"
+          itemType: concept
+          text: "About asset reporting"
+        - url: "../hlp_BA_CONC_ImprShareReports.md"
+          itemType: concept
+          text: "The share of voice report shows how well you're competing"
+        - url: "../hlp_BA_CONC_DownloadTableAsReport.md"
+          itemType: concept
+          text: "Instant reports: Download your Campaigns performance data"
+        - url: "../hlp_BA_PROC_CreateReport.md"
+          itemType: how-to-guide
+          text: "Understanding the Report Builder"
+        - url: "../hlp_BA_PROC_DataRetention.md"
+          itemType: how-to-guide
+          text: "About reporting data retention"
+    - title: "Analyze the numbers"
+      links:
+        - url: "../hlp_BA_CONC_ChangeHistoryGraph.md"
+          itemType: concept
+          text: "What changes were made to my campaigns and can I undo them?"
+        - url: "../hlp_BA_CONC_ChangeTimeZone.md"
+          itemType: concept
+          text: "Changing your account time zone"
+        - url: "../hlp_BA_CONC_TimeZone.md"
+          itemType: concept
+          text: "How does the account time zone impact data?"
+        - url: "../hlp_BA_CONC_DataFreshness.md"
+          itemType: concept
+          text: "Is my data updated in real time?"
+        - url: "../hlp_BA_CONC_AboutDimensionsTab.md"
+          itemType: concept
+          text: "Review your campaign data by a specific pivot or dimension"
+        - url: "../hlp_BA_CONC_ReportsWhatsNext.md"
+          itemType: concept
+          text: "More ways to track and improve campaign performance"
+        - url: "../hlp_BA_CONC_ReportsWhatResultsMean.md"
+          itemType: concept
+          text: "What the numbers mean in performance reports"
+    - title: "Improve ad and keyword performance"
+      links:
+        - url: "../hlp_BA_PROC_Location_Opportunity.md"
+          itemType: how-to-guide
+          text: "How to get my ads on the first page using estimated bids?"
+        - url: "../hlp_BA_CONC_AboutImprovingCampaignPerformance.md"
+          itemType: concept
+          text: "How do I improve my ad campaign performance?"
+        - url: "../hlp_BA_CONC_OptScore.md"
+          itemType: concept
+          text: "About your optimization score"
+        - url: "../hlp_BA_CONC_DSA_PMAX_Upgrade.md"
+          itemType: concept
+          text: "About upgrading Dynamic Search ads to Performance Max"
+        - url: "../hlp_BA_CONC_AdsByBing.md"
+          itemType: concept
+          text: "Ad recommendations can help boost performance"
+        - url: "../hlp_BA_CONC_AutoApplyRec.md"
+          itemType: concept
+          text: "Auto-apply recommendation settings"
+        - url: "../hlp_BA_CONC_NewCampaignRec.md"
+          itemType: concept
+          text: "New campaign recommendations"
+        - url: "../hlp_BA_CONC_Recommendations.md"
+          itemType: concept
+          text: "Use recommendations to enhance your campaigns"
+    - title: "Additional performance insights"
+      links:
+        - url: "../hlp_BA_CONC_AuctionInsighs.md"
+          itemType: concept
+          text: "See how you compete with the auction insights report"
+        - url: "../hlp_BA_CONC_PerformanceTargets.md"
+          itemType: concept
+          text: "Understanding and setting performance targets"
+        - url: "../hlp_BA_CONC_ReachFrequencyMetrics.md"
+          itemType: concept
+          text: "Understanding reach and frequency metrics"
+        - url: "../hlp_BA_CONC_ConversionDelay.md"
+          itemType: concept
+          text: "Understanding conversion delay"
+        - url: "../hlp_BA_CONC_CompetitionTab.md"
+          itemType: concept
+          text: "About the Competition tab"
+        - url: "../hlp_BA_CONC_AboutPreventingInvalidClicks.md"
+          itemType: concept
+          text: "Monitoring clicks: Telling the good from the bad"
+        - url: "../hlp_BA_CONC_AboutQualityScore.md"
+          itemType: concept
+          text: "Quality score and quality impact in depth"
+    - title: "Basics of conversion tracking"
+      links:
+        - url: "../hlp_BA_CONC_UETv2HowCTWorks.md"
+          itemType: concept
+          text: "How does conversion tracking work?"
+        - url: "../hlp_BA_CONC_UET_GoalCategory.md"
+          itemType: concept
+          text: "Use goal categories to segment your conversion goals"
+        - url: "../hlp_BA_PROC_UETv2CreateGoal.md"
+          itemType: how-to-guide
+          text: "How do I create a conversion goal?"
+        - url: "../hlp_BA_CONC_UETv2CTGoalType.md"
+          itemType: concept
+          text: "What are conversion goals and goal types?"
+        - url: "../hlp_BA_CONC_UETv2WhatIsCT.md"
+          itemType: concept
+          text: "What is conversion tracking?"
+    - title: "Managing conversion tracking"
+      links:
+        - url: "../hlp_BA_PROC_UETv2DeleteConversionGoal.md"
+          itemType: how-to-guide
+          text: "How do I delete a conversion goal?"
+        - url: "../hlp_BA_PROC_UETv2DeleteTag.md"
+          itemType: how-to-guide
+          text: "How do I delete a UET tag?"
+        - url: "../hlp_BA_PROC_UETv2AddTag.md"
+          itemType: how-to-guide
+          text: "How do I add a UET tag to my website?"
+        - url: "../hlp_BA_PROC_UETv2CreateTag.md"
+          itemType: how-to-guide
+          text: "How do I create a UET tag?"
+        - url: "../hlp_BA_CONC_UET_BAAWDiscrepancy.md"
+          itemType: concept
+          text: "Why do I see a discrepancy between Microsoft Advertising conversion counts and those from Google Analytics and Google Ads (or my own logs)?"
+        - url: "../hlp_BA_CONC_PMax_UET_Conversion_Issues.md"
+          itemType: concept
+          text: "Performance Max UET and conversion issues"
+        - url: "../hlp_BA_CONC_ConvsVsAllConvs.md"
+          itemType: concept
+          text: "Conversion goals: \"Conversions\" versus \"All conversions\""
+        - url: "../hlp_BA_CONC_UETv2HowCTWhereViewData.md"
+          itemType: concept
+          text: "Where do I view conversion goal metric data?"
+        - url: "../hlp_BA_CONC_UETv2Count.md"
+          itemType: concept
+          text: "Change how you count conversions"
+        - url: "../hlp_BA_PROC_UETv2ViewGoals.md"
+          itemType: how-to-guide
+          text: "How do I manage my conversion goals?"
+        - url: "../hlp_BA_CONC_UET_TroubleshootCT.md"
+          itemType: concept
+          text: "Why am I not recording conversions or tracked revenue?"
+    - title: "Advanced conversion tracking (1 of 2)"
+      links:
+        - url: "../hlp_BA_CONC_UETv2NonJS.md"
+          itemType: concept
+          text: "Using the JavaScript UET tag tracking code"
+        - url: "../hlp_BA_CONC_UETv2OverrideUetTag.md"
+          itemType: concept
+          text: "Overriding UET tag tracking code"
+        - url: "../hlp_BA_CONC_UETv2MutliTags.md"
+          itemType: concept
+          text: "Reasons for creating more than one UET tag"
+        - url: "../hlp_BA_CONC_UETv2RevenueVariables.md"
+          itemType: concept
+          text: "How to report variable revenue with UET"
+        - url: "../hlp_BA_CONC_UETv2CSP.md"
+          itemType: concept
+          text: "Use Microsoft UET tag with Content Security Policy"
+        - url: "../hlp_BA_PROC_UETv2TrackRev.md"
+          itemType: how-to-guide
+          text: "Why track variable revenue"
+        - url: "../hlp_BA_CONC_UET_Dashboard.md"
+          itemType: concept
+          text: "UET Dashboard"
+        - url: "../hlp_BA_CONC_UET_EnhancedConversions.md"
+          itemType: concept
+          text: "Enhanced conversions"
+        - url: "../hlp_BA_PROC_UETv2RegExpression.md"
+          itemType: how-to-guide
+          text: "How to use regular expressions when building destination URLs or custom event type goals"
+        - url: "../hlp_BA_CONC_UETv2CustomEvent.md"
+          itemType: concept
+          text: "How to track custom events with UET"
+        - url: "../hlp_BA_PROC_UETv2TrackCustomEvent.md"
+          itemType: how-to-guide
+          text: "Why track custom events"
+        - url: "../hlp_BA_PROC_UETv2MobileApp.md"
+          itemType: how-to-guide
+          text: "Track mobile app installs as conversions"
+    - title: "Advanced conversion tracking (2 of 2)"
+      links:
+        - url: "../hlp_BA_CONC_UETv2OfflineConversion.md"
+          itemType: concept
+          text: "Tracking offline conversions"
+        - url: "../hlp_BA_CONC_UETTechnicalSafeguards.md"
+          itemType: concept
+          text: "UET technical safeguards for sensitive data"
+        - url: "../hlp_BA_CONC_CampaignLevelConv.md"
+          itemType: concept
+          text: "What are campaign level conversions?"
+        - url: "../hlp_BA_CONC_ViewThroughConv.md"
+          itemType: concept
+          text: "What are view-through conversions?"
+        - url: "../hlp_BA_CONC_AboutCAPI.md"
+          itemType: concept
+          text: "Where can I find information about the Conversions API (CAPI)?"
+    - title: "Tracking in Microsoft Advertising"
+      links:
+        - url: "../hlp_BA_CONC_MicrosoftClickIDCheck.md"
+          itemType: concept
+          text: "How do I see if Microsoft Advertising auto-tagging works?"
+        - url: "../hlp_BA_PROC_MicrosoftClickID.md"
+          itemType: how-to-guide
+          text: "Auto-tagging of Microsoft Click ID"
+        - url: "../hlp_BA_CONC_UpgradeURL_URLParameters.md"
+          itemType: concept
+          text: "What tracking or URL parameters can I use?"
+        - url: "../hlp_BA_CONC_GoogleAnalytics.md"
+          itemType: concept
+          text: "How do I set up final URL tracking?"
+        - url: "../hlp_BA_CONC_AutoTag.md"
+          itemType: concept
+          text: "How do I add UTM tags to my landing page URL?"
+        - url: "../hlp_BA_CONC_UpgradeURL_WhatIsTracking.md"
+          itemType: concept
+          text: "What is URL tracking in Microsoft Advertising?"
+    - title: "Upgraded URLs"
+      links:
+        - url: "../hlp_BA_CONC_UpgradeURL_FinalURLSuffix.md"
+          itemType: concept
+          text: "Using a final URL suffix"
+        - url: "../hlp_BA_CONC_UpgradeURL_TrackTemplateCustomParam.md"
+          itemType: concept
+          text: "Can I use custom parameters?"
+        - url: "../hlp_BA_CONC_UpgradeURL_TrackTemplateCampaignLevel.md"
+          itemType: concept
+          text: "Add additional tracking templates to my campaigns"
+        - url: "../hlp_BA_CONC_UpgradeURL_TestButton.md"
+          itemType: concept
+          text: "Test your URL tracking"
+        - url: "../hlp_BA_CONC_UpgradeURL_TrackTemplateGlobalParam.md"
+          itemType: concept
+          text: "Create an account tracking template"
+        - url: "../hlp_BA_CONC_UpgradeURL_MigrateFAQ.md"
+          itemType: concept
+          text: "What are Upgraded URLs and how do I upgrade?"
+    - title: "Tips and best practices"
+      links:
+        - url: "../hlp_BA_CONC_UpgradeURL_Mobile.md"
+          itemType: concept
+          text: "Can I set a separate URL for my mobile website?"
+        - url: "../hlp_BA_CONC_UpgradeURL_Param.md"
+          itemType: concept
+          text: "Can I use {param1}, {param2}, and {param3} for keyword level tracking with Upgraded URLs and final URLs?"
+        - url: "../hlp_BA_CONC_UpgradeURL_ServingRules.md"
+          itemType: concept
+          text: "How is my Upgraded URL created?"
+        - url: "../hlp_BA_CONC_ParallelTracking.md"
+          itemType: concept
+          text: "Parallel tracking gets customers to your landing page more quickly"
+        - url: "../hlp_BA_CONC_UpgradeURL_NotWorking.md"
+          itemType: concept
+          text: "Why isn’t my tracking template working?"
+        - url: "../hlp_BA_CONC_UpgradeURL_FAQ.md"
+          itemType: concept
+          text: "FAQ: Upgraded URLs"
+    - title: "Requirements for conversion tracking"
+      links:
+        - url: "../hlp_BA_CONC_UET_FAQ.md"
+          itemType: concept
+          text: "FAQ: Universal Event Tracking"
+        - url: "../hlp_BA_CONC_UETv2SyntaxUpdate.md"
+          itemType: concept
+          text: "Update your UET tags to the new syntax"
+        - url: "../hlp_BA_CONC_UET_TagHelper.md"
+          itemType: concept
+          text: "Test conversion goals and audiences with UET Tag Helper"
+        - url: "../hlp_BA_PROC_UETv2ViewTag.md"
+          itemType: how-to-guide
+          text: "Is my UET tag working?"
+        - url: "../hlp_BA_PROC_UET_WebPlatform.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Shopify, WordPress.com, and other website platforms"
+        - url: "../hlp_BA_PROC_UET_TMS.md"
+          itemType: how-to-guide
+          text: "Set up UET tags using Google Tag Manager, Tealium, and other tag management systems"
+        - url: "../hlp_BA_CONC_UET_Setup_Master.md"
+          itemType: concept
+          text: "Everything you need to know about setting up UET"
+        - url: "../hlp_BA_CONC_UETv2WhatIsTag.md"
+          itemType: concept
+          text: "What is UET and how can it help me?"

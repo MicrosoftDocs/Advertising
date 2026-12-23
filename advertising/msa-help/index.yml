@@ -49,7 +49,7 @@ conceptualContent:
         - url: hlp_BA_PROC_CreateAudienceCampaign.md
           itemType: how-to-guide
           text: Create an Audience campaign
-        - url: manage-ads/index.md
+        - url: manage-ads/index.yml
           itemType: overview
           text: Explore campaign types and targeting
     - title: Keep your ads running
@@ -57,7 +57,7 @@ conceptualContent:
         - url: hlp_BA_CONC_AdsNotShowing.md
           itemType: how-to-guide
           text: Check whether your ads are live
-        - url: manage-ads/index.md#fix-ad-approval-issues
+        - url: hlp_BA_CONC_EditorialDisapprovalReasons.md
           itemType: how-to-guide
           text: Fix ad approval issues
         - url: hlp_BA_CONC_AboutAcctStatus.md
@@ -76,16 +76,16 @@ conceptualContent:
           text: Understand your quality score
     - title: Browse help by area
       links:
-        - url: setup/index.md
+        - url: setup/index.yml
           itemType: overview
           text: Setup and basics
-        - url: manage-ads/index.md
+        - url: manage-ads/index.yml
           itemType: overview
           text: Manage ads
-        - url: measure-results/index.md
+        - url: measure-results/index.yml
           itemType: overview
           text: Measure results
-        - url: billing/index.md
+        - url: billing/index.yml
           itemType: overview
           text: Billing and payments
     - title: Learn your way
@@ -107,7 +107,7 @@ conceptualContent:
         - url: https://about.ads.microsoft.com/en/resources/support
           itemType: reference
           text: Contact Microsoft Advertising Support
-        - url: policies/index.md
+        - url: policies/index.yml
           itemType: reference
           text: Policies and agreements
         - url: https://about.ads.microsoft.com/en/blog
@@ -116,6 +116,6 @@ conceptualContent:
         - url: reference/glossary.md
           itemType: reference
           text: Advertising glossary
-        - url: reference/index.md
+        - url: reference/index.yml
           itemType: reference
           text: Additional help

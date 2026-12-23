@@ -260,7 +260,7 @@ We recommend monitoring your campaign performance regularly by using suggested b
 
 ## Related Articles
 
-- [Reporting Basics](<../measure-results/index.md#organize-data>)
+- [Reporting Basics](<../measure-results/index.yml>)
 
 - [Monitoring Clicks](<../hlp_BA_CONC_AboutPreventingInvalidClicks.md>)
 
@@ -280,7 +280,7 @@ We recommend monitoring your campaign performance regularly by using suggested b
 
 ## Related Articles
 
-- [Basics of Conversion Tracking](<../measure-results/index.md#basics-of-conversion-tracking>)
+- [Basics of Conversion Tracking](<../measure-results/index.yml>)
 
 - [Tracking Offline Conversions](<../hlp_BA_CONC_UETv2OfflineConversion.md>)
 
@@ -288,7 +288,7 @@ We recommend monitoring your campaign performance regularly by using suggested b
 
 - [How Does Conversion Tracking Work?](<../hlp_BA_CONC_UETv2HowCTWorks.md>)
 
-- [Learn About Uet, a Prerequisite for Some Audience Types](<../manage-ads/index.md#universal-event-tracking-uet>)
+- [Learn About Uet, a Prerequisite for Some Audience Types](<../manage-ads/index.yml>)
 
 - [What is UET and How Can It Help Me?](<../hlp_BA_CONC_UETv2WhatIsTag.md>)
 

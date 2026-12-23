@@ -1,0 +1,156 @@
+### YamlMime:Hub
+
+title: "Billing and payments"
+summary: "Choose how you pay, manage payment methods and invoices, and find tax information."
+brand: m365
+
+metadata:
+  title: "Billing and payments - Microsoft Advertising"
+  description: "Choose how you pay, manage payment methods and invoices, and find tax information."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "When you pay"
+      links:
+        - url: "../hlp_BA_PROC_AutoRecharge.md"
+          itemType: how-to-guide
+          text: "What is auto-recharge and how does it work?"
+        - url: "../hlp_BA_CONC_BillingThreshold.md"
+          itemType: concept
+          text: "What is billing threshold and how does it work?"
+        - url: "../hlp_BA_PROC_MonthlyInvoiceApply.md"
+          itemType: how-to-guide
+          text: "Apply for monthly invoice billing"
+        - url: "../hlp_BA_CONC_MonthlyInvoiceBilling.md"
+          itemType: concept
+          text: "What you need to know about monthly invoice billing"
+        - url: "../hlp_BA_CONC_HowBillingWorks.md"
+          itemType: concept
+          text: "What are my billing options? Pay now or pay later"
+    - title: "What you pay with"
+      links:
+        - url: "../hlp_BA_PROC_Boleto.md"
+          itemType: how-to-guide
+          text: "Paying with Boleto Bancário"
+        - url: "../hlp_BA_PROC_SEPA.md"
+          itemType: how-to-guide
+          text: "Paying with SEPA Direct Debit"
+        - url: "../hlp_BA_CONC_PayPal.md"
+          itemType: concept
+          text: "Using PayPal to pay your charges"
+        - url: "../hlp_BA_PROC_PayByCheck.md"
+          itemType: how-to-guide
+          text: "Paying by bank transfer"
+        - url: "../hlp_BA_CONC_EIO.md"
+          itemType: concept
+          text: "How do I create and edit an insertion order?"
+        - url: "../hlp_BA_PROC_AddBilling.md"
+          itemType: how-to-guide
+          text: "Paying by credit and debit card"
+        - url: "../hlp_BA_CONC_AvailablePaymentMethods.md"
+          itemType: concept
+          text: "The Payment Methods page"
+        - url: "../hlp_BA_CONC_PaymentMethodsV2.md"
+          itemType: concept
+          text: "Choosing a payment method for Microsoft Advertising"
+    - title: "Microsoft Invest"
+      links:
+        - url: "../hlp_BA_CONC_Billing_InvestFAQ.md"
+          itemType: concept
+          text: "Microsoft Advertising Contract Cut-over FAQ"
+    - title: "Basic billing tasks"
+      links:
+        - url: "../hlp_BA_PROC_SwitchPaymentSettingV2.md"
+          itemType: how-to-guide
+          text: "How do I switch my payment settings?"
+        - url: "../hlp_BA_PROC_MakePayment.md"
+          itemType: how-to-guide
+          text: "Pay your account balance"
+        - url: "../hlp_BA_PROC_AddFunds.md"
+          itemType: how-to-guide
+          text: "Add funds to a prepay account"
+        - url: "../hlp_BA_PROC_DeleteCard.md"
+          itemType: how-to-guide
+          text: "Deleting a payment method"
+        - url: "../hlp_BA_PROC_AddBackupPM.md"
+          itemType: how-to-guide
+          text: "Add a backup payment method"
+        - url: "../hlp_BA_PROC_Account_AssociateCCard.md"
+          itemType: how-to-guide
+          text: "How to change payment methods and bill-to customer"
+    - title: "Billing documents"
+      links:
+        - url: "../hlp_BA_PROC_BillingEmails.md"
+          itemType: how-to-guide
+          text: "Get billing alerts"
+        - url: "../hlp_BA_CONC_BillingSettingsEnhanced.md"
+          itemType: concept
+          text: "Settings Per SAP ID (enhanced)"
+        - url: "../hlp_BA_PROC_ConsolidatedBilling.md"
+          itemType: how-to-guide
+          text: "Combine similar bills into a single invoice (Enhanced consolidated billing)"
+        - url: "../hlp_BA_PROC_ViewBillingPg.md"
+          itemType: how-to-guide
+          text: "Download and print a billing statement or invoice"
+    - title: "Tax and VAT"
+      links:
+        - url: "../hlp_BA_CONC_EuropaFAQ.md"
+          itemType: concept
+          text: "Why we need your business location (and maybe VAT information)"
+        - url: "../hlp_BA_CONC_TaxVATInfo.md"
+          itemType: concept
+          text: "Tax or VAT information"
+    - title: "Payment and billing issues"
+      links:
+        - url: "../hlp_BA_CONC_CreditsRefunds.md"
+          itemType: concept
+          text: "About credits, refunds, and adjustments"
+        - url: "../hlp_BA_CONC_PaymentDeclined.md"
+          itemType: concept
+          text: "How do I fix a declined payment?"
+        - url: "../hlp_BA_PROC_AlertCardExpire.md"
+          itemType: how-to-guide
+          text: "Update your credit card expiration date"
+        - url: "../hlp_BA_PROC_AlertNoPI.md"
+          itemType: how-to-guide
+          text: "Critical alert: No payment method has been added"
+        - url: "../hlp_BA_PROC_AlertAcctHold.md"
+          itemType: how-to-guide
+          text: "Why is my account on hold?"
+        - url: "../hlp_BA_CONC_TshootCreditCards.md"
+          itemType: concept
+          text: "I'm having trouble adding a credit card or debit card"
+        - url: "../hlp_BA_CONC_PaymentProcessing.md"
+          itemType: concept
+          text: "Payment processing"
+    - title: "Coupons and promotions"
+      links:
+        - url: "../hlp_BA_CONC_AboutAdsforSocialImpact.md"
+          itemType: concept
+          text: "About ads for social impact"
+        - url: "../hlp_BA_CONC_AboutPBCDetails.md"
+          itemType: concept
+          text: "Existing customer coupon offer details"
+        - url: "../hlp_BA_CONC_AboutPromoOffers.md"
+          itemType: concept
+          text: "Microsoft Advertising promotional offers (coupons)"
+        - url: "../hlp_BA_CONC_NewCustomerAboutPBCDetails.md"
+          itemType: concept
+          text: "New customer coupon offer details"
+    - title: "Agency management"
+      links:
+        - url: "../hlp_BA_CONC_AccountMap.md"
+          itemType: concept
+          text: "About Account map"
+        - url: "../hlp_BA_CONC_AboutAgencyClientProcess.md"
+          itemType: concept
+          text: "How to have an agency manage your Microsoft Advertising account"
+        - url: "../hlp_BA_PROC_AgencyEnable.md"
+          itemType: how-to-guide
+          text: "Managing your clients as an agency on Microsoft Advertising"

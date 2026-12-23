@@ -1,0 +1,445 @@
+### YamlMime:Hub
+
+title: "Setup and basics"
+summary: "Create and manage accounts, users, and permissions, and learn how Microsoft Advertising works."
+brand: m365
+
+metadata:
+  title: "Setup and basics - Microsoft Advertising"
+  description: "Create and manage accounts, users, and permissions, and learn how Microsoft Advertising works."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  sections:
+    - items:
+        - title: "Explore Microsoft Advertising"
+          links:
+            - url: "../hlp_BA_PROC_KeyboardShortcuts.md"
+              itemType: how-to-guide
+              text: "Using keyboard shortcuts"
+            - url: "../hlp_BA_CONC_NavigationRefresh.md"
+              itemType: concept
+              text: "Understanding the Microsoft Advertising navigation experience"
+            - url: "../hlp_BA_CONC_WhatsNew.md"
+              itemType: concept
+              text: "What's new in Microsoft Advertising?"
+            - url: "../hlp_BA_CONC_NewAd_BingAdsFeatures.md"
+              itemType: concept
+              text: "Microsoft Advertising features"
+            - url: "../hlp_BA_CONC_NewAd_HowBingAdsWorks.md"
+              itemType: concept
+              text: "Learn how Microsoft Advertising works"
+        - title: "Getting started"
+          links:
+            - url: "../hlp_BA_CONC_AboutQuickLaunch.md"
+              itemType: concept
+              text: "Free coaching to help you get started"
+            - url: "../hlp_BA_CONC_NewAd_SetUpBilling.md"
+              itemType: concept
+              text: "Setting up your billing"
+            - url: "../hlp_BA_CONC_NewAd_HowBillingWorks.md"
+              itemType: concept
+              text: "Understand your billing options"
+            - url: "../hlp_BA_CONC_WhatIsAdPosition.md"
+              itemType: concept
+              text: "What is \"ad position\"?"
+            - url: "../hlp_BA_CONC_NewAd_WhereWillMyAdsAppear.md"
+              itemType: concept
+              text: "Where your ads will appear with Microsoft Advertising"
+            - url: "../hlp_BA_CONC_AdOptions.md"
+              itemType: concept
+              text: "Ad types that you can create with Microsoft Advertising"
+            - url: "../hlp_BA_CONC_VerticalBasedProductAds.md"
+              itemType: concept
+              text: "Use vertical-based Product ads to showcase dynamic product and service feeds"
+        - title: "Sign in"
+          links:
+            - url: "../hlp_BA_CONC_SystemReqs.md"
+              itemType: concept
+              text: "Microsoft Advertising system requirements"
+            - url: "../hlp_BA_PROC_ForgotPassword.md"
+              itemType: how-to-guide
+              text: "I forgot my user name or password"
+            - url: "../hlp_BA_PROC_UseWLIDv2.md"
+              itemType: how-to-guide
+              text: "Sign in to Microsoft Advertising"
+            - url: "../hlp_BA_CONC_PMAXlite_CreateAcct.md"
+              itemType: concept
+              text: "Create a Microsoft Advertising account and campaign"
+        - title: "Set up a new campaign (1 of 2)"
+          links:
+            - url: "../hlp_BA_PROC_CreatePmax.md"
+              itemType: how-to-guide
+              text: "Create a Performance Max campaign"
+            - url: "../hlp_BA_PROC_AboutPmax.md"
+              itemType: how-to-guide
+              text: "About Performance Max campaigns"
+            - url: "../hlp_BA_PROC_PauseEnableCampaign.md"
+              itemType: how-to-guide
+              text: "Pause, enable, or delete your campaigns"
+            - url: "../hlp_BA_CONC_IndexNow.md"
+              itemType: concept
+              text: "Using IndexNow to enhance ad performance"
+            - url: "../hlp_BA_CONC_DynamicSearchAds.md"
+              itemType: concept
+              text: "About Dynamic Search ads"
+            - url: "../hlp_BA_CONC_DynamicSearchAds_PageFeeds.md"
+              itemType: concept
+              text: "About Dynamic Search ads page feeds"
+            - url: "../hlp_BA_PROC_Create1stAd.md"
+              itemType: how-to-guide
+              text: "How do I create a Search campaign?"
+            - url: "../hlp_BA_CONC_adcenter_flow.md"
+              itemType: concept
+              text: "Getting ad campaigns up and running in Microsoft Advertising"
+            - url: "../hlp_BA_CONC_AboutAIMax.md"
+              itemType: concept
+              text: "About AI Max for Search campaigns"
+            - url: "../hlp_BA_CONC_BrandLists.md"
+              itemType: concept
+              text: "About brand lists"
+            - url: "../hlp_BA_CONC_LinkedInCampaigns.md"
+              itemType: concept
+              text: "About LinkedIn campaigns"
+            - url: "../hlp_BA_PROC_PageFeedsPMAX.md"
+              itemType: how-to-guide
+              text: "About Performance Max page feeds"
+        - title: "Set up a new campaign (2 of 2)"
+          links:
+            - url: "../hlp_BA_PROC_PmaxBestPractices.md"
+              itemType: how-to-guide
+              text: "Best practices for Performance Max campaigns"
+            - url: "../hlp_BA_CONC_MobileCampaigns.md"
+              itemType: concept
+              text: "Create a Mobile App campaign"
+            - url: "../hlp_BA_CONC_DisclaimerInAds.md"
+              itemType: concept
+              text: "Disclaimer in ads"
+            - url: "../hlp_BA_CONC_AIMaxTextCustomizationMigrationFAQ.md"
+              itemType: concept
+              text: "FAQ: AI Max Text customization setting migration"
+            - url: "../hlp_BA_PROC_CreateAudienceCampaign.md"
+              itemType: how-to-guide
+              text: "How do I create an Audience campaign?"
+            - url: "../hlp_BA_CONC_BulkManage.md"
+              itemType: concept
+              text: "Make bulk changes to your campaigns and ad groups within Microsoft Advertising"
+        - title: "Set up Smart Pages"
+          links:
+            - url: "../hlp_BA_CONC_SmartPagesCustomDomains.md"
+              itemType: concept
+              text: "Get to know your Smart Pages custom domains"
+            - url: "../hlp_BA_CONC_SmartPagesBooking.md"
+              itemType: concept
+              text: "How to book appointments through your Smart Page"
+            - url: "../hlp_BA_CONC_SmartPageOptimization.md"
+              itemType: concept
+              text: "Best practices for optimizing your Smart Page"
+            - url: "../hlp_BA_CONC_SmartPageEdit.md"
+              itemType: concept
+              text: "Edit your Smart Page"
+            - url: "../hlp_BA_CONC_SmartPages.md"
+              itemType: concept
+              text: "Build a free business website with Smart Pages"
+        - title: "Set up ads (1 of 2)"
+          links:
+            - url: "../hlp_BA_PROC_ConnectHubSpot.md"
+              itemType: how-to-guide
+              text: "Connect Microsoft Advertising to HubSpot"
+            - url: "../hlp_BA_CONC_AppInstallAds.md"
+              itemType: concept
+              text: "App Install ads: Drive app downloads"
+            - url: "../hlp_BA_PROC_ChangeLandingPage.md"
+              itemType: how-to-guide
+              text: "Send your customers to a specific landing page"
+            - url: "../hlp_BA_CONC_IFfunction.md"
+              itemType: concept
+              text: "About IF functions"
+            - url: "../hlp_BA_CONC_ResponsiveSearchAds.md"
+              itemType: concept
+              text: "About Responsive Search ads"
+            - url: "../hlp_BA_CONC_RSA_BestPractices.md"
+              itemType: concept
+              text: "Best practices for creating effective Responsive Search ads"
+            - url: "../hlp_BA_CONC_MMA_Search.md"
+              itemType: concept
+              text: "Multimedia ads"
+            - url: "../hlp_BA_CONC_Countdown.md"
+              itemType: concept
+              text: "Show a countdown to an event in your ad"
+            - url: "../hlp_BA_PROC_CreateEXTA.md"
+              itemType: how-to-guide
+              text: "How to create or edit expanded text ads"
+            - url: "../hlp_BA_CONC_AboutWritingEffectiveAds.md"
+              itemType: concept
+              text: "What makes an effective ad?"
+            - url: "../hlp_BA_CONC_AdStrength.md"
+              itemType: concept
+              text: "About Ad strength"
+            - url: "../hlp_BA_CONC_AdStudio.md"
+              itemType: concept
+              text: "About Ads Studio"
+        - title: "Set up ads (2 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_DisplayAds.md"
+              itemType: concept
+              text: "About Display ads"
+            - url: "../hlp_BA_CONC_AboutVideoAds.md"
+              itemType: concept
+              text: "About Online Video ads"
+            - url: "../hlp_BA_CONC_AboutPremiumStreamingCampaigns.md"
+              itemType: concept
+              text: "About Premium Streaming campaigns"
+            - url: "../hlp_BA_CONC_AssetGuidelines.md"
+              itemType: concept
+              text: "Asset guidelines and accepted file types"
+            - url: "../hlp_BA_CONC_ConnectingThirdParty.md"
+              itemType: concept
+              text: "Connecting to third-party measurement partners"
+            - url: "../hlp_BA_CONC_Feeds_DisclaimerInAds.md"
+              itemType: concept
+              text: "Disclaimer in ads"
+            - url: "../hlp_BA_CONC_EXTA_FAQ.md"
+              itemType: concept
+              text: "FAQ: Expanded text ads"
+            - url: "../hlp_BA_PROC_CreateNative.md"
+              itemType: how-to-guide
+              text: "How do I create Native ads?"
+            - url: "../hlp_BA_CONC_AssetLibrary.md"
+              itemType: concept
+              text: "Use Asset library to manage all your creative assets"
+        - title: "Improve your campaign"
+          links:
+            - url: "../hlp_BA_CONC_CashBackPromos.md"
+              itemType: concept
+              text: "About automatic Cash back promotions"
+            - url: "../hlp_BA_CONC_PerformanceInsights.md"
+              itemType: concept
+              text: "About performance insights"
+            - url: "../hlp_BA_CONC_SearchInsights.md"
+              itemType: concept
+              text: "About search insights"
+            - url: "../hlp_BA_PROC_CopyPaste.md"
+              itemType: how-to-guide
+              text: "Copy and paste campaigns, ad groups, ads, and keywords"
+            - url: "../hlp_BA_CONC_OneDisplayDomainPerAdGroup.md"
+              itemType: concept
+              text: "Ad group base domain requirements: One display domain per ad group"
+            - url: "../hlp_BA_CONC_AboutIncreasingAdRelevance.md"
+              itemType: concept
+              text: "About improving ad relevance"
+            - url: "../hlp_BA_CONC_Overview_Tab.md"
+              itemType: concept
+              text: "Monitor your account with the Overview tab"
+            - url: "../hlp_BA_CONC_NewAd_AddYourKeywords.md"
+              itemType: concept
+              text: "Add your keywords"
+            - url: "../hlp_BA_CONC_Campaign_DiagnosticTiles.md"
+              itemType: concept
+              text: "About the campaign diagnostics tile"
+            - url: "../hlp_BA_CONC_NewAd_CreateANewAdGroup.md"
+              itemType: concept
+              text: "Create a new ad group"
+            - url: "../hlp_BA_CONC_NewAd_SetCampaignBudgetAndBidAmounts.md"
+              itemType: concept
+              text: "Set your campaign budget and bid amounts"
+        - title: "Import campaigns"
+          links:
+            - url: "../hlp_BA_CONC_ImportScheduleHistory.md"
+              itemType: concept
+              text: "Edit your scheduled imports and review import history and results"
+            - url: "../hlp_BA_PROC_AboutCreatingAnImportFile.md"
+              itemType: how-to-guide
+              text: "Import data using a file"
+            - url: "../hlp_BA_CONC_Import_PI_WhatInfo.md"
+              itemType: concept
+              text: "What gets imported from Pinterest Ads"
+            - url: "../hlp_BA_PROC_Import_PI_Campaign.md"
+              itemType: how-to-guide
+              text: "Import campaigns directly from Pinterest Ads"
+            - url: "../hlp_BA_CONC_ImportBulkPref.md"
+              itemType: concept
+              text: "Bulk import preference"
+            - url: "../hlp_BA_PROC_Import_FB_Campaign.md"
+              itemType: how-to-guide
+              text: "Import campaigns directly from Meta Ads"
+            - url: "../hlp_BA_CONC_Import_FB_WhatInfo.md"
+              itemType: concept
+              text: "What gets imported from Meta Ads"
+            - url: "../hlp_BA_PROC_ImportCampaign.md"
+              itemType: how-to-guide
+              text: "Import campaigns directly from Google Ads"
+            - url: "../hlp_BA_CONC_ImportWhatInfo.md"
+              itemType: concept
+              text: "What gets imported from Google Ads"
+            - url: "../hlp_BA_CONC_MapMMCStoreToGoogleMCStore.md"
+              itemType: concept
+              text: "Import Shopping campaigns from Google Ads"
+        - title: "Show ads to specific locations and languages"
+          links:
+            - url: "../hlp_BA_CONC_SettingsGrid_LocationTargetingRecommendations.md"
+              itemType: concept
+              text: "Inline location targeting recommendations"
+            - url: "../hlp_BA_PROC_TargetingAgeGender.md"
+              itemType: how-to-guide
+              text: "How to target customers"
+            - url: "../hlp_BA_CONC_Targeting.md"
+              itemType: concept
+              text: "How can I get my ads in front of my customers?"
+            - url: "../hlp_BA_CONC_LocTargetAndLang.md"
+              itemType: concept
+              text: "How does ad language and location targeting affect who can see my ads?"
+            - url: "../hlp_BA_CONC_Countries.md"
+              itemType: concept
+              text: "Market availability for Microsoft Advertising and its features"
+        - title: "Show ads on Bing and other search sites"
+          links:
+            - url: "../hlp_BA_CONC_AboutSearchCharmAds.md"
+              itemType: concept
+              text: "Microsoft Advertising in Bing Smart Search"
+            - url: "../hlp_BA_CONC_AboutAdvertisingNetwork.md"
+              itemType: concept
+              text: "What is the Microsoft Advertising Network?"
+            - url: "../hlp_BA_CONC_SearchNetContentNet.md"
+              itemType: concept
+              text: "What are Search ads?"
+            - url: "../hlp_BA_CONC_AboutAdDistributionHidden.md"
+              itemType: concept
+              text: "Ad distribution settings"
+            - url: "../hlp_BA_PROC_AddExclusions.md"
+              itemType: how-to-guide
+              text: "How to prevent your ads from showing to certain people"
+            - url: "../hlp_BA_CONC_ImproveAdPosition.md"
+              itemType: concept
+              text: "Get my ad to the top of the search results page"
+            - url: "../hlp_BA_CONC_BrandSafety.md"
+              itemType: concept
+              text: "About content suitability"
+            - url: "../hlp_BA_CONC_AdPreviewHub.md"
+              itemType: concept
+              text: "About the Ad preview hub"
+            - url: "../hlp_BA_CONC_WebExclusionsTargetedWebsites.md"
+              itemType: concept
+              text: "About website control lists"
+        - title: "Microsoft Audience ads"
+          links:
+            - url: "../hlp_BA_CONC_ImagesForAudienceAds.md"
+              itemType: concept
+              text: "Best practices for Audience ad images"
+            - url: "../hlp_BA_CONC_Audiences_NetworkPlanner.md"
+              itemType: concept
+              text: "Forecast campaign results with the Audience planner"
+            - url: "../hlp_BA_CONC_NativeAds.md"
+              itemType: concept
+              text: "What are Audience campaigns?"
+            - url: "../hlp_BA_CONC_ContentTargeting.md"
+              itemType: concept
+              text: "About content targeting"
+        - title: "Find out if your ad is running"
+          links:
+            - url: "../hlp_BA_PROC_DisableAdBlock.md"
+              itemType: how-to-guide
+              text: "How do I disable ad-blocking extensions?"
+            - url: "../hlp_BA_CONC_NewAd_UnderstandingAdGroupStatus.md"
+              itemType: concept
+              text: "Understand your ad group status"
+            - url: "../hlp_BA_PROC_UsingAdPreviewTool.md"
+              itemType: how-to-guide
+              text: "How do I preview my ad in Bing search results?"
+            - url: "../hlp_BA_CONC_WhereIsAd.md"
+              itemType: concept
+              text: "Why can't I find my ad?"
+            - url: "../hlp_BA_CONC_pitfalls.md"
+              itemType: concept
+              text: "Are my ads live?"
+        - title: "Account basics"
+          links:
+            - url: "../hlp_BA_CONC_AboutAdLibrary.md"
+              itemType: concept
+              text: "About the Ad Library"
+            - url: "../hlp_BA_CONC_AccountAccess.md"
+              itemType: concept
+              text: "Account access troubleshooting"
+            - url: "../hlp_BA_CONC_AboutLanguageOptions.md"
+              itemType: concept
+              text: "About language options in Microsoft Advertising"
+            - url: "../hlp_BA_PROC_ManagingAddresses.md"
+              itemType: how-to-guide
+              text: "Managing your addresses"
+            - url: "../hlp_BA_CONC_Currency.md"
+              itemType: concept
+              text: "Choosing your account currency"
+            - url: "../hlp_BA_CONC_Notifications.md"
+              itemType: concept
+              text: "Stay on top of your notifications"
+            - url: "../hlp_BA_CONC_AccountsSummary.md"
+              itemType: concept
+              text: "Get the big picture from the Accounts summary page"
+            - url: "../hlp_BA_CONC_MgrAcctOverview.md"
+              itemType: concept
+              text: "Monitor all accounts from the Manager account overview"
+            - url: "../hlp_BA_CONC_PendingAccount.md"
+              itemType: concept
+              text: "Why is my account pending?"
+            - url: "../hlp_BA_CONC_AccountErrors.md"
+              itemType: concept
+              text: "Account errors"
+            - url: "../hlp_BA_CONC_AboutAccts.md"
+              itemType: concept
+              text: "How should I organize my accounts and campaigns?"
+        - title: "Share access"
+          links:
+            - url: "../hlp_BA_CONC_HierarchiesVersusMU.md"
+              itemType: concept
+              text: "Choosing between a hierarchy or multi-user access"
+            - url: "../hlp_BA_CONC_Hierarchies.md"
+              itemType: concept
+              text: "Hierarchies in Microsoft Advertising"
+            - url: "../hlp_BA_CONC_UserNamePermissions.md"
+              itemType: concept
+              text: "Managing your user name to access multiple accounts"
+            - url: "../hlp_BA_CONC_MultiAccount.md"
+              itemType: concept
+              text: "Linking to an existing account"
+            - url: "../hlp_BA_PROC_InviteNewUser.md"
+              itemType: how-to-guide
+              text: "How do I access Microsoft Advertising as an invited user?"
+            - url: "../hlp_BA_CONC_SSUserRoles.md"
+              itemType: concept
+              text: "How do I give someone access to my Microsoft Advertising account?"
+        - title: "Account tasks"
+          links:
+            - url: "../hlp_BA_CONC_AcctDeletion.md"
+              itemType: concept
+              text: "How do I delete my account?"
+            - url: "../hlp_BA_PROC_DeleteAcct.md"
+              itemType: how-to-guide
+              text: "If an account is deactivated or deleted"
+            - url: "../hlp_BA_PROC_ChangePassword.md"
+              itemType: how-to-guide
+              text: "Change my password or user name"
+            - url: "../hlp_BA_PROC_EditMySettings.md"
+              itemType: how-to-guide
+              text: "Change contact information"
+            - url: "../hlp_BA_PROC_EmailNotifications.md"
+              itemType: how-to-guide
+              text: "Setting email preferences"
+            - url: "../hlp_BA_PROC_CreateAcctSelfServe.md"
+              itemType: how-to-guide
+              text: "Create additional accounts"
+        - title: "Account security"
+          links:
+            - url: "../hlp_BA_CONC_SecurityBestPractices.md"
+              itemType: concept
+              text: "Best practices to help protect your Microsoft Advertising account"
+    - items:
+        - title: "Other topics"
+          links:
+            - url: "../hlp_BA_CONC_Redesign.md"
+              itemType: concept
+              text: "New campaign creation experience goal selections"
