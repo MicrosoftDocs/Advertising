@@ -1,0 +1,279 @@
+### YamlMime:Hub
+
+title: "Policies and agreements"
+summary: "Review advertising policies, agreements, and related resources."
+brand: m365
+
+metadata:
+  title: "Policies and agreements - Microsoft Advertising"
+  description: "Review advertising policies, agreements, and related resources."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Additional policies and agreements (1 of 2)"
+      links:
+        - url: "../hlp_BA_CONC_PublisherPreferences.md"
+          itemType: concept
+          text: "Microsoft publisher preferences"
+        - url: "hlp_BA_CONC_Policy_Agreement_Arbitration.md"
+          itemType: concept
+          text: "Arbitration Agreement and Class Action Waiver (united States)"
+        - url: "hlp_BA_CONC_Policy_TrafficQuality.md"
+          itemType: concept
+          text: "Traffic Quality Center"
+        - url: "hlp_BA_CONC_Policy_DisapprovedHealthcareProdSupp.md"
+          itemType: concept
+          text: "Disapproved Healthcare Products and Supplements"
+        - url: "hlp_BA_CONC_Policy_MonetizePDF.md"
+          itemType: concept
+          text: "Microsoft Monetize Advertising Agreement"
+        - url: "hlp_BA_CONC_Policy_InvestPDF.md"
+          itemType: concept
+          text: "Microsoft Standard Terms for Media Buyers"
+        - url: "hlp_BA_CONC_Policy_CuratePDF.md"
+          itemType: concept
+          text: "Microsoft Curate Advertising Agreement"
+        - url: "hlp_BA_CONC_Policy_ClickMeasurement.md"
+          itemType: concept
+          text: "Microsoft Advertising Click Measurement: Description of Methodology"
+        - url: "hlp_BA_CONC_Policy_ChangeLog.md"
+          itemType: concept
+          text: "Microsoft Advertising Policies Change Log"
+        - url: "hlp_BA_CONC_Policy_AgreementPDF.md"
+          itemType: concept
+          text: "Microsoft Advertising Agreement"
+        - url: "hlp_BA_CONC_Policy_LanguageTOC.md"
+          itemType: concept
+          text: "Microsoft Advertising Policies"
+        - url: "hlp_BA_CONC_Policy_Agreement_ChangeLog.md"
+          itemType: concept
+          text: "Microsoft Advertising Agreement Change Log"
+    - title: "Additional policies and agreements (2 of 2)"
+      links:
+        - url: "hlp_BA_CONC_Policy_Agreement_CurateChangeLog.md"
+          itemType: concept
+          text: "Microsoft Curate Advertising Agreement Change Log"
+        - url: "hlp_BA_CONC_Policy_Agreement_MonetizeChangeLog.md"
+          itemType: concept
+          text: "Microsoft Monetize Advertising Agreement Change Log"
+        - url: "hlp_BA_CONC_Policy_NielsenCustomer.md"
+          itemType: concept
+          text: "Nielsen Customer Terms and Conditions"
+        - url: "hlp_BA_CONC_Policy_PilotPrograms.md"
+          itemType: concept
+          text: "Pilot Programs Policies"
+        - url: "hlp_BA_CONC_Policy_Agreement_InvestChangeLog.md"
+          itemType: concept
+          text: "The Microsoft Standard Terms for Media Buyers Change Log"
+        - url: "hlp_BA_CONC_Policy_SearchDashboard.md"
+          itemType: concept
+          text: "Why is This URL in My Search Advertising Dashboard?"
+    - title: "Policies and guidelines (1 of 2)"
+      links:
+        - url: "hlp_BA_CONC_Policy_CreativeSpecs.md"
+          itemType: concept
+          text: "Creative Specs"
+        - url: "hlp_BA_CONC_Policy_IntellectualPolicies.md"
+          itemType: concept
+          text: "Intellectual Property Policies"
+        - url: "hlp_BA_CONC_Policy_ProductAdPolicies.md"
+          itemType: concept
+          text: "Product Ads Policies"
+        - url: "hlp_BA_CONC_Policy_AdExtensionPolicies.md"
+          itemType: concept
+          text: "Ad Extensions Policies"
+        - url: "hlp_BA_CONC_Policy_RestrictedContent.md"
+          itemType: concept
+          text: "Restricted Content"
+        - url: "hlp_BA_CONC_Policy_DisallowedContent.md"
+          itemType: concept
+          text: "Disallowed Content"
+        - url: "hlp_BA_CONC_Policy_RelevanceAndQuality.md"
+          itemType: concept
+          text: "Ad Relevance and Landing Page Quality"
+        - url: "hlp_BA_CONC_Policy_DuplicateAds.md"
+          itemType: concept
+          text: "Duplicate Ads in Search"
+        - url: "hlp_BA_CONC_Policy_GeneralAdRequirements.md"
+          itemType: concept
+          text: "General Ad Requirements"
+        - url: "hlp_BA_CONC_Policy_ImpactToYourMicrosoftAdsAccount.md"
+          itemType: concept
+          text: "What Happens When an Ad Policy is Violated"
+        - url: "hlp_BA_CONC_Policy_LegalPrivacyPersonalization.md"
+          itemType: concept
+          text: "Privacy and Personalization"
+        - url: "hlp_BA_CONC_Policy_Introduction.md"
+          itemType: concept
+          text: "Introduction to Microsoft Advertising Network Policies"
+    - title: "Policies and guidelines (2 of 2)"
+      links:
+        - url: "hlp_BA_CONC_Policy_MonetizeIVT.md"
+          itemType: concept
+          text: "Invalid Traffic — Monetize Policy & Claim Submission Process"
+    - title: "Other topics (1 of 5)"
+      links:
+        - url: "hlp_BA_CONC_Policy_RestrictedFinanceAU.md"
+          itemType: concept
+          text: "About Australia Financial Services verification"
+        - url: "hlp_BA_CONC_Policy_RestrictedAdult.md"
+          itemType: concept
+          text: "Adult Content"
+        - url: "hlp_BA_CONC_Policy_RestrictedAlcohol.md"
+          itemType: concept
+          text: "Alcohol"
+        - url: "hlp_BA_CONC_Policy_DisallowedEndangered.md"
+          itemType: concept
+          text: "Animals and Wildlife"
+        - url: "hlp_BA_CONC_Policy_DisallowedAreas.md"
+          itemType: concept
+          text: "Areas of Questionable Legality"
+        - url: "hlp_BA_CONC_Policy_RestrictedBeauty.md"
+          itemType: concept
+          text: "Beauty and Cosmetics"
+        - url: "hlp_BA_CONC_Policy_DisallowedSensitive.md"
+          itemType: concept
+          text: "Critical Events"
+        - url: "hlp_BA_CONC_Policy_RestrictedDating.md"
+          itemType: concept
+          text: "Dating and companionship"
+        - url: "hlp_BA_CONC_Policy_DisallowedDeceptive.md"
+          itemType: concept
+          text: "Deceptive Products and Services"
+        - url: "hlp_BA_CONC_Policy_DisallowedDrugs.md"
+          itemType: concept
+          text: "Drugs and Related Paraphernalia"
+        - url: "hlp_BA_CONC_Policy_RestrictedFinance.md"
+          itemType: concept
+          text: "Financial Services"
+        - url: "hlp_BA_CONC_Policy_DisallowedFireworks.md"
+          itemType: concept
+          text: "Fireworks and Dangerous Materials"
+    - title: "Other topics (2 of 5)"
+      links:
+        - url: "hlp_BA_CONC_Policy_RestrictedFood.md"
+          itemType: concept
+          text: "Food Products"
+        - url: "hlp_BA_CONC_Policy_RestrictedGambling.md"
+          itemType: concept
+          text: "Gambling and games"
+        - url: "hlp_BA_CONC_Policy_RestrictedGov.md"
+          itemType: concept
+          text: "Government Services and Products"
+        - url: "hlp_BA_CONC_Policy_RestrictedPharma.md"
+          itemType: concept
+          text: "Healthcare and Pharmaceutical"
+        - url: "hlp_BA_CONC_policy_disallowedInaccessible.md"
+          itemType: concept
+          text: "Inaccessible site"
+        - url: "hlp_BA_CONC_Policy_DisallowedInformation.md"
+          itemType: concept
+          text: "Information Integrity and Misleading Content"
+        - url: "hlp_BA_CONC_Policy_RestrictedLegal.md"
+          itemType: concept
+          text: "Legal Services"
+        - url: "hlp_BA_CONC_Policy_DisallowedMalware.md"
+          itemType: concept
+          text: "Malware, Malicious and Unwanted Software, and Phishing"
+        - url: "hlp_BA_CONC_Policy_Agreement_MicrosoftAdvertising.md"
+          itemType: concept
+          text: "Microsoft Advertising Agreement"
+        - url: "hlp_BA_CONC_Policy_InvestImpactOverview.md"
+          itemType: concept
+          text: "Microsoft Advertising Contract Cut-over FAQ"
+        - url: "hlp_BA_CONC_Policy_DisallowedNonIndexed.md"
+          itemType: concept
+          text: "Non-Indexed Sites"
+        - url: "hlp_BA_CONC_Policy_RestrictedNudityandSuggestive.md"
+          itemType: concept
+          text: "Nudity and Suggestive Content"
+    - title: "Other topics (3 of 5)"
+      links:
+        - url: "hlp_BA_CONC_Policy_DisallowedOffensive.md"
+          itemType: concept
+          text: "Offensive, Harmful, or Violent Content"
+        - url: "hlp_BA_CONC_Policy_RestrictedOnline.md"
+          itemType: concept
+          text: "Online Gaming"
+        - url: "hlp_BA_CONC_Policy_RestrictedOther.md"
+          itemType: concept
+          text: "Other Market Restricted Products and Services"
+        - url: "hlp_BA_CONC_Policy_RestrictedPeople.md"
+          itemType: concept
+          text: "People Finder and Research Sites"
+        - url: "hlp_BA_CONC_Policy_DisallowedPiracy.md"
+          itemType: concept
+          text: "Piracy"
+        - url: "hlp_BA_CONC_Policy_RestrictedPolitical.md"
+          itemType: concept
+          text: "Political content"
+        - url: "hlp_BA_CONC_Policy_RestrictedPricing.md"
+          itemType: concept
+          text: "Pricing"
+        - url: "hlp_BA_CONC_Policy_RestrictedThirdParty.md"
+          itemType: concept
+          text: "Promotion of third-party products and services"
+        - url: "hlp_BA_CONC_Policy_RestrictedPsychics.md"
+          itemType: concept
+          text: "Psychics, Tarot Reading, and Mediums"
+        - url: "hlp_BA_CONC_Policy_RestrictedPublic.md"
+          itemType: concept
+          text: "Public Service Announcements (psa) and Awareness Campaigns"
+        - url: "hlp_BA_CONC_Policy_RestrictedReligious.md"
+          itemType: concept
+          text: "Religious Content"
+        - url: "../hlp_BA_CONC_SmartCamps_Policies.md"
+          itemType: concept
+          text: "Smart campaigns: Microsoft Advertising policies"
+    - title: "Other topics (4 of 5)"
+      links:
+        - url: "hlp_BA_CONC_Policy_RestrictedSoft.md"
+          itemType: concept
+          text: "Software Download Products and Services, Freeware, and Shareware"
+        - url: "hlp_BA_CONC_Policy_RestrictedSolicit.md"
+          itemType: concept
+          text: "Solicitation of Funds and Fund-Raising"
+        - url: "hlp_BA_CONC_Policy_RestrictedSurveillanceProducts.md"
+          itemType: concept
+          text: "Surveillance Products and Services"
+        - url: "hlp_BA_CONC_Policy_RestrictedTattoo.md"
+          itemType: concept
+          text: "Tattoos and Body Piercings"
+        - url: "hlp_BA_CONC_Policy_TextGuidelines.md"
+          itemType: concept
+          text: "Text Guidelines"
+        - url: "hlp_BA_CONC_Policy_RestrictedTicket.md"
+          itemType: concept
+          text: "Ticket Reselling"
+        - url: "hlp_BA_CONC_Policy_DisallowedTobacco.md"
+          itemType: concept
+          text: "Tobacco and Vaping Products"
+        - url: "hlp_BA_CONC_Policy_RestrictedTolled.md"
+          itemType: concept
+          text: "Tolled Numbers"
+        - url: "hlp_BA_CONC_Policy_DisallowedTrafficking.md"
+          itemType: concept
+          text: "Trafficking or Exploitation"
+        - url: "hlp_BA_CONC_Policy_RestrictedTravel.md"
+          itemType: concept
+          text: "Travel"
+        - url: "hlp_BA_CONC_Policy_UnderstandingViolation.md"
+          itemType: concept
+          text: "Understanding Egregious Violation Suspensions"
+        - url: "hlp_BA_CONC_Policy_StrikeViolations.md"
+          itemType: concept
+          text: "Understanding Strike Violations"
+    - title: "Other topics (5 of 5)"
+      links:
+        - url: "hlp_BA_CONC_Policy_DisallowedUnregulated.md"
+          itemType: concept
+          text: "Unmoderated User-Generated Content"
+        - url: "hlp_BA_CONC_Policy_RestrictedWeapons.md"
+          itemType: concept
+          text: "Weapons, Firearms, and Ammunition"

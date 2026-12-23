@@ -1,6 +1,8 @@
 items:
   - name: "Additional help"
-    href: index.md
+    href: index.yml
+  - name: Glossary
+    href: glossary.md
   - name: "Other topics"
     items:
     - name: "A note about how we verify our advertisers"
@@ -217,5 +219,3 @@ items:
       href: ../hlp_BA_CONC_AboutTheAPI.md
     - name: "Where do I find the UET tag tracking code in Microsoft Advertising?"
       href: ../hlp_BA_PROC_UETv2FindTag.md
-  - name: Glossary
-    href: glossary.md

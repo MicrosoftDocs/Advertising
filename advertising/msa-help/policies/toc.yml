@@ -1,6 +1,6 @@
 items:
   - name: "Policies and agreements"
-    href: index.md
+    href: index.yml
   - name: "Additional policies and agreements"
     items:
     - name: "Microsoft publisher preferences"
@@ -39,6 +39,34 @@ items:
       href: hlp_BA_CONC_Policy_Agreement_InvestChangeLog.md
     - name: "Why is This URL in My Search Advertising Dashboard?"
       href: hlp_BA_CONC_Policy_SearchDashboard.md
+  - name: "Policies and guidelines"
+    items:
+    - name: "Creative Specs"
+      href: hlp_BA_CONC_Policy_CreativeSpecs.md
+    - name: "Intellectual Property Policies"
+      href: hlp_BA_CONC_Policy_IntellectualPolicies.md
+    - name: "Product Ads Policies"
+      href: hlp_BA_CONC_Policy_ProductAdPolicies.md
+    - name: "Ad Extensions Policies"
+      href: hlp_BA_CONC_Policy_AdExtensionPolicies.md
+    - name: "Restricted Content"
+      href: hlp_BA_CONC_Policy_RestrictedContent.md
+    - name: "Disallowed Content"
+      href: hlp_BA_CONC_Policy_DisallowedContent.md
+    - name: "Ad Relevance and Landing Page Quality"
+      href: hlp_BA_CONC_Policy_RelevanceAndQuality.md
+    - name: "Duplicate Ads in Search"
+      href: hlp_BA_CONC_Policy_DuplicateAds.md
+    - name: "General Ad Requirements"
+      href: hlp_BA_CONC_Policy_GeneralAdRequirements.md
+    - name: "What Happens When an Ad Policy is Violated"
+      href: hlp_BA_CONC_Policy_ImpactToYourMicrosoftAdsAccount.md
+    - name: "Privacy and Personalization"
+      href: hlp_BA_CONC_Policy_LegalPrivacyPersonalization.md
+    - name: "Introduction to Microsoft Advertising Network Policies"
+      href: hlp_BA_CONC_Policy_Introduction.md
+    - name: "Invalid Traffic — Monetize Policy & Claim Submission Process"
+      href: hlp_BA_CONC_Policy_MonetizeIVT.md
   - name: "Other topics"
     items:
     - name: "About Australia Financial Services verification"
@@ -141,31 +169,3 @@ items:
       href: hlp_BA_CONC_Policy_DisallowedUnregulated.md
     - name: "Weapons, Firearms, and Ammunition"
       href: hlp_BA_CONC_Policy_RestrictedWeapons.md
-  - name: "Policies and guidelines"
-    items:
-    - name: "Creative Specs"
-      href: hlp_BA_CONC_Policy_CreativeSpecs.md
-    - name: "Intellectual Property Policies"
-      href: hlp_BA_CONC_Policy_IntellectualPolicies.md
-    - name: "Product Ads Policies"
-      href: hlp_BA_CONC_Policy_ProductAdPolicies.md
-    - name: "Ad Extensions Policies"
-      href: hlp_BA_CONC_Policy_AdExtensionPolicies.md
-    - name: "Restricted Content"
-      href: hlp_BA_CONC_Policy_RestrictedContent.md
-    - name: "Disallowed Content"
-      href: hlp_BA_CONC_Policy_DisallowedContent.md
-    - name: "Ad Relevance and Landing Page Quality"
-      href: hlp_BA_CONC_Policy_RelevanceAndQuality.md
-    - name: "Duplicate Ads in Search"
-      href: hlp_BA_CONC_Policy_DuplicateAds.md
-    - name: "General Ad Requirements"
-      href: hlp_BA_CONC_Policy_GeneralAdRequirements.md
-    - name: "What Happens When an Ad Policy is Violated"
-      href: hlp_BA_CONC_Policy_ImpactToYourMicrosoftAdsAccount.md
-    - name: "Privacy and Personalization"
-      href: hlp_BA_CONC_Policy_LegalPrivacyPersonalization.md
-    - name: "Introduction to Microsoft Advertising Network Policies"
-      href: hlp_BA_CONC_Policy_Introduction.md
-    - name: "Invalid Traffic — Monetize Policy & Claim Submission Process"
-      href: hlp_BA_CONC_Policy_MonetizeIVT.md

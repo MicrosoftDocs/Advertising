@@ -1,0 +1,655 @@
+### YamlMime:Hub
+
+title: "Manage ads"
+summary: "Build and run campaigns, ad groups, ads, keywords, extensions, and audience targeting."
+brand: m365
+
+metadata:
+  title: "Manage ads - Microsoft Advertising"
+  description: "Build and run campaigns, ad groups, ads, keywords, extensions, and audience targeting."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/18/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  sections:
+    - items:
+        - title: "Fix ad approval issues"
+          links:
+            - url: "../hlp_BA_CONC_EditorialStatus.md"
+              itemType: concept
+              text: "Delivery status"
+            - url: "../hlp_BA_CONC_EditProcess.md"
+              itemType: concept
+              text: "The editorial review"
+            - url: "../hlp_BA_CONC_ApprovedLimited.md"
+              itemType: concept
+              text: "What does Approved Limited status mean?"
+            - url: "../hlp_BA_CONC_EditorialGuidelines.md"
+              itemType: concept
+              text: "Microsoft Advertising policies"
+            - url: "../hlp_BA_PROC_RequestException.md"
+              itemType: how-to-guide
+              text: "How do I challenge a disapproval?"
+            - url: "../hlp_BA_CONC_EditorialDisapprovalReasons.md"
+              itemType: concept
+              text: "Fix a Disapproved or Approved Limited status"
+        - title: "Add more info to your ad (1 of 3)"
+          links:
+            - url: "../hlp_BA_CONC_AboutAdExtensions.md"
+              itemType: concept
+              text: "About ad extensions"
+            - url: "../hlp_BA_PROC_SmartCropping.md"
+              itemType: how-to-guide
+              text: "About smart image cropping"
+            - url: "../hlp_BA_CONC_StockImages.md"
+              itemType: concept
+              text: "About stock images"
+            - url: "../hlp_BA_PROC_AddActionExtension.md"
+              itemType: how-to-guide
+              text: "Action extensions: Add a call to action button with action extensions"
+            - url: "../hlp_BA_CONC_GetARideExtension.md"
+              itemType: concept
+              text: "Add a Get a Ride icon to your ad"
+            - url: "../hlp_BA_PROC_AddImageExtension.md"
+              itemType: how-to-guide
+              text: "Add images to your ad with image extensions"
+            - url: "../hlp_BA_CONC_AdExtensionAppExtension.md"
+              itemType: concept
+              text: "App extensions: Promote and link to your apps"
+            - url: "../hlp_BA_PROC_AddCallExtension.md"
+              itemType: how-to-guide
+              text: "Call extensions: Add a phone number"
+            - url: "../hlp_BA_PROC_AddCalloutExtension.md"
+              itemType: how-to-guide
+              text: "Callout extensions: Highlight your store's products or offers"
+            - url: "../hlp_BA_CONC_AutomatedExtensions.md"
+              itemType: concept
+              text: "Enhance ads with automated extensions"
+            - url: "../hlp_BA_CONC_ProductAds_AutomatedExtensions.md"
+              itemType: concept
+              text: "Enhance Product ads with automated extensions"
+            - url: "../hlp_BA_PROC_AddFilterLinkExtension.md"
+              itemType: how-to-guide
+              text: "Filter link extensions: Add clickable product or feature categories"
+        - title: "Add more info to your ad (2 of 3)"
+          links:
+            - url: "../hlp_BA_CONC_CallNLocExtensions.md"
+              itemType: concept
+              text: "How call and location extensions work together"
+            - url: "../hlp_BA_CONC_ImageGuidelines.md"
+              itemType: concept
+              text: "Image guidelines and policies"
+            - url: "../hlp_BA_PROC_AddLocationExtension.md"
+              itemType: how-to-guide
+              text: "Location extensions: Show your business address"
+            - url: "../hlp_BA_PROC_AddLogoExtension.md"
+              itemType: how-to-guide
+              text: "Logo extensions: Add a logo to your ad"
+            - url: "../hlp_BA_PROC_AutomatedExtensionsOptOut.md"
+              itemType: how-to-guide
+              text: "Opting out of Automated Extensions"
+            - url: "../hlp_BA_PROC_AddPriceExtension.md"
+              itemType: how-to-guide
+              text: "Price extensions: Add prices of your products or services"
+            - url: "../hlp_BA_PROC_AddPromotionExtension.md"
+              itemType: how-to-guide
+              text: "Promotion extensions: Highlight special offers for different occasions"
+            - url: "../hlp_BA_PROC_AddReviewExtension.md"
+              itemType: how-to-guide
+              text: "Review extensions: Share positive reviews"
+            - url: "../hlp_BA_CONC_AboutAdExtensionScheduling.md"
+              itemType: concept
+              text: "Set up ad extensions scheduling"
+            - url: "../hlp_BA_PROC_AddSitelinkExtension.md"
+              itemType: how-to-guide
+              text: "Sitelink extensions: Take people to specific pages on your website"
+            - url: "../hlp_BA_PROC_AddStructuredSnippetExtension.md"
+              itemType: how-to-guide
+              text: "Structured snippet extensions: Add snippets that highlight your store's products or offers"
+            - url: "../hlp_BA_PROC_AddVideoExtension.md"
+              itemType: how-to-guide
+              text: "Video extensions: Express your brand identity"
+        - title: "Add more info to your ad (3 of 3)"
+          links:
+            - url: "../hlp_BA_CONC_MerchantRatings.md"
+              itemType: concept
+              text: "What are merchant ratings?"
+        - title: "Dynamically generate text ads"
+          links:
+            - url: "../hlp_BA_PROC_Feeds_WorkingWith.md"
+              itemType: how-to-guide
+              text: "Business data feeds"
+            - url: "../hlp_BA_CONC_AdCustomizer_RSA.md"
+              itemType: concept
+              text: "About ad customizer for ads"
+            - url: "../hlp_BA_CONC_Feeds_AdCustomizers.md"
+              itemType: concept
+              text: "About ad customizer feeds"
+            - url: "../hlp_BA_CONC_AboutParametersKeyWord.md"
+              itemType: concept
+              text: "Dynamic text: Capitalization of the keyword placeholder"
+            - url: "../hlp_BA_CONC_AboutParameters.md"
+              itemType: concept
+              text: "Automatically customize your ads with dynamic text parameters"
+            - url: "../hlp_BA_CONC_ResponsiveLocation.md"
+              itemType: concept
+              text: "Location insertion for Responsive Search ads and Multimedia ads"
+        - title: "Lodging campaigns"
+          links:
+            - url: "../hlp_BA_CONC_HotelAds_LodgingCategories.md"
+              itemType: concept
+              text: "Lodging property categories"
+            - url: "../hlp_BA_PROC_HotelAds_BulkEdit.md"
+              itemType: how-to-guide
+              text: "Making bulk changes to your properties"
+            - url: "../hlp_BA_CONC_HotelAds_PPA.md"
+              itemType: concept
+              text: "About Property Promotion ads"
+            - url: "../hlp_BA_CONC_HotelAds_Intro.md"
+              itemType: concept
+              text: "About Hotel Price ads (HPA)"
+            - url: "../hlp_BA_CONC_HotelCampaigns.md"
+              itemType: concept
+              text: "About Lodging campaigns"
+            - url: "../hlp_BA_CONC_HotelAds_PropertyCenter.md"
+              itemType: concept
+              text: "About Property Center"
+        - title: "Vertical ads"
+          links:
+            - url: "../hlp_BA_CONC_VAPinnedCallExt.md"
+              itemType: concept
+              text: "Pinned call extensions for Vertical ads"
+            - url: "../hlp_BA_CONC_Feeds_Optimization.md"
+              itemType: concept
+              text: "About tracking templates and conversion goals for Vertical ads"
+            - url: "../hlp_BA_CONC_Feeds_Reporting.md"
+              itemType: concept
+              text: "Feed item reporting for Vertical ads"
+            - url: "../hlp_BA_CONC_Feeds_ToursActivities.md"
+              itemType: concept
+              text: "Use Tours and Activities ads to showcase specific tours and activities"
+            - url: "../hlp_BA_CONC_Feeds_ProfessionalServices.md"
+              itemType: concept
+              text: "Use Professional Services ads to showcase your professional services"
+            - url: "../hlp_BA_CONC_Feeds_Cruises.md"
+              itemType: concept
+              text: "Use Cruise ads to showcase your cruise vacations"
+            - url: "../hlp_BA_CONC_Feeds_CreditCards.md"
+              itemType: concept
+              text: "Use Credit Card ads to showcase your products and promotions"
+            - url: "../hlp_BA_CONC_Feeds_JobListing.md"
+              itemType: concept
+              text: "Use Job Listing ads to connect your customers to the right job offerings"
+            - url: "../hlp_BA_CONC_Feeds_Autos.md"
+              itemType: concept
+              text: "Use Automotive ads to showcase your models and inventory"
+            - url: "../hlp_BA_CONC_AboutVerticalAds.md"
+              itemType: concept
+              text: "Vertical ads"
+        - title: "Keyword basics"
+          links:
+            - url: "../hlp_BA_CONC_BroadMatch.md"
+              itemType: concept
+              text: "About broad match"
+            - url: "../hlp_BA_CONC_Normalization.md"
+              itemType: concept
+              text: "About duplicate keywords"
+            - url: "../hlp_BA_CONC_MatchOptions.md"
+              itemType: concept
+              text: "What are keyword match types, and how do I use them?"
+            - url: "../hlp_BA_CONC_NewAd_BuildCampaign_Keywords.md"
+              itemType: concept
+              text: "Build your campaign: Improve keywords"
+        - title: "Choose your keywords"
+          links:
+            - url: "../hlp_BA_PROC_AddKeywordsOrder.md"
+              itemType: how-to-guide
+              text: "How to add or delete keywords"
+            - url: "../hlp_BA_CONC_AboutKW.md"
+              itemType: concept
+              text: "What are keywords and how should I build my keyword list?"
+        - title: "Get keyword suggestions"
+          links:
+            - url: "../hlp_BA_CONC_KeywordPlannerIntro.md"
+              itemType: concept
+              text: "How to use keyword planner"
+            - url: "../hlp_BA_CONC_AboutSuggestionsOpportunities.md"
+              itemType: concept
+              text: "Improve campaign performance with Microsoft Advertising Suggestions"
+            - url: "../hlp_BA_CONC_KeywordPlanner_StatisticsTrafficEstimates.md"
+              itemType: concept
+              text: "Understanding your keyword planner statistics and traffic estimates"
+            - url: "../hlp_BA_PROC_SearchTerm.md"
+              itemType: how-to-guide
+              text: "Add the words people are searching for as keywords or negative keywords"
+        - title: "Use negative keywords"
+          links:
+            - url: "../hlp_BA_CONC_IntentionalNKWConflicts.md"
+              itemType: concept
+              text: "Understanding negative keyword conflicts and their reports"
+            - url: "../hlp_BA_PROC_AddNegativeKeywords.md"
+              itemType: how-to-guide
+              text: "How to add keywords that won't trigger my ads (negative keywords)"
+            - url: "../hlp_BA_CONC_AboutNegativeKeywords.md"
+              itemType: concept
+              text: "Learn about using negative keywords to get to the right customers"
+        - title: "Manage your budget"
+          links:
+            - url: "../hlp_BA_PROC_AlertBudgetDepleted.md"
+              itemType: how-to-guide
+              text: "Fix the Campaign out of budget/Budget pause status"
+            - url: "../hlp_BA_CONC_LimitedOrOutBudget.md"
+              itemType: concept
+              text: "What can I do to change Eligible (limited) or Out of Budget delivery status?"
+            - url: "../hlp_BA_CONC_BudgetLimit.md"
+              itemType: concept
+              text: "What if I reach my daily budget limit?"
+            - url: "../hlp_BA_CONC_SharedBudgets.md"
+              itemType: concept
+              text: "Share a budget across multiple campaigns"
+            - url: "../hlp_BA_CONC_AboutBudgetType.md"
+              itemType: concept
+              text: "Discover your budget options"
+            - url: "../hlp_BA_CONC_BudgetCenter.md"
+              itemType: concept
+              text: "About Budget Center"
+        - title: "Choose your bid amount"
+          links:
+            - url: "../hlp_BA_CONC_BidStrategy.md"
+              itemType: concept
+              text: "Let Microsoft Advertising manage your bids with bid strategies"
+            - url: "../hlp_BA_CONC_SettingsGrid_BulkBidAdjustment.md"
+              itemType: concept
+              text: "Managing bid adjustments in bulk"
+            - url: "../hlp_BA_CONC_BidStrategy_Portfolio.md"
+              itemType: concept
+              text: "Portfolio bid strategies: Auto-bidding for performance goals"
+            - url: "../hlp_BA_CONC_SeasonalityAdjustments.md"
+              itemType: concept
+              text: "Seasonality adjustments for auto-bidding"
+            - url: "../hlp_BA_CONC_AboutAdvancedBidding.md"
+              itemType: concept
+              text: "How to target my customers by adjusting my bids"
+            - url: "../hlp_BA_PROC_ChgSettings.md"
+              itemType: how-to-guide
+              text: "Change your status, bid, and other settings"
+            - url: "../hlp_BA_CONC_bidLandscape.md"
+              itemType: concept
+              text: "Bid landscape: View impression and cost simulations before changing your bid"
+            - url: "../hlp_BA_CONC_BiddingStrategy.md"
+              itemType: concept
+              text: "Did I bid high enough?"
+            - url: "../hlp_BA_CONC_NewAd_RefineBids.md"
+              itemType: concept
+              text: "Refine your bids"
+            - url: "../hlp_BA_CONC_DataExclusions.md"
+              itemType: concept
+              text: "Data exclusions for auto-bidding"
+        - title: "Experiment with your campaigns"
+          links:
+            - url: "../hlp_BA_CONC_Experiments_PerformanceMaxBestPractices.md"
+              itemType: concept
+              text: "Best practices and FAQs for Performance Max Upgrade and Uplift experiments"
+            - url: "../hlp_BA_CONC_Experiments_BestPractices.md"
+              itemType: concept
+              text: "Optimization experiments best practices and FAQs"
+            - url: "../hlp_BA_CONC_Experiments_About.md"
+              itemType: concept
+              text: "Create and manage an Optimization experiment"
+            - url: "../hlp_BA_CONC_Experiments_Upgrade.md"
+              itemType: concept
+              text: "Create and evaluate a Performance Max Upgrade experiment"
+            - url: "../hlp_BA_CONC_Experiments_Uplift.md"
+              itemType: concept
+              text: "Create and evaluate a Performance Max Uplift experiment"
+        - title: "Automate campaigns"
+          links:
+            - url: "../hlp_BA_PROC_AutoRuleManage.md"
+              itemType: how-to-guide
+              text: "Edit, pause, or delete automated rules"
+            - url: "../hlp_BA_CONC_AutoRuleExamples.md"
+              itemType: concept
+              text: "Ways to use automated rules"
+            - url: "../hlp_BA_CONC_AutoRuleIntro.md"
+              itemType: concept
+              text: "Save time by automating your campaign"
+        - title: "Bulk upload"
+          links:
+            - url: "../hlp_BA_CONC_ManageDownloadEmails.md"
+              itemType: concept
+              text: "Manage bulk download emails"
+            - url: "../hlp_BA_CONC_BulkUploadErrors.md"
+              itemType: concept
+              text: "What does this bulk upload error mean?"
+            - url: "../hlp_BA_CONC_BulkUpload.md"
+              itemType: concept
+              text: "Upload an edited spreadsheet"
+            - url: "../hlp_BA_CONC_BulkEditing.md"
+              itemType: concept
+              text: "How do I edit my downloaded spreadsheet for bulk upload?"
+            - url: "../hlp_BA_CONC_BulkDownload.md"
+              itemType: concept
+              text: "Download a spreadsheet for bulk upload"
+            - url: "../hlp_BA_CONC_AboutBulk.md"
+              itemType: concept
+              text: "Make updates across accounts with bulk upload"
+        - title: "Basics of audience targeting"
+          links:
+            - url: "../hlp_BA_CONC_Audiences_AudienceStatus.md"
+              itemType: concept
+              text: "What's my audience targeting status?"
+            - url: "../hlp_BA_CONC_Audiences_AssociateAdGroup.md"
+              itemType: concept
+              text: "Associate audiences with ad groups or campaigns"
+            - url: "../hlp_BA_CONC_Audiences_CreateAudience.md"
+              itemType: concept
+              text: "Create an audience"
+            - url: "../hlp_BA_CONC_Audiences_WhatIs.md"
+              itemType: concept
+              text: "What is audience targeting?"
+            - url: "../hlp_BA_CONC_AudienceSignals.md"
+              itemType: concept
+              text: "About audience signals"
+        - title: "Types of audiences (1 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_Audiences_CopilotGeneration.md"
+              itemType: concept
+              text: "Audience generation with Copilot"
+            - url: "../hlp_BA_CONC_Audiences_ImpressionRemarketing.md"
+              itemType: concept
+              text: "Impression-based remarketing: Reach people who have viewed your ads"
+            - url: "../hlp_BA_CONC_PredictiveTargeting.md"
+              itemType: concept
+              text: "Predictive targeting"
+            - url: "../hlp_BA_CONC_Audiences_CustomCombo.md"
+              itemType: concept
+              text: "Combined lists: Mix and match audiences to reach just the right customers"
+            - url: "../hlp_BA_CONC_Audiences_CustomerMatch.md"
+              itemType: concept
+              text: "Customer match: Use your own data to find customers"
+            - url: "../hlp_BA_CONC_Audiences_SimilarAudience.md"
+              itemType: concept
+              text: "Similar audiences: Reach a wider qualified set of customers"
+            - url: "../hlp_BA_CONC_LinkedInTargeting.md"
+              itemType: concept
+              text: "LinkedIn profile targeting"
+            - url: "../hlp_BA_CONC_UET_Remarketing.md"
+              itemType: concept
+              text: "Remarketing lists based on UET parameters"
+            - url: "../hlp_BA_CONC_Audiences_ProductAudience.md"
+              itemType: concept
+              text: "Dynamic remarketing lists: Remarketing for products"
+            - url: "../hlp_BA_CONC_Audiences_CustomAudience.md"
+              itemType: concept
+              text: "Custom audiences: Create richer user segments with your own data"
+            - url: "../hlp_BA_CONC_Audiences_InMarketAudience.md"
+              itemType: concept
+              text: "In-market audiences: Reach people who are ready to buy"
+            - url: "../hlp_BA_CONC_Audiences_SystemGenerated.md"
+              itemType: concept
+              text: "Auto-generated remarketing lists"
+    - items:
+        - title: "Types of audiences (2 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_Audiences_Remarketing.md"
+              itemType: concept
+              text: "Remarketing: Target people who have visited your site before"
+            - url: "../hlp_BA_CONC_Audiences_Options.md"
+              itemType: concept
+              text: "What are my options for audiences?"
+            - url: "../hlp_BA_CONC_Audiences_CustomSegments.md"
+              itemType: concept
+              text: "Custom segments: Reach your ideal audience based on their interests and behaviors"
+        - title: "Optimize for audience targeting"
+          links:
+            - url: "../hlp_BA_CONC_Audiences_ViewData.md"
+              itemType: concept
+              text: "Where do I view audience performance data?"
+            - url: "../hlp_BA_CONC_Audiences_TargetSettings.md"
+              itemType: concept
+              text: "How do I edit the targeting setting for an association?"
+            - url: "../hlp_BA_CONC_Audiences_Status.md"
+              itemType: concept
+              text: "Enable, pause, and delete audience associations"
+            - url: "../hlp_BA_CONC_Audiences_BidBoost.md"
+              itemType: concept
+              text: "Set up bid boost"
+            - url: "../hlp_BA_CONC_Audiences_Optimize.md"
+              itemType: concept
+              text: "Optimize for audience targeting"
+        - title: "Basics of Shopping campaigns (1 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_BSC_AboutProductGroups.md"
+              itemType: concept
+              text: "Understand and use product groups"
+            - url: "../hlp_BA_CONC_BMCProductCategores.md"
+              itemType: concept
+              text: "What are product categories?"
+            - url: "../hlp_BA_CONC_productAdBestPractices.md"
+              itemType: concept
+              text: "Best practices for Microsoft Shopping campaigns and Product ads"
+            - url: "../hlp_BA_CONC_BSC_Overview.md"
+              itemType: concept
+              text: "What are the benefits of Shopping campaigns?"
+            - url: "../hlp_BA_CONC_AboutBingMerchantCenter.md"
+              itemType: concept
+              text: "What is Microsoft Merchant Center?"
+            - url: "../hlp_BA_CONC_BSC_GetStarted.md"
+              itemType: concept
+              text: "Get started with Microsoft Shopping campaigns"
+            - url: "../hlp_BA_CONC_BSC_SmartShopping.md"
+              itemType: concept
+              text: "About Smart Shopping campaigns"
+            - url: "../hlp_BA_CONC_BSC_ShoppingSubscriptions.md"
+              itemType: concept
+              text: "Advertise software subscriptions with Microsoft Shopping campaigns"
+            - url: "../hlp_BA_PROC_CreateProductTargetAndAd.md"
+              itemType: how-to-guide
+              text: "Create Product ads in a Shopping campaign"
+            - url: "../hlp_BA_CONC_MMCTraining.md"
+              itemType: concept
+              text: "Microsoft Merchant Center Training"
+            - url: "../hlp_BA_CONC_ProductAds_MinBid.md"
+              itemType: concept
+              text: "Minimum bid for Microsoft Shopping campaigns"
+            - url: "../hlp_BA_CONC_AboutProductAds.md"
+              itemType: concept
+              text: "What are Product ads?"
+        - title: "Basics of Shopping campaigns (2 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_BSC_Error.md"
+              itemType: concept
+              text: "Why are my Shopping and Performance Max campaigns showing the “Product offers not found” error?"
+        - title: "Create a store and feed"
+          links:
+            - url: "../hlp_BA_CONC_BMC_UCP.md"
+              itemType: concept
+              text: "Make your store Universal Commerce Protocol (UCP) ready"
+            - url: "../hlp_BA_CONC_BMC_StructuredDataMarkup.md"
+              itemType: concept
+              text: "Using structured data markup"
+            - url: "../hlp_BA_PROC_ClaimYourDomain.md"
+              itemType: how-to-guide
+              text: "Verify and claim your website's URL"
+            - url: "../hlp_BA_PROC_CreateBingMerchantCenterStore.md"
+              itemType: how-to-guide
+              text: "Create a Microsoft Merchant Center store"
+            - url: "../hlp_BA_CONC_BMC_GMCImportIntro.md"
+              itemType: concept
+              text: "Import your Google Merchant Center product offers to Microsoft Merchant Center"
+            - url: "../hlp_BA_CONC_BMC_MerchantPromo.md"
+              itemType: concept
+              text: "Merchant promotions"
+            - url: "../hlp_BA_CONC_BMCGoogleAttributes.md"
+              itemType: concept
+              text: "What Google feed file attributes can I use?"
+            - url: "../hlp_BA_CONC_AboutBingMerchantCenterCatalogFile.md"
+              itemType: concept
+              text: "Product attributes"
+            - url: "../hlp_BA_CONC_BMCWhatIsCatalog.md"
+              itemType: concept
+              text: "Creating and organizing Microsoft Shopping campaigns feed files"
+        - title: "Local Inventory Ads"
+          links:
+            - url: "../hlp_BA_CONC_LocalInventoryAds_Storefront.md"
+              itemType: concept
+              text: "About storefront hosting for Local Inventory Ads"
+            - url: "../hlp_BA_CONC_LocalInventoryAds_Reporting.md"
+              itemType: concept
+              text: "Using Local inventory ad reports"
+            - url: "../hlp_BA_CONC_LocalInventoryAds_Master.md"
+              itemType: concept
+              text: "Setting up Local inventory ads"
+            - url: "../hlp_BA_CONC_LocalInventoryAds_Intro.md"
+              itemType: concept
+              text: "What are Local Inventory Ads?"
+            - url: "../hlp_BA_CONC_LocalInventoryAds_ImportGMB.md"
+              itemType: concept
+              text: "Import business location data"
+        - title: "Optimize your product offers"
+          links:
+            - url: "../hlp_BA_CONC_BMC_PrestaShop.md"
+              itemType: concept
+              text: "Microsoft Advertising on PrestaShop: The Microsoft Ads and Listings module"
+            - url: "../hlp_BA_CONC_BMC_BigCommerce.md"
+              itemType: concept
+              text: "Microsoft Advertising on BigCommerce: The Microsoft Ads and Listings app"
+            - url: "../hlp_BA_CONC_BMC_Shopify.md"
+              itemType: concept
+              text: "Microsoft Advertising on Shopify: The Microsoft Channel app"
+            - url: "../hlp_BA_CONC_BSC_ShoppingTab.md"
+              itemType: concept
+              text: "About the Shopping Tab"
+            - url: "../hlp_BA_CONC_BMC_FreeShipping.md"
+              itemType: concept
+              text: "Free shipping settings"
+            - url: "../hlp_BA_CONC_BSC_ProductRatings.md"
+              itemType: concept
+              text: "What are Product Ratings?"
+            - url: "../hlp_BA_PROC_BMC_AddEmail.md"
+              itemType: how-to-guide
+              text: "Get email notifications for Microsoft Merchant Center"
+            - url: "../hlp_BA_PROC_BMC_ScheduleDownloadFeed.md"
+              itemType: how-to-guide
+              text: "Schedule downloading of feed files in Microsoft Merchant Center"
+            - url: "../hlp_BA_PROC_BMC_ProductInventoryFeed.md"
+              itemType: how-to-guide
+              text: "Submit online product inventory update feeds"
+            - url: "../hlp_BA_PROC_BMC_AutoItem.md"
+              itemType: how-to-guide
+              text: "Automatic item update"
+            - url: "../hlp_BA_CONC_BSC_ProductListings.md"
+              itemType: concept
+              text: "About Product listings"
+        - title: "Cooperative bidding"
+          links:
+            - url: "../hlp_BA_PROC_BMC_CoopBid.md"
+              itemType: how-to-guide
+              text: "About Shopping campaigns for brands"
+        - title: "What you need to know"
+          links:
+            - url: "../hlp_BA_CONC_ProductAds_Aggregator.md"
+              itemType: concept
+              text: "About aggregators"
+            - url: "../hlp_BA_CONC_BMC_DiagnosticReport.md"
+              itemType: concept
+              text: "Diagnostic report for untargeted offers in Microsoft Shopping campaigns"
+            - url: "../hlp_BA_CONC_BMC_Intro.md"
+              itemType: concept
+              text: "Microsoft Merchant Center"
+            - url: "../hlp_BA_CONC_BMC_FeedFiles.md"
+              itemType: concept
+              text: "About Microsoft Merchant Center feed files"
+            - url: "../hlp_BA_CONC_BMC_APIandFTP.md"
+              itemType: concept
+              text: "Using the API and FTP/SFTP in Microsoft Merchant Center"
+            - url: "../hlp_BA_CONC_BMCTax.md"
+              itemType: concept
+              text: "Microsoft Merchant Center feed tax policy"
+            - url: "../hlp_BA_CONC_BMCFTPRequirements.md"
+              itemType: concept
+              text: "What are the FTP/SFTP server requirements?"
+            - url: "../hlp_BA_CONC_BMCRejectedOffer.md"
+              itemType: concept
+              text: "My rejected offer is non-appealable. What do I do?"
+            - url: "../hlp_BA_CONC_BMCHowToAppeal.md"
+              itemType: concept
+              text: "How to appeal a rejected offer"
+            - url: "../hlp_BA_CONC_BMCErrorMessages.md"
+              itemType: concept
+              text: "Troubleshoot Microsoft Merchant Center errors"
+        - title: "Generative AI"
+          links:
+            - url: "../hlp_BA_CONC_AIContentTransparency.md"
+              itemType: concept
+              text: "About AI content labels and visible disclosures in Microsoft Advertising"
+            - url: "../hlp_BA_CONC_AIContentInAdvertising.md"
+              itemType: concept
+              text: "AI-generated and synthetic content in advertising"
+            - url: "../hlp_BA_CONC_CopilotMSAPlatform.md"
+              itemType: concept
+              text: "Copilot in Microsoft Advertising Platform"
+            - url: "../hlp_BA_CONC_GenerativeAITools.md"
+              itemType: concept
+              text: "Using generative AI to improve campaigns and find the answers you need"
+        - title: "Universal Event Tracking (UET) (1 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_UET_ModeledConversionsFAQ.md"
+              itemType: concept
+              text: "FAQ: Modeled conversions"
+            - url: "../hlp_BA_CONC_UET_ConsentFAQ.md"
+              itemType: concept
+              text: "FAQ: UET and user consent"
+            - url: "../hlp_BA_CONC_UET_FAQ_2.md"
+              itemType: concept
+              text: "FAQ: Universal Event Tracking"
+            - url: "../hlp_BA_CONC_UET_TCF.md"
+              itemType: concept
+              text: "Transparency and Consent Framework (TCF) for UET"
+            - url: "../hlp_BA_CONC_UET_DynamicConsentGTM.md"
+              itemType: concept
+              text: "Google Tag Manager template: Consent mode"
+            - url: "../hlp_BA_CONC_UET_Consent.md"
+              itemType: concept
+              text: "Setting up UET for Consent Mode"
+            - url: "../hlp_BA_CONC_UETv2SyntaxUpdate_2.md"
+              itemType: concept
+              text: "Update your UET tags to the new syntax"
+            - url: "../hlp_BA_PROC_UET_WebPlatform_2.md"
+              itemType: how-to-guide
+              text: "Set up UET tags using Shopify, WordPress.com, and other website platforms"
+            - url: "../hlp_BA_PROC_UET_TMS_2.md"
+              itemType: how-to-guide
+              text: "Set up UET tags using Google Tag Manager, Tealium, and other tag management systems"
+            - url: "../hlp_BA_CONC_UET_Clarity_CodeFree.md"
+              itemType: concept
+              text: "Code-free conversion goals with UET and Clarity"
+            - url: "../hlp_BA_CONC_UET_Clarity.md"
+              itemType: concept
+              text: "UET and Clarity integration"
+            - url: "../hlp_BA_CONC_UET_ConversionValueRules.md"
+              itemType: concept
+              text: "Conversion value rules"
+        - title: "Universal Event Tracking (UET) (2 of 2)"
+          links:
+            - url: "../hlp_BA_CONC_UET_Setup_Master_2.md"
+              itemType: concept
+              text: "Everything you need to know about setting up UET"
+            - url: "../hlp_BA_CONC_UETv2WhatIsTag_2.md"
+              itemType: concept
+              text: "What is UET and how can it help me?"
+        - title: "Other topics"
+          links:
+            - url: "../hlp_BA_CONC_FeedsAttributes_Autos.md"
+              itemType: concept
+              text: "Automotive listing inventory ads' dynamic data feeds"
+            - url: "../hlp_BA_CONC_FeedsAttributes_JobListing.md"
+              itemType: concept
+              text: "Job listing ads' dynamic data feeds"
+            - url: "../hlp_BA_CONC_HotelAds_Navigate.md"
+              itemType: concept
+              text: "Navigating Microsoft Hotel Center"

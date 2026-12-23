@@ -21,13 +21,13 @@ ROBOTS: NOINDEX, NOFOLLOW
 <p>Learn how to get your account up and running.</p>
 
 <ul>
-<li><a href="setup/index.md#explore-microsoft-advertising">Microsoft Advertising basics</a></li>
+<li><a href="setup/index.yml">Microsoft Advertising basics</a></li>
 <li><a href="hlp_BA_CONC_VidDirectory.md">Microsoft Advertising video tutorials</a></li>
-<li><a href="setup/index.md#set-up-a-new-campaign">Create ads and campaigns</a></li>
-<li><a href="setup/index.md#show-ads-to-specific-locations-and-languages">Choose where and when your ads appear</a></li>
-<li><a href="setup/index.md#find-out-if-your-ad-is-running">Find out if your ad is running</a></li>
-<li><a href="setup/index.md#account-basics">Account management and security</a></li>
-<li><a href="policies/index.md#policies-and-guidelines">Microsoft Advertising policies and agreements</a></li>
+<li><a href="setup/index.yml">Create ads and campaigns</a></li>
+<li><a href="setup/index.yml">Choose where and when your ads appear</a></li>
+<li><a href="setup/index.yml">Find out if your ad is running</a></li>
+<li><a href="setup/index.yml">Account management and security</a></li>
+<li><a href="policies/index.yml">Microsoft Advertising policies and agreements</a></li>
 </ul>
 </div>
 
@@ -35,12 +35,12 @@ ROBOTS: NOINDEX, NOFOLLOW
 <p>Find ways to optimize your ad campaigns.</p>
 
 <ul>
-<li><a href="manage-ads/index.md#fix-ad-approval-issues">Ads and approvals</a></li>
-<li><a href="manage-ads/index.md#keyword-basics">Keywords</a></li>
-<li><a href="manage-ads/index.md#manage-your-budget">Budgets and bids</a></li>
-<li><a href="manage-ads/index.md#experiment-with-your-campaigns">Manage campaigns</a></li>
-<li><a href="manage-ads/index.md#basics-of-audience-targeting">Reach your audience</a></li>
-<li><a href="manage-ads/index.md#basics-of-shopping-campaigns">Product ads</a></li>
+<li><a href="manage-ads/index.yml">Ads and approvals</a></li>
+<li><a href="manage-ads/index.yml">Keywords</a></li>
+<li><a href="manage-ads/index.yml">Budgets and bids</a></li>
+<li><a href="manage-ads/index.yml">Manage campaigns</a></li>
+<li><a href="manage-ads/index.yml">Reach your audience</a></li>
+<li><a href="manage-ads/index.yml">Product ads</a></li>
 </ul>
 </div>
 
@@ -48,10 +48,10 @@ ROBOTS: NOINDEX, NOFOLLOW
 <p>See how to track your campaign performance.</p>
 
 <ul>
-<li><a href="measure-results/index.md#organize-data">Customize data and run reports</a></li>
-<li><a href="measure-results/index.md#improve-ad-and-keyword-performance">Understanding your data</a></li>
-<li><a href="measure-results/index.md#basics-of-conversion-tracking">Track sales and other conversions</a></li>
-<li><a href="measure-results/index.md#tracking-in-microsoft-advertising">URL tracking and analytics</a></li>
+<li><a href="measure-results/index.yml">Customize data and run reports</a></li>
+<li><a href="measure-results/index.yml">Understanding your data</a></li>
+<li><a href="measure-results/index.yml">Track sales and other conversions</a></li>
+<li><a href="measure-results/index.yml">URL tracking and analytics</a></li>
 </ul>
 </div>
 
@@ -59,10 +59,10 @@ ROBOTS: NOINDEX, NOFOLLOW
 <p>Info on how to pay and what you can pay with.</p>
 
 <ul>
-<li><a href="billing/index.md#when-you-pay">How you pay</a></li>
-<li><a href="billing/index.md#basic-billing-tasks">Billing and taxes</a></li>
-<li><a href="billing/index.md#payment-and-billing-issues">Payment and billing issues</a></li>
-<li><a href="billing/index.md#coupons-and-promotions">Coupons and promotions</a></li>
+<li><a href="billing/index.yml">How you pay</a></li>
+<li><a href="billing/index.yml">Billing and taxes</a></li>
+<li><a href="billing/index.yml">Payment and billing issues</a></li>
+<li><a href="billing/index.yml">Coupons and promotions</a></li>
 </ul>
 </div>
 </div>
