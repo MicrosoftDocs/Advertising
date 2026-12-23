@@ -1,5 +1,5 @@
 items:
-  - name: Microsoft Advertising Platform
+  - name: Microsoft Advertising documentation
     href: index.yml
   - name: "Setup and basics"
     href: setup/toc.yml
