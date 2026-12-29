@@ -60,6 +60,7 @@ Namespace: https\://bingads.microsoft.com/Reporting/v13
 [BudgetSummaryReportRequest](budgetsummaryreportrequest.md)  
 [CampaignPerformanceReportRequest](campaignperformancereportrequest.md)  
 [CombinationPerformanceReportRequest](combinationperformancereportrequest.md)  
+[HouseholdIncomePerformanceReportRequest](householdincomeperformancereportrequest.md)  
 [MSClickIdPerformanceReportRequest](msclickidperformancereportrequest.md)  
 [SearchInsightPerformanceReportRequest](searchinsightperformancereportrequest.md)  
 [SearchTermLandingPageReportRequest](searchtermlandingpagereportrequest.md)  

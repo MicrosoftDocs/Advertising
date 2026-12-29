@@ -63,6 +63,7 @@ Namespace: https\://bingads.microsoft.com/Reporting/v13
 [DestinationUrlPerformanceReportFilter](destinationurlperformancereportfilter.md)  
 [GeographicPerformanceReportFilter](geographicperformancereportfilter.md)  
 [GoalsAndFunnelsReportFilter](goalsandfunnelsreportfilter.md)  
+[HouseholdIncomePerformanceReportFilter](householdincomeperformancereportfilter.md)  
 [KeywordPerformanceReportFilter](keywordperformancereportfilter.md)  
 [MMMPerformanceReportFilter](mmmperformancereportfilter.md)  
 [ProfessionalDemographicsAudienceReportFilter](professionaldemographicsaudiencereportfilter.md)  
