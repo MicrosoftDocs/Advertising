@@ -58,3 +58,4 @@ Namespace: https\://bingads.microsoft.com/CampaignManagement/v13
 
 ## Used By
 [EntityResult](entityresult.md)  
+[SubEntityResult](subentityresult.md)  

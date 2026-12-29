@@ -20,6 +20,13 @@ Defines the EntityResult data object.
   <xs:sequence>
     <xs:element minOccurs="0" name="Categories" nillable="true" type="tns:ArrayOfCategoryResult" />
     <xs:element minOccurs="0" name="Id" type="xs:long" />
+    <xs:element minOccurs="0" name="SubEntities" nillable="true" type="tns:ArrayOfSubEntityResult">
+      <xs:annotation>
+        <xs:appinfo>
+          <DefaultValue EmitDefaultValue="false" xmlns="http://schemas.microsoft.com/2003/10/Serialization/" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:element>
     <xs:element minOccurs="0" name="SubType" nillable="true" type="xs:string" />
     <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
   </xs:sequence>
@@ -45,6 +52,28 @@ Defines the EntityResult data object.
     }
   ],
   "Id": "LongValueHere",
+  "SubEntities": [
+    {
+      "Categories": [
+        {
+          "AuditPoints": [
+            {
+              "Description": "ValueHere",
+              "Details": "ValueHere",
+              "Key": "ValueHere",
+              "Severity": "ValueHere",
+              "Timestamp": "ValueHere"
+            }
+          ],
+          "Key": "ValueHere"
+        }
+      ],
+      "Id": "LongValueHere",
+      "Name": "ValueHere",
+      "SubType": "ValueHere",
+      "Type": "ValueHere"
+    }
+  ],
   "SubType": "ValueHere",
   "Type": "ValueHere"
 }
@@ -54,12 +83,13 @@ Defines the EntityResult data object.
 
 ## <a name="elements"></a>Elements
 
-The [EntityResult](entityresult.md) object has the following elements: [Categories](#categories), [Id](#id), [SubType](#subtype), [Type](#type).
+The [EntityResult](entityresult.md) object has the following elements: [Categories](#categories), [Id](#id), [SubEntities](#subentities), [SubType](#subtype), [Type](#type).
 
 |Element|Description|Data Type|
 |-----------|---------------|-------------|
 |<a name="categories"></a>Categories|The entity categories.|[CategoryResult](categoryresult.md) array|
 |<a name="id"></a>Id|The entity ID.|**long**|
+|<a name="subentities"></a>SubEntities|The diagnostic results for the entity's sub-entities.|[SubEntityResult](subentityresult.md) array|
 |<a name="subtype"></a>SubType|The entity sub type.|**string**|
 |<a name="type"></a>Type|The entity type.|**string**|
 

@@ -308,6 +308,7 @@ The Campaign Management service defines the following data objects.
 |[StoreCriterion](storecriterion.md)|Defines a criterion to exclude one Microsoft Merchant Center store from your [shopping campaign for brands](../guides/product-ads.md#setup-cooperative).|
 |[StringRuleItem](stringruleitem.md)|Defines a rule expression that depends on the string values of the Url or Referrer Url.|
 |[StructuredSnippetAdExtension](structuredsnippetadextension.md)|Defines an object that pairs one header with between 3 and 10 snippet values that tell customers more about your business.|
+|[SubEntityResult](subentityresult.md)|Defines the SubEntityResult data object.|
 |[SupportedClipchampAudio](supportedclipchampaudio.md)|Defines the supported clip champ audio data object.|
 |[SupportedClipchampAudioData](supportedclipchampaudiodata.md)|Defines the supported clip champ audio data data object.|
 |[SupportedFont](supportedfont.md)|Defines the supported font data object.|
