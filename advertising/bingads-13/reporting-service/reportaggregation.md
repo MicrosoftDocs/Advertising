@@ -78,6 +78,7 @@ Namespace: https\://bingads.microsoft.com/Reporting/v13
 [GoalsAndFunnelsReportRequest](goalsandfunnelsreportrequest.md)  
 [HotelDimensionPerformanceReportRequest](hoteldimensionperformancereportrequest.md)  
 [HotelGroupPerformanceReportRequest](hotelgroupperformancereportrequest.md)  
+[HouseholdIncomePerformanceReportRequest](householdincomeperformancereportrequest.md)  
 [KeywordPerformanceReportRequest](keywordperformancereportrequest.md)  
 [MMMPerformanceReportRequest](mmmperformancereportrequest.md)  
 [MSClickIdPerformanceReportRequest](msclickidperformancereportrequest.md)  

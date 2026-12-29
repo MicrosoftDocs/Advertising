@@ -50,13 +50,14 @@ Defines the attributes and performance statistics columns that you can include i
     <xs:enumeration value="SubChannel" />
     <xs:enumeration value="AssetGroupId" />
     <xs:enumeration value="AdId" />
+    <xs:enumeration value="ServingPlacement" />
   </xs:restriction>
 </xs:simpleType>
 ```
 
 ## <a name="values"></a>Values
 
-The [AssetPerformanceReportColumn](assetperformancereportcolumn.md) value set has the following values: [AccountId](#accountid), [AccountName](#accountname), [AdGroupId](#adgroupid), [AdGroupName](#adgroupname), [AdId](#adid), [AssetContent](#assetcontent), [AssetGroupId](#assetgroupid), [AssetId](#assetid), [AssetSource](#assetsource), [AssetType](#assettype), [CampaignId](#campaignid), [CampaignName](#campaignname), [Channel](#channel), [Clicks](#clicks), [CompletedVideoViews](#completedvideoviews), [Conversions](#conversions), [Ctr](#ctr), [Impressions](#impressions), [MarketingObjective](#marketingobjective), [Revenue](#revenue), [Spend](#spend), [SubChannel](#subchannel), [TimePeriod](#timeperiod), [VideoCompletionRate](#videocompletionrate), [VideoViews](#videoviews), [VideoViewsAt25Percent](#videoviewsat25percent), [VideoViewsAt50Percent](#videoviewsat50percent), [VideoViewsAt75Percent](#videoviewsat75percent).
+The [AssetPerformanceReportColumn](assetperformancereportcolumn.md) value set has the following values: [AccountId](#accountid), [AccountName](#accountname), [AdGroupId](#adgroupid), [AdGroupName](#adgroupname), [AdId](#adid), [AssetContent](#assetcontent), [AssetGroupId](#assetgroupid), [AssetId](#assetid), [AssetSource](#assetsource), [AssetType](#assettype), [CampaignId](#campaignid), [CampaignName](#campaignname), [Channel](#channel), [Clicks](#clicks), [CompletedVideoViews](#completedvideoviews), [Conversions](#conversions), [Ctr](#ctr), [Impressions](#impressions), [MarketingObjective](#marketingobjective), [Revenue](#revenue), [ServingPlacement](#servingplacement), [Spend](#spend), [SubChannel](#subchannel), [TimePeriod](#timeperiod), [VideoCompletionRate](#videocompletionrate), [VideoViews](#videoviews), [VideoViewsAt25Percent](#videoviewsat25percent), [VideoViewsAt50Percent](#videoviewsat50percent), [VideoViewsAt75Percent](#videoviewsat75percent).
 
 |Value|Description|
 |-----------|---------------|
@@ -80,6 +81,7 @@ The [AssetPerformanceReportColumn](assetperformancereportcolumn.md) value set ha
 |<a name="impressions"></a>Impressions|The number of times an ad has been displayed on search results pages. Without impressions there are no clicks or conversions|
 |<a name="marketingobjective"></a>MarketingObjective|Specifies the campaign objective, such as brand awareness, website visits, sales, leads, or app installs.|
 |<a name="revenue"></a>Revenue|The revenue optionally reported by the advertiser as a result of conversions.|
+|<a name="servingplacement"></a>ServingPlacement|The placement where the ad containing the asset was served.|
 |<a name="spend"></a>Spend|The cost per click (CPC) summed for each click.|
 |<a name="subchannel"></a>SubChannel|Optionally refines ad delivery within the selected channels.|
 |<a name="timeperiod"></a>TimePeriod|The time period of each report row. You may not include this column if the?Aggregation?element of the request object is set to Summary. For more information, see [Time Period Column](../guides/reports.md#timeperiod).|

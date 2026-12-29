@@ -58,6 +58,7 @@ The Reporting service defines the following value sets.
 |[GoalsAndFunnelsReportColumn](goalsandfunnelsreportcolumn.md)|Defines the attributes and performance statistics columns that you can include in the [GoalsAndFunnelsReportRequest](goalsandfunnelsreportrequest.md).|
 |[HotelDimensionPerformanceReportColumn](hoteldimensionperformancereportcolumn.md)|Defines the attributes and performance statistics columns that you can include in the [HotelDimensionPerformanceReportRequest](hoteldimensionperformancereportrequest.md).|
 |[HotelGroupPerformanceReportColumn](hotelgroupperformancereportcolumn.md)|Defines the attributes and performance statistics columns that you can include in the [HotelGroupPerformanceReportRequest](hotelgroupperformancereportrequest.md).|
+|[HouseholdIncomePerformanceReportColumn](householdincomeperformancereportcolumn.md)|Defines the attributes and performance metrics you can include in the [HouseholdIncomePerformanceReportRequest](householdincomeperformancereportrequest.md).|
 |[KeywordPerformanceReportColumn](keywordperformancereportcolumn.md)|Defines the attributes and performance statistics columns that you can include in the [KeywordPerformanceReportRequest](keywordperformancereportrequest.md).|
 |[KeywordStatusReportFilter](keywordstatusreportfilter.md)|Defines the keyword status values that you can use to filter the report data.|
 |[LanguageReportFilter](languagereportfilter.md)|Defines the language values that you can use to filter the report data.|

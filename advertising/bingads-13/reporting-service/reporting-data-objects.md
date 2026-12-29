@@ -82,6 +82,8 @@ The Reporting service defines the following data objects.
 |[HotelDimensionPerformanceReportRequest](hoteldimensionperformancereportrequest.md)|Defines a hotel dimension performance report request that aggregates the performance data by product category, custom label, title, and type for a specified time period.|
 |[HotelGroupPerformanceReportFilter](hotelgroupperformancereportfilter.md)|Defines the criteria to use to filter the hotel group performance report data.|
 |[HotelGroupPerformanceReportRequest](hotelgroupperformancereportrequest.md)|Defines a hotel group performance report request that aggregates the performance data by product category, custom label, title, and type for a specified time period.|
+|[HouseholdIncomePerformanceReportFilter](householdincomeperformancereportfilter.md)|Defines filters for the household income performance report.|
+|[HouseholdIncomePerformanceReportRequest](householdincomeperformancereportrequest.md)|Defines a report request for campaign performance by estimated household income range.|
 |[KeywordPerformanceReportFilter](keywordperformancereportfilter.md)|Defines the criteria to use to filter the keyword performance report data.|
 |[KeywordPerformanceReportRequest](keywordperformancereportrequest.md)|Defines a keyword performance report request.|
 |[KeywordPerformanceReportSort](keywordperformancereportsort.md)|Defines a keyword performance report column and corresponding sort order.|
