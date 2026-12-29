@@ -2440,6 +2440,8 @@
       href: ../campaign-management-service/stringruleitem.md
     - name: StructuredSnippetAdExtension
       href: ../campaign-management-service/structuredsnippetadextension.md
+    - name: SubEntityResult
+      href: ../campaign-management-service/subentityresult.md
     - name: SupportedClipChampAudio
       href: ../campaign-management-service/supportedclipchampaudio.md
     - name: SupportedClipChampAudioData
@@ -3237,6 +3239,10 @@
       href: ../reporting-service/hotelgroupperformancereportfilter.md
     - name: HotelGroupPerformanceReportRequest
       href: ../reporting-service/hotelgroupperformancereportrequest.md
+    - name: HouseholdIncomePerformanceReportFilter
+      href: ../reporting-service/householdincomeperformancereportfilter.md
+    - name: HouseholdIncomePerformanceReportRequest
+      href: ../reporting-service/householdincomeperformancereportrequest.md
     - name: KeywordPerformanceReportFilter
       href: ../reporting-service/keywordperformancereportfilter.md
     - name: KeywordPerformanceReportRequest
@@ -3416,6 +3422,8 @@
       href: ../reporting-service/hoteldimensionperformancereportcolumn.md
     - name: HotelGroupPerformanceReportColumn 
       href: ../reporting-service/hotelgroupperformancereportcolumn.md
+    - name: HouseholdIncomePerformanceReportColumn
+      href: ../reporting-service/householdincomeperformancereportcolumn.md
     - name: KeywordPerformanceReportColumn
       href: ../reporting-service/keywordperformancereportcolumn.md
     - name: KeywordStatusReportFilter

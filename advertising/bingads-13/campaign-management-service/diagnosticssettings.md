@@ -26,6 +26,13 @@ Defines the DiagnosticsSettings data object.
         </xs:appinfo>
       </xs:annotation>
     </xs:element>
+    <xs:element minOccurs="0" name="IsAccountDiagnosticsV2" type="xs:boolean">
+      <xs:annotation>
+        <xs:appinfo>
+          <DefaultValue EmitDefaultValue="false" xmlns="http://schemas.microsoft.com/2003/10/Serialization/" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:element>
     <xs:element minOccurs="0" name="LastCheckTimeUTC" nillable="true" type="xs:string" />
   </xs:sequence>
 </xs:complexType>
@@ -37,6 +44,7 @@ Defines the DiagnosticsSettings data object.
 {
   "EnableCache": "ValueHere",
   "EnablePilot": "ValueHere",
+  "IsAccountDiagnosticsV2": "ValueHere",
   "LastCheckTimeUTC": "ValueHere"
 }
 ```
@@ -45,12 +53,13 @@ Defines the DiagnosticsSettings data object.
 
 ## <a name="elements"></a>Elements
 
-The [DiagnosticsSettings](diagnosticssettings.md) object has the following elements: [EnableCache](#enablecache), [EnablePilot](#enablepilot), [LastCheckTimeUTC](#lastchecktimeutc).
+The [DiagnosticsSettings](diagnosticssettings.md) object has the following elements: [EnableCache](#enablecache), [EnablePilot](#enablepilot), [IsAccountDiagnosticsV2](#isaccountdiagnosticsv2), [LastCheckTimeUTC](#lastchecktimeutc).
 
 |Element|Description|Data Type|
 |-----------|---------------|-------------|
 |<a name="enablecache"></a>EnableCache|The cache is enabled if *True*.|**boolean**|
 |<a name="enablepilot"></a>EnablePilot|The pilot is enabled if *True*.|**boolean**|
+|<a name="isaccountdiagnosticsv2"></a>IsAccountDiagnosticsV2|Indicates whether this is a version 2 account diagnostics request.|**boolean**|
 |<a name="lastchecktimeutc"></a>LastCheckTimeUTC|The last-checked time in UTC.|**string**|
 
 ## Requirements
