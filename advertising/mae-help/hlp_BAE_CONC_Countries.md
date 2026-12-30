@@ -1372,4 +1372,4 @@ No. Your business does not need to be in one of the countries/regions listed abo
 
 ## Don't see the country/region and the ad language you are looking for?
 
-Ask about availability in the [Microsoft Advertising community](<https://learn.microsoft.com/en-us/answers/tags/783/microsoft-advertising>).
+Ask about availability in the [Microsoft Advertising community](</answers/tags/783/microsoft-advertising>).
