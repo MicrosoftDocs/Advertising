@@ -1,0 +1,97 @@
+items:
+  - name: "Setup and basics"
+    href: index.yml
+  - name: "Explore Microsoft Advertising Editor"
+    items:
+    - name: "What's new in Microsoft Advertising Editor?"
+      href: ../hlp_BAE_CONC_WhatsNew.md
+    - name: "Understand the Microsoft Advertising Editor user interface"
+      href: ../hlp_BAE_CONC_AboutDesktopInterface.md
+    - name: "Viewing your campaign data"
+      href: ../hlp_BAE_CONC_AboutViews.md
+    - name: "Welcome to Microsoft Advertising Editor!"
+      href: ../hlp_BAE_CONC_AboutBAEv11.md
+    - name: "Working offline"
+      href: ../hlp_BAE_CONC_WorkOffline.md
+  - name: "Get your campaign going"
+    items:
+    - name: "Getting started with Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_GettingStarted.md
+  - name: "Set up a new campaign"
+    items:
+    - name: "Productivity tips"
+      href: ../hlp_BAE_CONC_Productivity.md
+    - name: "Search your campaigns"
+      href: ../hlp_BAE_PROC_AdvSearch.md
+    - name: "Copy campaigns"
+      href: ../hlp_BAE_PROC_CopyCampaign.md
+    - name: "Create campaigns"
+      href: ../hlp_BAE_PROC_CreateNewCampaign.md
+    - name: "About bulk upload templates"
+      href: ../hlp_BAE_CONC_Templates.md
+    - name: "Microsoft Audience Network on Microsoft Advertising Editor"
+      href: ../hlp_BAE_CONC_AudienceAds.md
+  - name: "Import campaigns"
+    items:
+    - name: "Choose accounts to download to Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_SwitchAccounts.md
+    - name: "Export campaigns from Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_ExportCampaigns.md
+    - name: "How do I post changes to Microsoft Advertising?"
+      href: ../hlp_BAE_PROC_Upload.md
+    - name: "Importing and exporting with Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_Import.md
+    - name: "Resolving conflicts"
+      href: ../hlp_BAE_PROC_ResolvingConflicts.md
+    - name: "Revert, undo, and redo changes to items in Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_RevertChanges.md
+    - name: "Set default values for new and imported campaigns"
+      href: ../hlp_BAE_PROC_SetDefaultsForNewCampaigns.md
+    - name: "Stop uploads or downloads in progress"
+      href: ../hlp_BAE_PROC_StopUploadDownload.md
+    - name: "Synchronize campaign data between Microsoft Advertising and Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_Download.md
+    - name: "When to use the Full Account command"
+      href: ../hlp_BAE_CONC_DownloadandReplace.md
+  - name: "Set up text ads"
+    items:
+    - name: "Copy ads to another ad group"
+      href: ../hlp_BAE_PROC_CopyAdToAnotherAdGroup.md
+    - name: "Pause and resume text ads"
+      href: ../hlp_BAE_PROC_PauseAds.md
+    - name: "About unsupported settings"
+      href: ../hlp_BAE_CONC_AboutUnsupportedSettings.md
+    - name: "What will my ad look like?"
+      href: ../hlp_BAE_CONC_AboutAdAppearance.md
+    - name: "Create text ads"
+      href: ../hlp_BAE_PROC_CreateTextAds.md
+  - name: "Show ads to specific locations and languages"
+    items:
+    - name: "About device targeting"
+      href: ../hlp_BAE_CONC_DeviceTargeting.md
+    - name: "About targeting customers"
+      href: ../hlp_BAE_PROC_Targeting.md
+    - name: "Copy targeting settings"
+      href: ../hlp_BAE_PROC_CopyTargeting.md
+    - name: "Copy targeting settings between campaigns"
+      href: ../hlp_BAE_PROC_CopyCampaignTargeting.md
+    - name: "How do I add a location target?"
+      href: ../hlp_BAE_PROC_AddLocationTarget.md
+    - name: "How does location targeting and ad language affect who can see my ads?"
+      href: ../hlp_BAE_CONC_LocTargetAndLang.md
+    - name: "Increase bids based on customer age, gender, location, time of day, or day of the week"
+      href: ../hlp_BAE_PROC_IncrementalBid.md
+    - name: "LinkedIn profile targeting"
+      href: ../hlp_BAE_CONC_LinkedInTargeting.md
+    - name: "Manage bulk location targets"
+      href: ../hlp_BAE_PROC_GeogLocationCode.md
+    - name: "Prevent ads from appearing on specific websites"
+      href: ../hlp_BAE_PROC_ExcludeWebsites.md
+  - name: "Show ads on Bing and other search sites"
+    items:
+    - name: "About ad distribution"
+      href: ../hlp_BAE_CONC_AboutAdDistribution.md
+    - name: "How to prevent your ads from showing to certain people"
+      href: ../hlp_BAE_PROC_AddExclusions.md
+    - name: "What is \"ad position\"?"
+      href: ../hlp_BAE_CONC_WhatIsAdPosition.md

@@ -1,0 +1,42 @@
+### YamlMime:Hub
+
+title: "Measure results"
+summary: "Run reports and use performance data to improve your ads and keywords."
+brand: m365
+
+metadata:
+  title: "Measure results - Microsoft Advertising Editor"
+  description: "Run reports and use performance data to improve your ads and keywords."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Find and run reports"
+      links:
+        - url: "../hlp_BAE_PROC_ViewAdGroupPropStats.md"
+          itemType: how-to-guide
+          text: "View ad group properties and statistics"
+    - title: "Improve ad and keyword performance"
+      links:
+        - url: "../hlp_BAE_CONC_Recommendations.md"
+          itemType: concept
+          text: "Use Microsoft Advertising recommendations to enhance your campaigns"
+        - url: "../hlp_BAE_CONC_QualityKeywordGuidelines.md"
+          itemType: concept
+          text: "About the expected click-through rate score"
+        - url: "../hlp_BAE_PROC_ReviewKeywordResults.md"
+          itemType: how-to-guide
+          text: "Review keyword results by month, age, or gender"
+    - title: "Additional performance insights"
+      links:
+        - url: "../hlp_BAE_CONC_OptimizingCampaigns.md"
+          itemType: concept
+          text: "Quality score and campaign optimization FAQ"
+        - url: "../hlp_BAE_PROC_ViewQualityScore.md"
+          itemType: how-to-guide
+          text: "View quality scores"

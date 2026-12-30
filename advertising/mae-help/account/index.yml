@@ -1,0 +1,36 @@
+### YamlMime:Hub
+
+title: "Accounts"
+summary: "Sign in, manage your accounts, and complete common account tasks."
+brand: m365
+
+metadata:
+  title: "Accounts - Microsoft Advertising Editor"
+  description: "Sign in, manage your accounts, and complete common account tasks."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Account basics"
+      links:
+        - url: "../hlp_BAE_CONC_AboutLanguageOptions.md"
+          itemType: concept
+          text: "About language options in Microsoft Advertising Editor"
+        - url: "../hlp_BAE_CONC_PasswordStorage.md"
+          itemType: concept
+          text: "Protecting data when sharing computers or accounts"
+    - title: "Account tasks"
+      links:
+        - url: "../hlp_BAE_PROC_PasswordReset.md"
+          itemType: how-to-guide
+          text: "I forgot my user name or password"
+    - title: "Sign in"
+      links:
+        - url: "../hlp_BAE_PROC_UseWLID.md"
+          itemType: how-to-guide
+          text: "Sign in to Microsoft Advertising Editor with your Microsoft account"

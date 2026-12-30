@@ -1,0 +1,93 @@
+### YamlMime:Hub
+
+title: "Additional help"
+summary: "Explore additional features, troubleshooting, and reference information."
+brand: m365
+
+metadata:
+  title: "Additional help - Microsoft Advertising Editor"
+  description: "Explore additional features, troubleshooting, and reference information."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Glossary"
+      links:
+        - url: "glossary.md"
+          itemType: reference
+          text: "Microsoft Advertising Editor glossary"
+    - title: "Other topics (1 of 2)"
+      links:
+        - url: "../hlp_BAE_CONC_Filtering.md"
+          itemType: concept
+          text: "About advanced search and filtering"
+        - url: "../hlp_BAE_CONC_InMarketAudiences.md"
+          itemType: concept
+          text: "About in-market audiences"
+        - url: "../hlp_BAE_CONC_Remarketingv2AssociateExtension.md"
+          itemType: concept
+          text: "Associate an ad extension with a campaign or ad group"
+        - url: "../hlp_BAE_CONC_Remarketingv2AssociateAdGroup.md"
+          itemType: concept
+          text: "Associate an audience with an ad group or campaign"
+        - url: "../hlp_BAE_CONC_Remarketingv2AssociateImageExtension.md"
+          itemType: concept
+          text: "Associate an image extension with a campaign or ad group"
+        - url: "../hlp_BAE_CONC_Support.md"
+          itemType: concept
+          text: "Contact Support"
+        - url: "../hlp_BAE_CONC_EXTA_FAQ.md"
+          itemType: concept
+          text: "FAQ: Expanded Text Ads"
+        - url: "../hlp_BAE_CONC_FAQ.md"
+          itemType: concept
+          text: "Frequently Asked Questions for Microsoft Advertising Editor"
+        - url: "../hlp_BAE_CONC_VideoGetStarted.md"
+          itemType: concept
+          text: "Get started with Microsoft Advertising Editor"
+        - url: "../hlp_BAE_CONC_Home.md"
+          itemType: concept
+          text: "hlp_BAE_CONC_Home"
+        - url: "../hlp_ERR_NoTopicsFound.md"
+          itemType: concept
+          text: "hlp_ERR_NoTopicsFound"
+        - url: "../hlp_BAE_PROC_AboutCreatingAnImportFile.md"
+          itemType: how-to-guide
+          text: "Import data using a file"
+    - title: "Other topics (2 of 2)"
+      links:
+        - url: "../hlp_BAE_PROC_BulkEdit.md"
+          itemType: how-to-guide
+          text: "Making bulk changes in Microsoft Advertising Editor"
+        - url: "../hlp_BAE_CONC_DOM2.md"
+          itemType: concept
+          text: "Microsoft Advertising click measurement: Description of methodology (DOM)"
+        - url: "../hlp_BAE_CONC_SystemReq.md"
+          itemType: concept
+          text: "System requirements"
+        - url: "../hlp_BAE_PROC_LocationTargeting.md"
+          itemType: how-to-guide
+          text: "Target customers by location, day of the week, time of day, device, or by network distribution"
+        - url: "../hlp_BAE_CONC_DynamicSearchAds.md"
+          itemType: concept
+          text: "Target searches automatically with Dynamic Search ads"
+        - url: "../hlp_BAE_CONC_UpgradeURL_MigrateFAQ.md"
+          itemType: concept
+          text: "What are Upgraded URLs and how do I upgrade?"
+        - url: "../hlp_BAE_CONC_Labels.md"
+          itemType: concept
+          text: "What can I do with labels?"
+        - url: "../hlp_BAE_CONC_Remarketingv2WhatIs.md"
+          itemType: concept
+          text: "What is remarketing?"
+        - url: "../hlp_BAE_CONC_AboutTheAPI.md"
+          itemType: concept
+          text: "Where can I find information about the Bing Ads API?"
+        - url: "../hlp_BAE_CONC_Countries.md"
+          itemType: concept
+          text: "Where does Microsoft Advertising show your ads?"

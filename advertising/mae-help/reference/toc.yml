@@ -1,0 +1,51 @@
+items:
+  - name: "Additional help"
+    href: index.yml
+  - name: Glossary
+    href: glossary.md
+  - name: "Other topics"
+    items:
+    - name: "About advanced search and filtering"
+      href: ../hlp_BAE_CONC_Filtering.md
+    - name: "About in-market audiences"
+      href: ../hlp_BAE_CONC_InMarketAudiences.md
+    - name: "Associate an ad extension with a campaign or ad group"
+      href: ../hlp_BAE_CONC_Remarketingv2AssociateExtension.md
+    - name: "Associate an audience with an ad group or campaign"
+      href: ../hlp_BAE_CONC_Remarketingv2AssociateAdGroup.md
+    - name: "Associate an image extension with a campaign or ad group"
+      href: ../hlp_BAE_CONC_Remarketingv2AssociateImageExtension.md
+    - name: "Contact Support"
+      href: ../hlp_BAE_CONC_Support.md
+    - name: "FAQ: Expanded Text Ads"
+      href: ../hlp_BAE_CONC_EXTA_FAQ.md
+    - name: "Frequently Asked Questions for Microsoft Advertising Editor"
+      href: ../hlp_BAE_CONC_FAQ.md
+    - name: "Get started with Microsoft Advertising Editor"
+      href: ../hlp_BAE_CONC_VideoGetStarted.md
+    - name: "hlp_BAE_CONC_Home"
+      href: ../hlp_BAE_CONC_Home.md
+    - name: "hlp_ERR_NoTopicsFound"
+      href: ../hlp_ERR_NoTopicsFound.md
+    - name: "Import data using a file"
+      href: ../hlp_BAE_PROC_AboutCreatingAnImportFile.md
+    - name: "Making bulk changes in Microsoft Advertising Editor"
+      href: ../hlp_BAE_PROC_BulkEdit.md
+    - name: "Microsoft Advertising click measurement: Description of methodology (DOM)"
+      href: ../hlp_BAE_CONC_DOM2.md
+    - name: "System requirements"
+      href: ../hlp_BAE_CONC_SystemReq.md
+    - name: "Target customers by location, day of the week, time of day, device, or by network distribution"
+      href: ../hlp_BAE_PROC_LocationTargeting.md
+    - name: "Target searches automatically with Dynamic Search ads"
+      href: ../hlp_BAE_CONC_DynamicSearchAds.md
+    - name: "What are Upgraded URLs and how do I upgrade?"
+      href: ../hlp_BAE_CONC_UpgradeURL_MigrateFAQ.md
+    - name: "What can I do with labels?"
+      href: ../hlp_BAE_CONC_Labels.md
+    - name: "What is remarketing?"
+      href: ../hlp_BAE_CONC_Remarketingv2WhatIs.md
+    - name: "Where can I find information about the Bing Ads API?"
+      href: ../hlp_BAE_CONC_AboutTheAPI.md
+    - name: "Where does Microsoft Advertising show your ads?"
+      href: ../hlp_BAE_CONC_Countries.md
