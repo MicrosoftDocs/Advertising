@@ -1,0 +1,17 @@
+items:
+  - name: "Accounts"
+    href: index.yml
+  - name: "Account basics"
+    items:
+    - name: "About language options in Microsoft Advertising Editor"
+      href: ../hlp_BAE_CONC_AboutLanguageOptions.md
+    - name: "Protecting data when sharing computers or accounts"
+      href: ../hlp_BAE_CONC_PasswordStorage.md
+  - name: "Account tasks"
+    items:
+    - name: "I forgot my user name or password"
+      href: ../hlp_BAE_PROC_PasswordReset.md
+  - name: "Sign in"
+    items:
+    - name: "Sign in to Microsoft Advertising Editor with your Microsoft account"
+      href: ../hlp_BAE_PROC_UseWLID.md

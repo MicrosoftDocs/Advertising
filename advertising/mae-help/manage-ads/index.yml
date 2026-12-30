@@ -1,0 +1,148 @@
+### YamlMime:Hub
+
+title: "Manage ads"
+summary: "Edit ads, ad groups, keywords, extensions, budgets, and bids, and fix ad approval issues."
+brand: m365
+
+metadata:
+  title: "Manage ads - Microsoft Advertising Editor"
+  description: "Edit ads, ad groups, keywords, extensions, budgets, and bids, and fix ad approval issues."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Fix ad approval issues"
+      links:
+        - url: "../hlp_BAE_CONC_EditorialGuidelines.md"
+          itemType: concept
+          text: "Microsoft Advertising policies"
+        - url: "../hlp_BAE_PROC_EditorialAppeal.md"
+          itemType: how-to-guide
+          text: "Request an exception to an editorial disapproval"
+        - url: "../hlp_BAE_CONC_EditorialDisapprovalReasons.md"
+          itemType: concept
+          text: "My ad or keyword was disapproved. What should I do?"
+    - title: "Adjust ads and ad groups"
+      links:
+        - url: "../hlp_BAE_CONC_EXTA.md"
+          itemType: concept
+          text: "About Expanded Text Ads"
+        - url: "../hlp_BAE_CONC_ResponsiveSearchAds.md"
+          itemType: concept
+          text: "About Responsive Search ads"
+        - url: "../hlp_BAE_CONC_MMAAudienceAds.md"
+          itemType: concept
+          text: "Audience ads"
+        - url: "../hlp_BAE_CONC_MMA.md"
+          itemType: concept
+          text: "Multimedia ads"
+    - title: "Add more info to your ad"
+      links:
+        - url: "../hlp_BAE_PROC_AddPriceExtension.md"
+          itemType: how-to-guide
+          text: "Add price extensions to your ad"
+        - url: "../hlp_BAE_PROC_AddStructuredSnippetExtension.md"
+          itemType: how-to-guide
+          text: "Add structured snippets to your ad"
+        - url: "../hlp_BAE_PROC_CreateCallExt.md"
+          itemType: how-to-guide
+          text: "Create call extensions"
+        - url: "../hlp_BAE_PROC_CreateSitelinks.md"
+          itemType: how-to-guide
+          text: "Create sitelink extensions"
+        - url: "../hlp_BAE_PROC_ExtensionsManagementCSV.md"
+          itemType: how-to-guide
+          text: "Edit all your ad extensions in a spreadsheet"
+        - url: "../hlp_BAE_CONC_ImageGuidelines.md"
+          itemType: concept
+          text: "Image guidelines and policies"
+        - url: "../hlp_BAE_PROC_AddSitelinkExtension.md"
+          itemType: how-to-guide
+          text: "Improvements to sitelink extensions"
+        - url: "../hlp_BAE_PROC_AddReviewExtension.md"
+          itemType: how-to-guide
+          text: "Share reviews on your ad"
+        - url: "../hlp_BAE_PROC_AddLocationExtension.md"
+          itemType: how-to-guide
+          text: "Show your business address in your ad"
+        - url: "../hlp_BAE_PROC_AddCallExtension.md"
+          itemType: how-to-guide
+          text: "What are call extensions and how do I add them to my ad?"
+        - url: "../hlp_BAE_PROC_AddCalloutExtension.md"
+          itemType: how-to-guide
+          text: "What are callout extensions and how do I add them to my ad?"
+        - url: "../hlp_BAE_CONC_AboutAdExtensionScheduling.md"
+          itemType: concept
+          text: "What's ad extension scheduling?"
+    - title: "Create Product ads"
+      links:
+        - url: "../hlp_BAE_CONC_SmartShopping.md"
+          itemType: concept
+          text: "About Smart Shopping campaigns"
+        - url: "../hlp_BAE_CONC_BSC_GetStarted.md"
+          itemType: concept
+          text: "Get started with Shopping campaigns"
+        - url: "../hlp_BAE_CONC_ProductFilters.md"
+          itemType: concept
+          text: "Learn about product filters for Microsoft Shopping campaigns"
+        - url: "../hlp_BAE_CONC_ProductValues.md"
+          itemType: concept
+          text: "Product ads filter limits"
+        - url: "../hlp_BAE_CONC_BSC_AboutProductGroups.md"
+          itemType: concept
+          text: "Understand and use product groups"
+        - url: "../hlp_BAE_CONC_AboutProductAds.md"
+          itemType: concept
+          text: "What are Product ads?"
+        - url: "../hlp_BAE_CONC_AboutBingMerchantCenter.md"
+          itemType: concept
+          text: "What is Microsoft Merchant Center?"
+    - title: "Keyword basics"
+      links:
+        - url: "../hlp_BAE_CONC_Normalization.md"
+          itemType: concept
+          text: "About duplicate keywords"
+        - url: "../hlp_BAE_PROC_ResumeKWs.md"
+          itemType: how-to-guide
+          text: "Resume keywords"
+        - url: "../hlp_BAE_PROC_PauseKWs.md"
+          itemType: how-to-guide
+          text: "Pause keywords"
+        - url: "../hlp_BAE_PROC_BulkEditKWBids.md"
+          itemType: how-to-guide
+          text: "Edit keyword bids"
+        - url: "../hlp_BAE_PROC_CreateKeywords.md"
+          itemType: how-to-guide
+          text: "Create keywords"
+    - title: "Get keyword suggestions"
+      links:
+        - url: "../hlp_BAE_PROC_EstimateBidsforKeywords.md"
+          itemType: how-to-guide
+          text: "Estimate bids for keywords"
+        - url: "../hlp_BAE_PROC_GetMoreKeywordIdeas.md"
+          itemType: how-to-guide
+          text: "Get more keyword ideas"
+    - title: "Use negative keywords"
+      links:
+        - url: "../hlp_BAE_CONC_AboutNegativeKeywords.md"
+          itemType: concept
+          text: "About using negative keywords to reach the right customers"
+        - url: "../hlp_BAE_PROC_NKWSharedLibrary.md"
+          itemType: how-to-guide
+          text: "Eliminate unwanted traffic across campaigns (negative keyword lists)"
+        - url: "../hlp_BAE_PROC_AddNegativeKeywords.md"
+          itemType: how-to-guide
+          text: "Add negative keywords"
+    - title: "Manage your budget"
+      links:
+        - url: "../hlp_BAE_CONC_AboutBudgetType.md"
+          itemType: concept
+          text: "What are my budget options?"
+        - url: "../hlp_BAE_CONC_SharedBudgets.md"
+          itemType: concept
+          text: "What are shared budgets?"

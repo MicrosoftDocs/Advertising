@@ -1,0 +1,121 @@
+### YamlMime:Hub
+
+title: Microsoft Advertising Editor documentation
+summary: Find help installing Microsoft Advertising Editor, managing campaigns offline, making bulk changes, and posting your changes to Microsoft Advertising.
+brand: m365
+
+metadata:
+  title: Microsoft Advertising Editor documentation
+  description: Find help installing Microsoft Advertising Editor, managing campaigns offline, making bulk changes, and posting your changes to Microsoft Advertising.
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-generated
+
+conceptualContent:
+  items:
+    - title: Get started
+      links:
+        - url: hlp_BAE_CONC_SystemReq.md
+          itemType: get-started
+          text: Check system requirements
+        - url: hlp_BAE_PROC_UseWLID.md
+          itemType: get-started
+          text: Sign in
+        - url: hlp_BAE_PROC_GettingStarted.md
+          itemType: get-started
+          text: Learn the basics
+        - url: hlp_BAE_PROC_Import.md
+          itemType: how-to-guide
+          text: Import from Google Ads
+    - title: Sync with your account
+      links:
+        - url: hlp_BAE_PROC_Download.md
+          itemType: how-to-guide
+          text: Synchronize campaign data
+        - url: hlp_BAE_PROC_Upload.md
+          itemType: how-to-guide
+          text: Post changes to Microsoft Advertising
+        - url: hlp_BAE_PROC_ResolvingConflicts.md
+          itemType: how-to-guide
+          text: Resolve conflicts
+    - title: Make bulk changes
+      links:
+        - url: hlp_BAE_PROC_BulkEdit.md
+          itemType: how-to-guide
+          text: Make bulk changes
+        - url: hlp_BAE_PROC_ExtensionsManagementCSV.md
+          itemType: how-to-guide
+          text: Edit ad extensions in a spreadsheet
+        - url: hlp_BAE_PROC_RevertChanges.md
+          itemType: how-to-guide
+          text: Revert, undo, and redo changes
+    - title: Manage keywords and bids
+      links:
+        - url: hlp_BAE_PROC_CreateKeywords.md
+          itemType: how-to-guide
+          text: Create keywords
+        - url: hlp_BAE_PROC_AddNegativeKeywords.md
+          itemType: how-to-guide
+          text: Add negative keywords
+        - url: hlp_BAE_PROC_BulkEditKWBids.md
+          itemType: how-to-guide
+          text: Edit keyword bids
+    - title: Keep your ads running
+      links:
+        - url: hlp_BAE_CONC_EditorialDisapprovalReasons.md
+          itemType: how-to-guide
+          text: Fix a disapproved ad or keyword
+        - url: hlp_BAE_PROC_EditorialAppeal.md
+          itemType: how-to-guide
+          text: Request an exception
+        - url: hlp_BAE_PROC_ViewQualityScore.md
+          itemType: how-to-guide
+          text: View quality scores
+    - title: Browse help by area
+      links:
+        - url: setup/index.yml
+          itemType: overview
+          text: Setup and basics
+        - url: manage-ads/index.yml
+          itemType: overview
+          text: Manage ads
+        - url: measure-results/index.yml
+          itemType: overview
+          text: Measure results
+        - url: account/index.yml
+          itemType: overview
+          text: Accounts
+    - title: Learn your way
+      links:
+        - url: hlp_BAE_CONC_VideoGetStarted.md
+          itemType: video
+          text: Watch and learn
+        - url: hlp_BAE_CONC_WhatsNew.md
+          itemType: whats-new
+          text: What's new
+        - url: https://learninglab.about.ads.microsoft.com/
+          itemType: learn
+          text: Learning Lab
+        - url: https://learn.microsoft.com/advertising/
+          itemType: reference
+          text: Automate with scripts and APIs
+    - title: Support and reference
+      links:
+        - url: https://about.ads.microsoft.com/en-us/microsoft-advertising-support
+          itemType: reference
+          text: Contact Microsoft Advertising Support
+        - url: hlp_BAE_CONC_FAQ.md
+          itemType: reference
+          text: Frequently asked questions
+        - url: hlp_BAE_CONC_EditorialGuidelines.md
+          itemType: reference
+          text: Microsoft Advertising policies
+        - url: reference/glossary.md
+          itemType: reference
+          text: Microsoft Advertising Editor glossary
+        - url: reference/index.yml
+          itemType: reference
+          text: Additional help

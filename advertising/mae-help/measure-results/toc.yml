@@ -1,0 +1,21 @@
+items:
+  - name: "Measure results"
+    href: index.yml
+  - name: "Find and run reports"
+    items:
+    - name: "View ad group properties and statistics"
+      href: ../hlp_BAE_PROC_ViewAdGroupPropStats.md
+  - name: "Improve ad and keyword performance"
+    items:
+    - name: "Use Microsoft Advertising recommendations to enhance your campaigns"
+      href: ../hlp_BAE_CONC_Recommendations.md
+    - name: "About the expected click-through rate score"
+      href: ../hlp_BAE_CONC_QualityKeywordGuidelines.md
+    - name: "Review keyword results by month, age, or gender"
+      href: ../hlp_BAE_PROC_ReviewKeywordResults.md
+  - name: "Additional performance insights"
+    items:
+    - name: "Quality score and campaign optimization FAQ"
+      href: ../hlp_BAE_CONC_OptimizingCampaigns.md
+    - name: "View quality scores"
+      href: ../hlp_BAE_PROC_ViewQualityScore.md

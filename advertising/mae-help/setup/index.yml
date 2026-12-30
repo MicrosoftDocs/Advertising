@@ -1,0 +1,152 @@
+### YamlMime:Hub
+
+title: "Setup and basics"
+summary: "Download Microsoft Advertising Editor, learn the basics, and create, import, and target campaigns."
+brand: m365
+
+metadata:
+  title: "Setup and basics - Microsoft Advertising Editor"
+  description: "Download Microsoft Advertising Editor, learn the basics, and create, import, and target campaigns."
+  ms.service: msa-help
+  ms.topic: hub-page
+  author: rgaritta
+  ms.author: v-garittar
+  ms.date: 12/30/2026
+  ai-usage: ai-assisted
+
+conceptualContent:
+  items:
+    - title: "Explore Microsoft Advertising Editor"
+      links:
+        - url: "../hlp_BAE_CONC_WhatsNew.md"
+          itemType: concept
+          text: "What's new in Microsoft Advertising Editor?"
+        - url: "../hlp_BAE_CONC_AboutDesktopInterface.md"
+          itemType: concept
+          text: "Understand the Microsoft Advertising Editor user interface"
+        - url: "../hlp_BAE_CONC_AboutViews.md"
+          itemType: concept
+          text: "Viewing your campaign data"
+        - url: "../hlp_BAE_CONC_AboutBAEv11.md"
+          itemType: concept
+          text: "Welcome to Microsoft Advertising Editor!"
+        - url: "../hlp_BAE_CONC_WorkOffline.md"
+          itemType: concept
+          text: "Working offline"
+    - title: "Get your campaign going"
+      links:
+        - url: "../hlp_BAE_PROC_GettingStarted.md"
+          itemType: how-to-guide
+          text: "Getting started with Microsoft Advertising Editor"
+    - title: "Set up a new campaign"
+      links:
+        - url: "../hlp_BAE_CONC_Productivity.md"
+          itemType: concept
+          text: "Productivity tips"
+        - url: "../hlp_BAE_PROC_AdvSearch.md"
+          itemType: how-to-guide
+          text: "Search your campaigns"
+        - url: "../hlp_BAE_PROC_CopyCampaign.md"
+          itemType: how-to-guide
+          text: "Copy campaigns"
+        - url: "../hlp_BAE_PROC_CreateNewCampaign.md"
+          itemType: how-to-guide
+          text: "Create campaigns"
+        - url: "../hlp_BAE_CONC_Templates.md"
+          itemType: concept
+          text: "About bulk upload templates"
+        - url: "../hlp_BAE_CONC_AudienceAds.md"
+          itemType: concept
+          text: "Microsoft Audience Network on Microsoft Advertising Editor"
+    - title: "Import campaigns"
+      links:
+        - url: "../hlp_BAE_PROC_SwitchAccounts.md"
+          itemType: how-to-guide
+          text: "Choose accounts to download to Microsoft Advertising Editor"
+        - url: "../hlp_BAE_PROC_ExportCampaigns.md"
+          itemType: how-to-guide
+          text: "Export campaigns from Microsoft Advertising Editor"
+        - url: "../hlp_BAE_PROC_Upload.md"
+          itemType: how-to-guide
+          text: "How do I post changes to Microsoft Advertising?"
+        - url: "../hlp_BAE_PROC_Import.md"
+          itemType: how-to-guide
+          text: "Importing and exporting with Microsoft Advertising Editor"
+        - url: "../hlp_BAE_PROC_ResolvingConflicts.md"
+          itemType: how-to-guide
+          text: "Resolving conflicts"
+        - url: "../hlp_BAE_PROC_RevertChanges.md"
+          itemType: how-to-guide
+          text: "Revert, undo, and redo changes to items in Microsoft Advertising Editor"
+        - url: "../hlp_BAE_PROC_SetDefaultsForNewCampaigns.md"
+          itemType: how-to-guide
+          text: "Set default values for new and imported campaigns"
+        - url: "../hlp_BAE_PROC_StopUploadDownload.md"
+          itemType: how-to-guide
+          text: "Stop uploads or downloads in progress"
+        - url: "../hlp_BAE_PROC_Download.md"
+          itemType: how-to-guide
+          text: "Synchronize campaign data between Microsoft Advertising and Microsoft Advertising Editor"
+        - url: "../hlp_BAE_CONC_DownloadandReplace.md"
+          itemType: concept
+          text: "When to use the Full Account command"
+    - title: "Set up text ads"
+      links:
+        - url: "../hlp_BAE_PROC_CopyAdToAnotherAdGroup.md"
+          itemType: how-to-guide
+          text: "Copy ads to another ad group"
+        - url: "../hlp_BAE_PROC_PauseAds.md"
+          itemType: how-to-guide
+          text: "Pause and resume text ads"
+        - url: "../hlp_BAE_CONC_AboutUnsupportedSettings.md"
+          itemType: concept
+          text: "About unsupported settings"
+        - url: "../hlp_BAE_CONC_AboutAdAppearance.md"
+          itemType: concept
+          text: "What will my ad look like?"
+        - url: "../hlp_BAE_PROC_CreateTextAds.md"
+          itemType: how-to-guide
+          text: "Create text ads"
+    - title: "Show ads to specific locations and languages"
+      links:
+        - url: "../hlp_BAE_CONC_DeviceTargeting.md"
+          itemType: concept
+          text: "About device targeting"
+        - url: "../hlp_BAE_PROC_Targeting.md"
+          itemType: how-to-guide
+          text: "About targeting customers"
+        - url: "../hlp_BAE_PROC_CopyTargeting.md"
+          itemType: how-to-guide
+          text: "Copy targeting settings"
+        - url: "../hlp_BAE_PROC_CopyCampaignTargeting.md"
+          itemType: how-to-guide
+          text: "Copy targeting settings between campaigns"
+        - url: "../hlp_BAE_PROC_AddLocationTarget.md"
+          itemType: how-to-guide
+          text: "How do I add a location target?"
+        - url: "../hlp_BAE_CONC_LocTargetAndLang.md"
+          itemType: concept
+          text: "How does location targeting and ad language affect who can see my ads?"
+        - url: "../hlp_BAE_PROC_IncrementalBid.md"
+          itemType: how-to-guide
+          text: "Increase bids based on customer age, gender, location, time of day, or day of the week"
+        - url: "../hlp_BAE_CONC_LinkedInTargeting.md"
+          itemType: concept
+          text: "LinkedIn profile targeting"
+        - url: "../hlp_BAE_PROC_GeogLocationCode.md"
+          itemType: how-to-guide
+          text: "Manage bulk location targets"
+        - url: "../hlp_BAE_PROC_ExcludeWebsites.md"
+          itemType: how-to-guide
+          text: "Prevent ads from appearing on specific websites"
+    - title: "Show ads on Bing and other search sites"
+      links:
+        - url: "../hlp_BAE_CONC_AboutAdDistribution.md"
+          itemType: concept
+          text: "About ad distribution"
+        - url: "../hlp_BAE_PROC_AddExclusions.md"
+          itemType: how-to-guide
+          text: "How to prevent your ads from showing to certain people"
+        - url: "../hlp_BAE_CONC_WhatIsAdPosition.md"
+          itemType: concept
+          text: "What is \"ad position\"?"

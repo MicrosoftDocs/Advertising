@@ -1,0 +1,95 @@
+items:
+  - name: "Manage ads"
+    href: index.yml
+  - name: "Fix ad approval issues"
+    items:
+    - name: "Microsoft Advertising policies"
+      href: ../hlp_BAE_CONC_EditorialGuidelines.md
+    - name: "Request an exception to an editorial disapproval"
+      href: ../hlp_BAE_PROC_EditorialAppeal.md
+    - name: "My ad or keyword was disapproved. What should I do?"
+      href: ../hlp_BAE_CONC_EditorialDisapprovalReasons.md
+  - name: "Adjust ads and ad groups"
+    items:
+    - name: "About Expanded Text Ads"
+      href: ../hlp_BAE_CONC_EXTA.md
+    - name: "About Responsive Search ads"
+      href: ../hlp_BAE_CONC_ResponsiveSearchAds.md
+    - name: "Audience ads"
+      href: ../hlp_BAE_CONC_MMAAudienceAds.md
+    - name: "Multimedia ads"
+      href: ../hlp_BAE_CONC_MMA.md
+  - name: "Add more info to your ad"
+    items:
+    - name: "Add price extensions to your ad"
+      href: ../hlp_BAE_PROC_AddPriceExtension.md
+    - name: "Add structured snippets to your ad"
+      href: ../hlp_BAE_PROC_AddStructuredSnippetExtension.md
+    - name: "Create call extensions"
+      href: ../hlp_BAE_PROC_CreateCallExt.md
+    - name: "Create sitelink extensions"
+      href: ../hlp_BAE_PROC_CreateSitelinks.md
+    - name: "Edit all your ad extensions in a spreadsheet"
+      href: ../hlp_BAE_PROC_ExtensionsManagementCSV.md
+    - name: "Image guidelines and policies"
+      href: ../hlp_BAE_CONC_ImageGuidelines.md
+    - name: "Improvements to sitelink extensions"
+      href: ../hlp_BAE_PROC_AddSitelinkExtension.md
+    - name: "Share reviews on your ad"
+      href: ../hlp_BAE_PROC_AddReviewExtension.md
+    - name: "Show your business address in your ad"
+      href: ../hlp_BAE_PROC_AddLocationExtension.md
+    - name: "What are call extensions and how do I add them to my ad?"
+      href: ../hlp_BAE_PROC_AddCallExtension.md
+    - name: "What are callout extensions and how do I add them to my ad?"
+      href: ../hlp_BAE_PROC_AddCalloutExtension.md
+    - name: "What's ad extension scheduling?"
+      href: ../hlp_BAE_CONC_AboutAdExtensionScheduling.md
+  - name: "Create Product ads"
+    items:
+    - name: "About Smart Shopping campaigns"
+      href: ../hlp_BAE_CONC_SmartShopping.md
+    - name: "Get started with Shopping campaigns"
+      href: ../hlp_BAE_CONC_BSC_GetStarted.md
+    - name: "Learn about product filters for Microsoft Shopping campaigns"
+      href: ../hlp_BAE_CONC_ProductFilters.md
+    - name: "Product ads filter limits"
+      href: ../hlp_BAE_CONC_ProductValues.md
+    - name: "Understand and use product groups"
+      href: ../hlp_BAE_CONC_BSC_AboutProductGroups.md
+    - name: "What are Product ads?"
+      href: ../hlp_BAE_CONC_AboutProductAds.md
+    - name: "What is Microsoft Merchant Center?"
+      href: ../hlp_BAE_CONC_AboutBingMerchantCenter.md
+  - name: "Keyword basics"
+    items:
+    - name: "About duplicate keywords"
+      href: ../hlp_BAE_CONC_Normalization.md
+    - name: "Resume keywords"
+      href: ../hlp_BAE_PROC_ResumeKWs.md
+    - name: "Pause keywords"
+      href: ../hlp_BAE_PROC_PauseKWs.md
+    - name: "Edit keyword bids"
+      href: ../hlp_BAE_PROC_BulkEditKWBids.md
+    - name: "Create keywords"
+      href: ../hlp_BAE_PROC_CreateKeywords.md
+  - name: "Get keyword suggestions"
+    items:
+    - name: "Estimate bids for keywords"
+      href: ../hlp_BAE_PROC_EstimateBidsforKeywords.md
+    - name: "Get more keyword ideas"
+      href: ../hlp_BAE_PROC_GetMoreKeywordIdeas.md
+  - name: "Use negative keywords"
+    items:
+    - name: "About using negative keywords to reach the right customers"
+      href: ../hlp_BAE_CONC_AboutNegativeKeywords.md
+    - name: "Eliminate unwanted traffic across campaigns (negative keyword lists)"
+      href: ../hlp_BAE_PROC_NKWSharedLibrary.md
+    - name: "Add negative keywords"
+      href: ../hlp_BAE_PROC_AddNegativeKeywords.md
+  - name: "Manage your budget"
+    items:
+    - name: "What are my budget options?"
+      href: ../hlp_BAE_CONC_AboutBudgetType.md
+    - name: "What are shared budgets?"
+      href: ../hlp_BAE_CONC_SharedBudgets.md
