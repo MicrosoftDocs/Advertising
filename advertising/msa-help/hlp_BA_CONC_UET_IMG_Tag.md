@@ -47,6 +47,8 @@ Implementation of UET with no script looks like this:
 UET fires this endpoint when an event is fired: https://bat.bing.com/action/0? \
 The expected response is: 204
 
+The [IMG tag parameter reference](<hlp_BA_CONC_UET_Parameters_Table.md>) doesn't document a parameter for sending a consent signal to this endpoint. For the documented ways to pass consent signals for users in the European Economic Area, the United Kingdom, and Switzerland, see the [UET consent FAQ](<hlp_BA_CONC_UET_ConsentFAQ.md>).
+
 ## Parameters to be captured
 
 **MSCLKID**

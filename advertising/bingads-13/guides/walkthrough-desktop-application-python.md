@@ -19,16 +19,14 @@ You'll also need your production [developer token](get-started.md#get-developer-
 
 ## <a name="code"></a>Code Walkthrough
 
-1. Sign up for [Microsoft Advertising](https://ads.microsoft.com/) and use the same credentials get a [developer token](get-started.md#get-developer-token). The developer token will be inserted as the *DEVELOPER_TOKEN* in the code example below.
+1. Sign up for [Microsoft Advertising](https://ads.microsoft.com/) and get a [developer token](get-started.md#get-developer-token). When prompted for consent, sign in with a personal Microsoft account or a work or school account that has access to your Microsoft Advertising accounts. The developer token will be inserted as the *DEVELOPER_TOKEN* in the code example below.
 
-1. Register a native app via the [Application Registration Portal](https://go.microsoft.com/fwlink/?linkid=2083908). Be sure to take note of the Application Id that will be used as the *CLIENT_ID* in the code example below.
+1. [Register a native client application](authentication-oauth-register.md). Register `https://login.microsoftonline.com/common/oauth2/nativeclient` as the redirect URI, and use the application (client) ID as the *CLIENT_ID* in the code example below.
 
-1. You will need to install either Python 2.7 or 3.4 in your development environment.
-
-1. Ceate a virtual environment for local development. 
+1. Install Python 3 and create a virtual environment for local development.
 
     ```powershell
-    PS C:\dev\python> virtualenv env
+    PS C:\dev\python> python.exe -m venv env
     ```
 
     For more information about Python virtual environments, see [PEP 405 - Python Virtual Environments](https://www.python.org/dev/peps/pep-0405/).
@@ -39,7 +37,7 @@ You'll also need your production [developer token](get-started.md#get-developer-
     PS C:\dev\python> .\env\Scripts\activate.ps1
     ```
 
-1. Install the Bing Ads Python [SDK](client-libraries.md).
+1. Install the SOAP version of the Bing Ads Python SDK (`bingads`). This sample uses SOAP and doesn't use the REST SDK (`msads`).
 
     ```powershell
     (env) PS C:\dev\python> pip.exe install bingads
@@ -48,12 +46,13 @@ You'll also need your production [developer token](get-started.md#get-developer-
 1. Create a new python file e.g., `get-started.py` and add the following code. Edit the CLIENT_ID and DEVELOPER_TOKEN with the values provisioned above, and then save the file.
 
     ```python
+    from secrets import token_urlsafe
+    from urllib.parse import parse_qs, urlparse
+    import webbrowser
+
+    from bingads.exceptions import OAuthTokenRequestException
     from bingads.service_client import ServiceClient
     from bingads.authorization import AuthorizationData, OAuthDesktopMobileAuthCodeGrant
-
-    import sys
-    import webbrowser
-    from time import gmtime, strftime
     from suds import WebFault
 
     # Required
@@ -61,9 +60,6 @@ You'll also need your production [developer token](get-started.md#get-developer-
     DEVELOPER_TOKEN='TODO'
     ENVIRONMENT='production'
     REFRESH_TOKEN="refresh.txt"
-
-    # Optional
-    CLIENT_STATE='ClientStateGoesHere'
 
     # Optionally you can include logging to output traffic, for example the SOAP request and response.
     # import logging
@@ -80,7 +76,6 @@ You'll also need your production [developer token](get-started.md#get-developer-
             environment=ENVIRONMENT,
         )
 
-        # You should authenticate for Bing Ads API service operations with a Microsoft Account.
         authenticate_with_oauth(authorization_data)
             
         # Set to an empty user identifier to get the current authenticated Microsoft Advertising user,
@@ -101,10 +96,6 @@ You'll also need your production [developer token](get-started.md#get-developer-
             env=ENVIRONMENT
         )
 
-        # It is recommended that you specify a non guessable 'state' request parameter to help prevent
-        # cross site request forgery (CSRF). 
-        authentication.state=CLIENT_STATE
-
         # Assign this authentication instance to the authorization_data. 
         authorization_data.authentication=authentication   
 
@@ -114,38 +105,28 @@ You'll also need your production [developer token](get-started.md#get-developer-
         
         refresh_token=get_refresh_token()
         
-        try:
-            # If we have a refresh token let's refresh it
-            if refresh_token is not None:
+        if refresh_token is not None:
+            try:
                 authorization_data.authentication.request_oauth_tokens_by_refresh_token(refresh_token)
-            else:
-                request_user_consent(authorization_data)
-        except OAuthTokenRequestException:
-            # The user could not be authenticated or the grant is expired. 
-            # The user must first sign in and if needed grant the client application access to the requested scope.
-            request_user_consent(authorization_data)
+                return
+            except OAuthTokenRequestException:
+                output_status_message("Couldn't refresh the saved token. Sign in again to continue.")
+
+        request_user_consent(authorization_data)
                 
     def request_user_consent(authorization_data):
-        webbrowser.open(authorization_data.authentication.get_authorization_endpoint(), new=1)
-        # For Python 3.x use 'input' instead of 'raw_input'
-        if(sys.version_info.major >= 3):
-            response_uri=input(
-                "You need to provide consent for the application to access your Microsoft Advertising accounts. " \
-                "After you have granted consent in the web browser for the application to access your Microsoft Advertising accounts, " \
-                "please enter the response URI that includes the authorization 'code' parameter: \n"
-            )
-        else:
-            response_uri=raw_input(
-                "You need to provide consent for the application to access your Microsoft Advertising accounts. " \
-                "After you have granted consent in the web browser for the application to access your Microsoft Advertising accounts, " \
-                "please enter the response URI that includes the authorization 'code' parameter: \n"
-            )
+        authentication = authorization_data.authentication
+        authentication.state = token_urlsafe()
+        authorization_url = authentication.get_authorization_endpoint()
+        print("Open this URL in a browser to sign in and grant consent:\n" + authorization_url)
+        webbrowser.open(authorization_url, new=1)
 
-        if authorization_data.authentication.state != CLIENT_STATE:
-            raise Exception("The OAuth response state does not match the client request state.")
+        response_uri = input("After granting consent, paste the full response URI from the browser: ").strip()
+        response_parameters = parse_qs(urlparse(response_uri).query)
+        if response_parameters.get('state') != [authentication.state]:
+            raise ValueError("The OAuth response state does not match the client request state.")
 
-        # Request access and refresh tokens using the URI that you provided manually during program execution.
-        authorization_data.authentication.request_oauth_tokens_by_response_uri(response_uri=response_uri) 
+        authentication.request_oauth_tokens_by_response_uri(response_uri=response_uri)
 
     def get_refresh_token():
         ''' 
@@ -451,11 +432,12 @@ You'll also need your production [developer token](get-started.md#get-developer-
     (env) PS C:\dev\python> python.exe .\get-started.py
     ```
 
-    After granting consent and pasting the result URI with the authorization code in the console window, the application should list accounts that you can access.
+    If the browser doesn't open automatically, copy the printed authorization URL into a browser. After granting consent, paste the full redirect URI from the address bar into the console. Don't share that URI because it contains an authorization code.
 
     ```powershell
-    You need to provide consent for the application to access your Microsoft Advertising accounts. After you have granted consent in the web browser for the application to access your Microsoft Advertising accounts, please enter the response URI that includes the authorization 'code' parameter:
-    AFTER GRANTING CONSENT, PASTE THE RESULT URI HERE
+    Open this URL in a browser to sign in and grant consent:
+    <authorization URL>
+    After granting consent, paste the full response URI from the browser:
     ```
 
 

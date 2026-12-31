@@ -11,6 +11,8 @@ description: Find out about time zones supported with the Bing Ads API.
 # Time Zones
 The following table describes the possible campaign time zone values.
 
+Use a name from the **Value** column, not a numeric offset. There is no separate `UTC` value in this list. An offset of `UTC+0` in the table doesn't identify a fixed UTC time zone, and the table doesn't specify daylight saving time behavior.
+
 ## Time Zones table
 
 |Value|Description|Offset from UTC (fractions of hours are shown as decimal equivalents)|
