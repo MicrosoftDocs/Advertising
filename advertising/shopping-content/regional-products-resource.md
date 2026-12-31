@@ -27,7 +27,7 @@ To create endpoints for managing your product offerings, append the appropriate 
 
 | Template | HTTP Verb | Description | Resource |
 |----------|-----------|-------------|----------|
-| `{mmcMerchantId}/regions` | POST | Perform single region insert in a single request. Include required details for each region in the batch.<br><br>Set `{mmcMerchantId}` to the MMC store ID. | Request: Batch<br>Response: Batch |
+| `{mmcMerchantId}/regions` | POST | Create one region. Send a single [Region](#region) object, not a batch wrapped in `entries`.<br><br>Set `{mmcMerchantId}` to the MMC store ID. | Request: Region |
 | `{mmcMerchantId}/regions/{regionId}` | DELETE | Delete a single region entity from the store.<br><br>Set `{mmcMerchantId}` to the MMC store ID.<br>Set `{regionId}` to the active region ID.<br><br>When you delete a region ID, all regional inventory data for that region becomes inactive.<br><br>Deleted regions can take up to 12 hours to stop delivering. We recommend that you update the regional inventory availability to "out of stock" before deleting. | Request: N/A<br>Response: N/A |
 | `{mmcMerchantId}/regions` | GET | Get a list of regions in the store.<br><br>Set `{mmcMerchantId}` to the MMC store ID. | Request: N/A<br>Response: Regions |
 | `{mmcMerchantId}/regions/{regionId}` | GET | Get details for a single region entity from the store.<br><br>Set `{mmcMerchantId}` to the MMC store ID.<br>Set `{regionId}` to the active region ID. | Request: N/A<br>Response: Region |
@@ -36,6 +36,21 @@ To create endpoints for managing your product offerings, append the appropriate 
 | `{mmcMerchantId}/regions/batch` | POST | Update multiple region offerings in the store.<br><br>Set `{mmcMerchantId}` to the MMC store ID.<br><br>Don't insert multiple regions with the same countryCode, state, or postal codes because Create and Batch Update requests act against the store. | Request: Batch<br>Response: Batch |
 | `{mmcMerchantId}/products/{productUniqueId}/regionalinventory?bmc-catalog-id={catalogId}` | POST | Add or update a single regional inventory offer.<br><br>Set `{mmcMerchantId}` to the MMC store ID.<br>Set `{catalogId}` to the MMC regional inventory feed/catalog ID.<br>Set `{productUniqueId}` to the unique product ID from the primary online feed. | Request: RegionalInventory<br>Response: N/A |
 | `{mmcMerchantId}/regionalinventory/batch?bmc-catalog-id={catalogId}` | POST | Update multiple regional inventory offers.<br><br>Set `{mmcMerchantId}` to the MMC store ID.<br>Set `{catalogId}` to the MMC regional inventory feed/catalog ID. | Request: Batch<br>Response: N/A |
+
+### Example: Create one region
+
+Send the following JSON body in a `POST` request to `{mmcMerchantId}/regions` with `Content-Type: application/json`:
+
+```json
+{
+  "id": "los-angeles-west",
+  "displayName": "West Los Angeles",
+  "countryCode": "US",
+  "postalCodes": [
+    { "begin": "90210" }
+  ]
+}
+```
 
 ## Query Parameters
 
